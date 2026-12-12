@@ -10,7 +10,31 @@ An **education site template** for schools, universities, academies and e-learni
 the [Varbase](https://www.drupal.org/project/varbase) distribution with the
 [Vartheme BS5 Educare](https://www.drupal.org/project/vartheme_bs5_educare) front-end theme.
 
-## Install with Composer
+## Install on Drupal CMS
+
+```bash
+composer create-project drupal/cms PROJECT_DIR_NAME
+cd PROJECT_DIR_NAME
+composer require drupal/educare
+```
+
+The `1.0.x-dev` branch needs dev stability first; tagged releases do not:
+
+```bash
+composer config minimum-stability dev
+composer config prefer-stable true
+composer require drupal/educare:1.0.x-dev
+```
+
+Then install the site in the browser and choose **Educare** in the *Choose a site template* step,
+or with Drush:
+
+```bash
+vendor/bin/drush site:install recipes/educare \
+  --db-url=mysql://USER:PASSWORD@HOST/DATABASE
+```
+
+## Install on Varbase 11
 
 To install the most recent release of Varbase 11.0.x, run this command:
 
@@ -40,6 +64,22 @@ Finish the installation in the browser and choose **Educare** in the *Choose a s
 
 Educare is a `type: Site` recipe: it is applied **during** the site install, by the site-template
 picker — not with `drush recipe` on a site that is already installed.
+
+## After install
+
+Persistent Login (from Varbase Users Base) needs a session cookie lifetime of 0, or the status
+report shows a *Session cookie lifetime* error. A recipe cannot set this. Copy
+`web/sites/default/default.services.yml` to `web/sites/default/services.yml` if it does not exist,
+and set:
+
+```yaml
+parameters:
+  session.storage.options:
+    cookie_lifetime: 0
+```
+
+Keep the other `session.storage.options` keys: this parameter replaces core's whole set. Then
+rebuild the cache with `vendor/bin/drush cache:rebuild`.
 
 ## Add Varbase AI
 
@@ -98,7 +138,7 @@ its own CSS, so a Brand kit colour wins. Keep the variable names: renaming one d
 ## Requirements
 
 - Drupal ~11.4, PHP 8.4
-- Varbase 11 (`drupal/varbase_project:~11.0.0`)
+- Drupal CMS 2 (`drupal/cms`) or Varbase 11 (`drupal/varbase_project:~11.0.0`)
 
 ## Telemetry
 
