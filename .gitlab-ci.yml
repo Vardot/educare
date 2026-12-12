@@ -315,6 +315,19 @@ workflow:
     - rm -rf "$SITE_DIR"
     - composer create-project drupal/cms "$SITE_DIR" --no-interaction --no-install --no-scripts
     - cd "$SITE_DIR"
+    # drupal/cms 2.3.0 runs drupal:recipe-unpack after every update/install,
+    # which unpacks the recipe under test out of the lock. Drop it here.
+    - |
+      php -r '
+        $c = json_decode(file_get_contents("composer.json"));
+        foreach (["post-update-cmd", "post-install-cmd"] as $k) {
+          if (isset($c->scripts->$k)) {
+            $c->scripts->$k = array_values(array_diff((array) $c->scripts->$k, ["@composer drupal:recipe-unpack"]));
+          }
+        }
+        file_put_contents("composer.json", json_encode($c, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . "\n");
+      '
+    - "! grep -q 'drupal:recipe-unpack' composer.json"
     - composer config minimum-stability dev
     # Test THIS branch, not the published drupal/educare on Packagist.
     # symlink:false - the recipe must be COPIED in. A path-repo symlink points
@@ -323,6 +336,24 @@ workflow:
     # the job removed in 3ce017b, issue #3618244.)
     - composer config repositories.educare '{"type":"path","url":"'"$CI_PROJECT_DIR"'","options":{"symlink":false}}' --json
     - composer require drupal/educare:@dev --no-interaction --no-progress --prefer-dist --with-all-dependencies
+    # The recipe under test must come from the path repo, not a published copy.
+    - |
+      php -r '
+        $l = json_decode(file_get_contents("composer.lock"), TRUE);
+        foreach ($l["packages"] as $p) {
+          if ($p["name"] !== "drupal/educare") { continue; }
+          $src = $p["dist"]["url"] ?? "";
+          printf("drupal/educare %s from %s\n", $p["version"], $src);
+          if (($p["dist"]["type"] ?? "") !== "path" || $src !== getenv("CI_PROJECT_DIR")) {
+            fwrite(STDERR, "❌ not installed from the branch checkout\n");
+            exit(1);
+          }
+          print "✅ installed from the branch checkout\n";
+          exit(0);
+        }
+        fwrite(STDERR, "❌ drupal/educare is not in the lock file\n");
+        exit(1);
+      '
     # The recipe chain imports default content that writes into public://
     # (the template's media files). On a fresh CI checkout
     # sites/default is not writable, so site:install cannot create the files
