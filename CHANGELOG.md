@@ -6,11 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [1.0.16] - 2026-12-13
 ### Fixed
 - Install fails with the next Drupal CMS release, which moves to Editoria11y 3: drop the Canvas
   components for Editoria11y 2's dashboard views, make their config actions optional, and hide
   Editoria11y 3's dashboard blocks from the Canvas library the same way
   ([#3639434](https://git.drupalcode.org/project/educare/-/work_items/3639434)).
+- Require Vartheme BS5 Educare 1.0.14, which loads jQuery before the Better Exposed Filters
+  auto-submit script on Drupal 11.5
+  ([#3639245](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639245)).
+### Changed
+- Pin the Varbase recipes and the theme to their latest releases.
+- Document installing on Drupal CMS and the Persistent Login session setting
+  ([#3639436](https://git.drupalcode.org/project/educare/-/work_items/3639436)).
+- CI keeps the recipe under test in the Drupal CMS test site lock file
+  ([#3639435](https://git.drupalcode.org/project/educare/-/work_items/3639435)).
 
 ## [1.0.15] - 2026-11-26
 ### Fixed
@@ -231,7 +242,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Educare site template recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.15...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.16...1.0.x
+[1.0.16]: https://git.drupalcode.org/project/educare/-/compare/1.0.15...1.0.16
 [1.0.15]: https://git.drupalcode.org/project/educare/-/compare/1.0.14...1.0.15
 [1.0.14]: https://git.drupalcode.org/project/educare/-/compare/1.0.12...1.0.14
 [1.0.12]: https://git.drupalcode.org/project/educare/-/compare/1.0.11...1.0.12
