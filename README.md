@@ -3,49 +3,52 @@
 <img src="logo.png" alt="Educare" width="120" />
 
 # Educare
-[![pipeline status](https://git.drupalcode.org/project/educare/badges/1.0.x/pipeline.svg)](https://git.drupalcode.org/project/educare/-/pipelines)
+[![pipeline status](https://git.drupalcode.org/project/educare/badges/2.0.x/pipeline.svg)](https://git.drupalcode.org/project/educare/-/pipelines)
 [![Educare](https://img.shields.io/badge/Educare-1.0.12-0d6efc?labelColor=001d38&style=flat-square)](https://git.drupalcode.org/project/educare/-/pipelines?ref=1.0.12)
 
 An **education site template** for schools, universities, academies and e-learning platforms, built on
 the [Varbase](https://www.drupal.org/project/varbase) distribution with the
 [Vartheme BS5 Educare](https://www.drupal.org/project/vartheme_bs5_educare) front-end theme.
 
-## Install on Drupal CMS
+> **2.0.x is the Drupal 12 line** (`2.0.x-dev`, no release yet). Use 1.0.x on Drupal 11.
+> Drupal CMS and the Drupal CMS recipes have no Drupal 12 release yet, so 2.0.x installs on
+> `drupal/recommended-project:^12` once its dependencies resolve.
+
+## Install on Drupal 12
 
 ```bash
-composer create-project drupal/cms PROJECT_DIR_NAME
+composer create-project drupal/recommended-project:^12 PROJECT_DIR_NAME
 cd PROJECT_DIR_NAME
-composer require drupal/educare
+composer require drupal/educare:2.0.x-dev
 ```
 
-The `1.0.x-dev` branch needs dev stability first; tagged releases do not:
+The `2.0.x-dev` branch needs dev stability first; tagged releases do not:
 
 ```bash
 composer config minimum-stability dev
 composer config prefer-stable true
-composer require drupal/educare:1.0.x-dev
+composer require drupal/educare:2.0.x-dev
 ```
 
 Then install the site in the browser and choose **Educare** in the *Choose a site template* step,
-or with Drush:
+or with core's `dr` (SQLite):
 
 ```bash
-vendor/bin/drush site:install recipes/educare \
-  --db-url=mysql://USER:PASSWORD@HOST/DATABASE
+vendor/bin/dr install "$PWD/recipes/educare"
 ```
 
 ## Install on Varbase 11
 
-To install the most recent release of Varbase 11.0.x, run this command:
+To install the Varbase 11.1.x (Drupal 12) dev line, run this command:
 
 ```bash
-composer create-project drupal/varbase_project:~11.0.0 PROJECT_DIR_NAME --no-dev --no-interaction
+composer create-project drupal/varbase_project:11.1.x-dev PROJECT_DIR_NAME --no-dev --no-interaction
 ```
 
 Then require the Educare site template:
 
 ```bash
-composer require drupal/educare:~1.0.0
+composer require drupal/educare:2.0.x-dev
 ```
 
 ## Local setup with DDEV
@@ -55,15 +58,15 @@ mkdir my_educare_site
 cd my_educare_site
 ddev config --project-type=drupal11 --docroot=web --php-version=8.5
 ddev start
-ddev composer create-project "drupal/varbase_project:~11.0.0"
-ddev composer require drupal/educare:~1.0.0
+ddev composer create-project "drupal/varbase_project:11.1.x-dev"
+ddev composer require drupal/educare:2.0.x-dev
 ddev launch
 ```
 
 Finish the installation in the browser and choose **Educare** in the *Choose a site template* step.
 
 Educare is a `type: Site` recipe: it is applied **during** the site install, by the site-template
-picker — not with `drush recipe` on a site that is already installed.
+picker — not with `dr recipe:apply` on a site that is already installed.
 
 ## After install
 
@@ -79,7 +82,7 @@ parameters:
 ```
 
 Keep the other `session.storage.options` keys: this parameter replaces core's whole set. Then
-rebuild the cache with `vendor/bin/drush cache:rebuild`.
+rebuild the cache with `vendor/bin/dr cache:rebuild`.
 
 ## Add Varbase AI
 
@@ -88,8 +91,8 @@ apply Taxonomy Tagging again:
 
 ```bash
 ddev composer require drupal/varbase_ai_base:~1
-ddev drush recipe ../recipes/varbase_ai_base
-ddev drush recipe ../recipes/varbase_ai_taxonomy_tagging \
+ddev exec vendor/bin/dr recipe:apply ../recipes/varbase_ai_base
+ddev exec vendor/bin/dr recipe:apply ../recipes/varbase_ai_taxonomy_tagging \
   --input=varbase_ai_taxonomy_tagging.content_type=news
 ```
 
@@ -137,8 +140,8 @@ its own CSS, so a Brand kit colour wins. Keep the variable names: renaming one d
 
 ## Requirements
 
-- Drupal ~11.4, PHP 8.4
-- Drupal CMS 2 (`drupal/cms`) or Varbase 11 (`drupal/varbase_project:~11.0.0`)
+- Drupal 12, PHP 8.5
+- `drupal/recommended-project:^12` or Varbase 11.1 (`drupal/varbase_project:11.1.x-dev`)
 
 ## Telemetry
 

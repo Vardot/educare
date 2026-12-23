@@ -5,10 +5,12 @@ Feature: Programs - Study levels and program filtering
       So that I only see the programs I can actually apply to.
 
   # The Undergraduate / Graduate toggle is the Study level exposed filter,
-  # rendered as a required pair of links rather than a select: the listing is
+  # rendered as a required pair of buttons (Better Exposed Filters 8) rather than a select: the listing is
   # never unfiltered, it always shows one level. 04-01 checks both words are on
   # the page; these scenarios check switching level changes which programs are
   # listed, which is the behaviour a prospective student depends on.
+  # The buttons are clicked by value: "Graduate" as a button name also matches
+  # "Undergraduate".
   #
   # No absolute total is asserted: totals are counts of shipped demo content.
   # What is asserted is set membership - an undergraduate program is listed and a
@@ -33,7 +35,8 @@ Feature: Programs - Study levels and program filtering
       And I wait until the page is loaded
       And I remember the result total
      Then I should see "Biology"
-     When I follow "Graduate"
+     When I click on the element ".bef-links button[data-bef-value='30']"
+      And I wait until the URL contains "level=30"
       And I wait until the page is loaded
      Then the result total should be smaller than before
       And I should see "Astrophysics"
@@ -46,7 +49,8 @@ Feature: Programs - Study levels and program filtering
      When I go to "/programs?level=30"
       And I wait until the page is loaded
      Then I should see "Astrophysics"
-     When I follow "Undergraduate"
+     When I click on the element ".bef-links button[data-bef-value='32']"
+      And I wait until the URL contains "level=32"
       And I wait until the page is loaded
      Then the "programs cards" should have a count of 12
       And I should see "Biology"

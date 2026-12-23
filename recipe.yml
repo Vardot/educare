@@ -43,7 +43,7 @@ config:
     # the templates, patterns and regions pin. Keep the English version beside
     # it as an older version. Only blocks whose label is translated.
     canvas.component.block.system_branding_block:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.7d528e00f56b3abf:
           settings:
             default_settings:
@@ -57,7 +57,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.system_breadcrumb_block:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.0d7e961dd03aa710:
           settings:
             default_settings:
@@ -68,7 +68,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.webform_block:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.b5dca6ca0519bf1b:
           settings:
             default_settings:
@@ -83,7 +83,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.views_block.events-latest:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.6ed1e9aa7565cbad:
           settings:
             default_settings:
@@ -97,7 +97,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.views_block.events-related:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.e2f2eaca342564e5:
           settings:
             default_settings:
@@ -111,7 +111,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.views_block.news-latest:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.6815ab2dcfe29656:
           settings:
             default_settings:
@@ -125,7 +125,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.views_block.news-related:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.0df8d2ae212054db:
           settings:
             default_settings:
@@ -149,7 +149,7 @@ config:
     # confirmation throws inside the component and renders as an error. Submit
     # normally and confirm inline, in place of the form.
     webform.webform.business_contact:
-      simpleConfigUpdate:
+      setProperties:
         settings.ajax: false
         settings.confirmation_type: inline
         settings.confirmation_message: 'Thank you for contacting us. We will get back to you soon.'
@@ -625,7 +625,9 @@ config:
     workflows.workflow.varbase_editorial_workflow:
       addNodeTypes:
         - program
-    gin.settings:
+    # Brand core's Default Admin, the administration theme on Drupal 12, and
+    # the Gin Login page. Varbase Admin Base installs both.
+    default_admin.settings:
       simpleConfigUpdate:
         logo:
           use_default: false
@@ -677,14 +679,14 @@ config:
       simpleConfigUpdate:
         consentModal.privacyPolicy.url: internal:/privacy-policy
     views.view.news:
-      simpleConfigUpdate:
+      setProperties:
         display.all.display_options.style.options.component_id: vartheme_bs5_educare:grid
         display.latest.display_options.style.options.component_id: vartheme_bs5_educare:views-view-grid
         display.related.display_options.style.options.component_id: vartheme_bs5_educare:views-view-unformatted
       setViewsComponentStyleTheme:
         theme: default
     views.view.events:
-      simpleConfigUpdate:
+      setProperties:
         display.default.display_options.exposed_form.options.component_id: vartheme_bs5_educare:views-exposed-filters
         display.block_1.display_options.exposed_form.options.component_id: vartheme_bs5_educare:views-exposed-filters
         display.default.display_options.title: Upcoming Events
@@ -771,7 +773,7 @@ config:
     # which renders the term entity below it, is kept: simpleConfigUpdate
     # replaces the header map rather than merging into it.
     views.view.taxonomy_term:
-      simpleConfigUpdate:
+      setProperties:
         display.default.display_options.header:
           area_text_custom:
             id: area_text_custom
@@ -1226,7 +1228,7 @@ config:
         source_local_id: 'views_exposed_filter_block:search-block_1'
       # Canvas may have made it already, labelled in the install language: keep
       # the English version, as at the top.
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.abd3c7419d413cec:
           settings:
             default_settings:
@@ -1250,7 +1252,7 @@ config:
             label_display: '0'
             views_label: ''
     canvas.content_template.node.program.full:
-      simpleConfigUpdate:
+      setProperties:
         status: true
         component_tree:
           c8d2b3e4-0002-4a02-9a02-0000000000f1:
@@ -1531,7 +1533,7 @@ config:
               button_url: /contact-us
               button_variant: btn-light
     canvas.content_template.node.event.full:
-      simpleConfigUpdate:
+      setProperties:
         status: true
         component_tree:
           ea11f0a1-4444-4a44-9444-e0e1e2e3f401:
@@ -1812,7 +1814,7 @@ config:
     canvas.component.sdc.vartheme_bs5_educare.input-submit:
       disable: []
     core.entity_form_display.node.event.default:
-      simpleConfigUpdate:
+      setProperties:
         content:
           body:
             type: text_textarea
@@ -1961,7 +1963,7 @@ config:
           unpublish_on: true
           unpublish_state: true
     canvas.content_template.node.event.text_card_medium:
-      simpleConfigUpdate:
+      setProperties:
         component_tree:
           ea11f0a1-3333-4a33-9333-e0e1e2e3e400:
             uuid: ea11f0a1-3333-4a33-9333-e0e1e2e3e400
@@ -1989,7 +1991,7 @@ config:
                 absolute: false
               link_target: default
     canvas.content_template.node.news.full:
-      simpleConfigUpdate:
+      setProperties:
         component_tree:
           0f26dedc-d75e-4fc9-b942-726ad8431e86:
             uuid: 0f26dedc-d75e-4fc9-b942-726ad8431e86
@@ -2223,7 +2225,7 @@ config:
       repointComponentTreeToTheme:
         theme: default
     canvas.content_template.node.news.impressed_card_medium:
-      simpleConfigUpdate:
+      setProperties:
         component_tree:
           89b58bd7-8727-4b98-b2d7-8726085c7951:
             uuid: 89b58bd7-8727-4b98-b2d7-8726085c7951

@@ -1,17 +1,17 @@
 ################################################################################
 # GitLab CI for the Educare site template recipe.
 #
-# Drupal CMS is the ONE AND ONLY host project. The Varbase host build was
-# removed in issue #3622091: automated testing now runs on drupal/cms alone.
+# 2.0.x is Drupal 12 only. drupal/cms has no Drupal 12 release yet, so the host
+# is drupal/recommended-project:^12, and core's dr replaces Drush.
 #
 # build      - validate the recipe's composer.json.
 # validate   - lint YAML, spell-check + ESLint the suite, and a Cucumber dry-run
 #              that proves every step phrasing in the functional testing suite
 #              resolves (all reproducible offline in gitlab-ci-local).
-# pre-test   - 📦 Drupal CMS - Educare: build a drupal/cms
+# pre-test   - 📦 Drupal CMS - Educare: build a Drupal 12
 #              host project, require the checked-out Educare recipe from a path
-#              repository, install it with `drush site:install recipes/educare`,
-#              prepare it for deterministic testing, then DUMP the DB (gzip).
+#              repository, install it with `dr install recipes/educare` (SQLite),
+#              prepare it for deterministic testing, then keep the DB (gzip).
 #              The built site (testsite/), the node_modules and the Playwright
 #              browser are cached so the functional jobs reuse them instead of
 #              rebuilding per job. THIS JOB GATES THE WHOLE SUITE.
@@ -21,10 +21,10 @@
 #              site:install / npm install per job.
 # report     - merge every bucket's cucumber JSON into one HTML + PDF report.
 #
-# Every job here is `allow_failure: false`: the install job gates the functional
-# suite, so if it were allowed to fail the suite would be skipped and the
-# pipeline would report GREEN while running ZERO tests. Keep it unmasked - no
-# allow_failure, no `|| true` on the install command.
+# The host is CI only: Drupal Lenient admits the packages that do not declare
+# Drupal 12 yet (the varbase_project 11.1.x allowed-list) and
+# vardot/varbase-patches 11.1.x-dev carries their fixes. The install and
+# functional jobs must pass: a skipped suite must never report green.
 #
 # = Automated Functional Acceptance Testing (@vardot/varbase-e2e) =
 ################################################################################
@@ -42,14 +42,13 @@ variables:
   COMPOSER_NO_INTERACTION: "1"
   DRUPAL_ADMIN_USERNAME: "webmaster"
   DRUPAL_ADMIN_PASSWORD: "dD.123123ddd"
-  # The drupal/cms host site is built under testsite/ (this repo is a recipe,
-  # not a docroot). drupal/cms sets bin-dir to vendor/bin, so drush lives at
-  # $SITE_DIR/vendor/bin/drush - NOT $SITE_DIR/bin/drush as a Varbase project
-  # would. $DRUSH is that path, used by every job.
+  # The Drupal 12 host site is built under testsite/ (this repo is a recipe,
+  # not a docroot). Drupal 12 has no Drush: $DR is core's dr, and $DPHP runs
+  # PHP against the booted site through scripts/ci/drupal-php.php.
   SITE_DIR: "$CI_PROJECT_DIR/testsite"
   WEB_ROOT: "$CI_PROJECT_DIR/testsite/web"
-  DRUSH: "$CI_PROJECT_DIR/testsite/vendor/bin/drush"
-  DB_URL: "mysql://drupal:drupal@database/drupal"
+  DR: "php $CI_PROJECT_DIR/testsite/vendor/bin/dr"
+  DPHP: "php $CI_PROJECT_DIR/scripts/ci/drupal-php.php $CI_PROJECT_DIR/testsite/web"
   LAUNCH_URL: "http://127.0.0.1:8888"
   FORCE_COLOR: "1"
   VARBASE_E2E_REPORT_DISABLE: "1"
@@ -116,15 +115,15 @@ workflow:
 # = Reusable before_script fragments =
 .fragments:
   # The Playwright image is Ubuntu noble (PHP 8.3 default); add ondrej/php for
-  # PHP 8.5, then PHP + Composer + ImageMagick/WebP + a MySQL client. Needed by
-  # the Install job (build + drush) and by every test job (drush restore/serve).
+  # PHP 8.5, then PHP + Composer + ImageMagick/WebP + a SQLite driver. Needed by
+  # the Install job (build + dr) and by every test job (restore + dr server).
   host_php_setup:
     - export DEBIAN_FRONTEND=noninteractive
     - apt-get update -y
     - apt-get install -y --no-install-recommends software-properties-common ca-certificates curl gnupg lsb-release
     - add-apt-repository -y ppa:ondrej/php
     - apt-get update -y
-    - apt-get install -y --no-install-recommends php8.5-cli php8.5-mysql php8.5-gd php8.5-curl php8.5-xml php8.5-mbstring php8.5-zip php8.5-intl unzip git default-mysql-client webp imagemagick libmagickcore-6.q16-6-extra
+    - apt-get install -y --no-install-recommends php8.5-cli php8.5-sqlite3 php8.5-gd php8.5-curl php8.5-xml php8.5-mbstring php8.5-zip php8.5-intl unzip git webp imagemagick libmagickcore-6.q16-6-extra
     - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
     - corepack enable || true
     - composer --version && php --version
@@ -293,19 +292,11 @@ workflow:
       - runner_system_failure
       - stuck_or_timeout_failure
   cache: *build_cache
-  services:
-    - name: mariadb:10.11
-      alias: database
-      variables:
-        MARIADB_DATABASE: drupal
-        MARIADB_USER: drupal
-        MARIADB_PASSWORD: drupal
-        MARIADB_ROOT_PASSWORD: root
   artifacts:
     when: on_success
     expire_in: 1 day
     paths:
-      - educare-db.sql.gz
+      - educare-db.sqlite.gz
   before_script:
     - !reference [.fragments, host_php_setup]
   script:
@@ -313,28 +304,46 @@ workflow:
     # The build cache may restore a stale testsite/; composer create-project
     # refuses a non-empty target, so start from a clean dir on every run.
     - rm -rf "$SITE_DIR"
-    - composer create-project drupal/cms "$SITE_DIR" --no-interaction --no-install --no-scripts
+    - composer create-project drupal/recommended-project:^12 "$SITE_DIR" --no-interaction --no-install --no-scripts
     - cd "$SITE_DIR"
-    # drupal/cms 2.3.0 runs drupal:recipe-unpack after every update/install,
-    # which unpacks the recipe under test out of the lock. Drop it here.
-    - |
-      php -r '
-        $c = json_decode(file_get_contents("composer.json"));
-        foreach (["post-update-cmd", "post-install-cmd"] as $k) {
-          if (isset($c->scripts->$k)) {
-            $c->scripts->$k = array_values(array_diff((array) $c->scripts->$k, ["@composer drupal:recipe-unpack"]));
-          }
-        }
-        file_put_contents("composer.json", json_encode($c, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . "\n");
-      '
-    - "! grep -q 'drupal:recipe-unpack' composer.json"
+    # Keep the site template a recipe folder instead of unpacking it into the root.
+    - composer config extra.drupal-recipe-unpack.on-require --json false
     - composer config minimum-stability dev
+    - composer config prefer-stable true
+    # CI only: contrib without a Drupal 12 release yet (the drupal_cms_* recipes
+    # and others) resolves through Drupal Lenient, with the allowed-list of the
+    # Drupal 12 varbase_project branch (11.1.x). The plugin is loaded globally
+    # before the first resolve and required in the project so Drupal lets those
+    # extensions install.
+    - composer global config --no-interaction allow-plugins.mglaman/composer-drupal-lenient true
+    - composer global require --no-interaction --no-progress mglaman/composer-drupal-lenient:^2.0
+    - composer config allow-plugins.mglaman/composer-drupal-lenient true
+    - composer require mglaman/composer-drupal-lenient:^2.0 --no-update
+    - curl -fsSL "https://git.drupalcode.org/project/varbase_project/-/raw/11.1.x/composer.json" -o /tmp/varbase_project.composer.json
+    - |
+      composer config --json extra.drupal-lenient.allowed-list "$(php -r 'echo json_encode(json_decode(file_get_contents("/tmp/varbase_project.composer.json"), TRUE)["extra"]["drupal-lenient"]["allowed-list"]);')"
+    # CI only, until contrib ships Drupal 12 releases: the Drupal 12 line of the
+    # curated Varbase patches carries the fixes those modules still need.
+    - composer config allow-plugins.cweagans/composer-patches true
+    - composer config allow-plugins.vardot/varbase-patches true
+    - composer config allow-plugins.oomphinc/composer-installers-extender true
+    - composer config --json extra.enable-patching true
+    - composer config --json extra.composer-exit-on-patch-failure true
+    - composer config --json extra.composer-patches.allowed-dependency-patches '["vardot/varbase-patches","vardot/drupal-core-patches"]'
+    - composer require vardot/varbase-patches:11.1.x-dev --no-update
     # Test THIS branch, not the published drupal/educare on Packagist.
     # symlink:false - the recipe must be COPIED in. A path-repo symlink points
     # recipes/educare back at $CI_PROJECT_DIR, which contains this build, and any
     # recursive scan then loops until "Too many levels of symbolic links". (See
     # the job removed in 3ce017b, issue #3618244.)
     - composer config repositories.educare '{"type":"path","url":"'"$CI_PROJECT_DIR"'","options":{"symlink":false}}' --json
+    # Until its 2.0.x-dev release node exists, read the theme from git.
+    - composer config repositories.vartheme_bs5_educare vcs https://git.drupalcode.org/project/vartheme_bs5_educare.git
+    # CI only, temporary: Recipe Installer Kit 1.0.4 requires Drush ^13, which does
+    # not install on Drupal 12; resolve it from upstream MR !26 (#3574343) until
+    # that is merged and released.
+    - composer config repositories.recipe-installer-kit-mr26 vcs https://git.drupalcode.org/issue/recipe_installer_kit-3574343.git
+    - composer require --no-update "drupal/recipe_installer_kit:dev-3574343-allow-drush-15-for#45cdcf07b1b6bdd2aeebc19ec7e17b48498dbc70 as 1.0.4"
     - composer require drupal/educare:@dev --no-interaction --no-progress --prefer-dist --with-all-dependencies
     # The recipe under test must come from the path repo, not a published copy.
     - |
@@ -363,24 +372,27 @@ workflow:
     - mkdir -p "$WEB_ROOT/sites/default/files"
     - chmod -R 0777 "$WEB_ROOT/sites/default"
     # = Install the site from the Educare recipe =
-    - $DRUSH site:install recipes/educare --db-url=$DB_URL
-        --account-name=$DRUPAL_ADMIN_USERNAME --account-pass=$DRUPAL_ADMIN_PASSWORD
-        --account-mail=webmaster@vardot.com --site-name="Educare" --locale=en -y
+    # dr builds its request from the globals: without a host, the file URLs of
+    # the default content come out as "http://:/..." and fail validation
+    # ("Invalid URL format"). Drush set the host to "default".
+    - export HTTP_HOST=default
+    - $DR install "$SITE_DIR/recipes/educare" --password="$DRUPAL_ADMIN_PASSWORD" --site-name="Educare" --langcode=en
+    - $DPHP '$u = \Drupal\user\Entity\User::create(["name" => getenv("DRUPAL_ADMIN_USERNAME"), "mail" => "webmaster@vardot.com", "pass" => getenv("DRUPAL_ADMIN_PASSWORD"), "status" => 1]); foreach (\Drupal\user\Entity\Role::loadMultiple() as $r) { if ($r->isAdmin()) { $u->addRole($r->id()); } } $u->save();'
     # = Prepare for deterministic testing =
-    - $DRUSH pm:uninstall antibot -y || true
-    - $DRUSH config:set user.flood ip_limit 1000000 -y
-    - $DRUSH config:set user.flood user_limit 1000000 -y
-    - $DRUSH config:set system.logging error_level all -y
-    - $DRUSH cache:rebuild
+    - $DPHP '\Drupal::service("module_installer")->uninstall(["antibot"]);' || true
+    - $DPHP '\Drupal::configFactory()->getEditable("user.flood")->set("ip_limit", 1000000)->save();'
+    - $DPHP '\Drupal::configFactory()->getEditable("user.flood")->set("user_limit", 1000000)->save();'
+    - $DPHP '\Drupal::configFactory()->getEditable("system.logging")->set("error_level", "all")->save();'
+    - $DR cache:rebuild
     # = Install the functional testing suite + the matching Chromium (cached) =
     - cd "$CI_PROJECT_DIR"
     - npm install --no-audit --no-fund
     - ./node_modules/.bin/playwright install chromium
     # Answer the Drupal CMS telemetry prompt. Unanswered, its dialog form takes
-    # Gin's sticky actions on admin pages, so node forms lose "Published".
-    - $DRUSH --root=$WEB_ROOT state:set drupal_cms_telemetry false --input-format=json
-    # = Dump the prepared DB for the parallel functional jobs =
-    - $DRUSH --root=$WEB_ROOT sql:dump --gzip --result-file=$CI_PROJECT_DIR/educare-db.sql
+    # the sticky actions on admin pages, so node forms lose "Published".
+    - $DPHP '\Drupal::state()->set("drupal_cms_telemetry", FALSE);'
+    # = Keep the prepared SQLite DB for the parallel functional jobs =
+    - gzip -c $WEB_ROOT/sites/default/files/.sqlite > $CI_PROJECT_DIR/educare-db.sqlite.gz
   allow_failure: false
 
 # = Automated Functional Acceptance Testing - one parallel job per feature
@@ -440,14 +452,6 @@ workflow:
         FEATURES_GLOB: "tests/features/11-permissions/**/*.feature"
       - SUITE: "12-search"
         FEATURES_GLOB: "tests/features/12-search/**/*.feature"
-  services:
-    - name: mariadb:10.11
-      alias: database
-      variables:
-        MARIADB_DATABASE: drupal
-        MARIADB_USER: drupal
-        MARIADB_PASSWORD: drupal
-        MARIADB_ROOT_PASSWORD: root
   variables:
     CUCUMBER_JSON: "cucumber_report--${SUITE}"
   artifacts:
@@ -459,13 +463,15 @@ workflow:
     expire_in: 30 days
   before_script:
     # testsite/ + node_modules + the browser arrive from the pull-only cache;
-    # only PHP (for drush) is added, then the seeded DB dump is restored.
+    # only PHP is added, then the seeded SQLite DB is restored.
     - !reference [.fragments, host_php_setup]
-    - gunzip -c $CI_PROJECT_DIR/educare-db.sql.gz | $DRUSH --root=$WEB_ROOT sql:cli
-    - $DRUSH --root=$WEB_ROOT cache:rebuild
+    - mkdir -p $WEB_ROOT/sites/default/files && gunzip -c $CI_PROJECT_DIR/educare-db.sqlite.gz > $WEB_ROOT/sites/default/files/.sqlite
+    - $DR cache:rebuild
   script:
     # Serve the restored site (parallel workers for the Canvas editor mounts).
-    - PHP_CLI_SERVER_WORKERS=8 $DRUSH --root=$WEB_ROOT runserver 127.0.0.1:8888 > $CI_PROJECT_DIR/runserver.log 2>&1 &
+    # Not "dr server": its boot does not load the .module files, and it stops
+    # on a procedural hook_entity_type_build() (Inline Entity Form).
+    - (cd "$WEB_ROOT" && PHP_CLI_SERVER_WORKERS=8 php -S 127.0.0.1:8888 .ht.router.php > "$CI_PROJECT_DIR/runserver.log" 2>&1 &)
     - sleep 8
     - cd "$CI_PROJECT_DIR"
     # One feature bucket per matrix job. cucumber.js reads FEATURES.
