@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - A visit during the installation no longer leaves the new site on an HTTP 500 until the caches are rebuilt:
   Varbase Recipes 1.0.4 clears the caches at the end
-  ([#3621971](https://git.drupalcode.org/project/educare/-/work_items/3621971), [#3638954](https://git.drupalcode.org/project/varbase_recipes/-/work_items/3638954)).
+  ([#3638954](https://git.drupalcode.org/project/varbase_recipes/-/work_items/3638954)).
 - A new site on Drupal CMS no longer shows errors in the status report: supported ImageMagick, Sophron and
   CKEditor Media Resize releases, and the session cookie lifetime that Persistent Login needs
   ([#3636078](https://git.drupalcode.org/project/varbase_performance_base/-/work_items/3636078), [#3634041](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634041)).
