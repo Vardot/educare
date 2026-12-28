@@ -24,7 +24,7 @@ default:
       value: main
   link:
     -
-      uri: 'internal:#'
+      uri: 'internal:/admissions'
       title: ''
       options: {  }
   external:

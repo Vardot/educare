@@ -23,7 +23,7 @@ component_tree:
       background_color: none
       text_color: auto
       background_overlay: none
-      columns: 50-50
+      columns: '100'
       gutter: 'gx-3 gy-3'
       padding_block_start: pt-5
       padding_block_end: pb-5

@@ -24,6 +24,9 @@ default:
   title:
     -
       value: 'International Student Enrolment Reaches a Record High This Year'
+  created:
+    -
+      value: 1792400400
   promote:
     -
       value: false

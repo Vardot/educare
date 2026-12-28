@@ -147,7 +147,7 @@ component_tree:
       size: btn-md
       label: 'SEE ALL STORIES'
       href:
-        uri: 'internal:/events/'
+        uri: 'internal:/news'
         options: {  }
       target: self
       disabled: false
@@ -218,8 +218,8 @@ component_tree:
     component_id: sdc.vartheme_bs5_educare.card-dated-vertical
     component_version: 1b941df5cf10c438
     inputs:
-      date: '2026-09-10'
-      title: 'University Launches New Artificial Intelligence Research Center'
+      date: '2026-09-07'
+      title: 'Welcome Week for new students'
       heading_level: h3
       show_action_icon: true
       card_border: false
@@ -230,7 +230,7 @@ component_tree:
       equal_height: false
       stretched_link: true
       link_url:
-        uri: 'internal:/news'
+        uri: 'internal:/events'
         options: {  }
       link_target: default
   c3dbb1df-b73e-445d-afdb-f00ca08ef679:
@@ -249,7 +249,7 @@ component_tree:
     component_version: 1b941df5cf10c438
     inputs:
       date: '2026-09-08'
-      title: 'University Launches New Artificial Intelligence Research Center'
+      title: 'Library and study skills tour'
       heading_level: h3
       show_action_icon: true
       card_border: false
@@ -260,7 +260,7 @@ component_tree:
       equal_height: false
       stretched_link: true
       link_url:
-        uri: 'internal:/news'
+        uri: 'internal:/events'
         options: {  }
       link_target: default
   c162ddc3-26f2-4714-8bfd-040a0cbb3c29:
@@ -278,8 +278,8 @@ component_tree:
     component_id: sdc.vartheme_bs5_educare.card-dated-vertical
     component_version: 1b941df5cf10c438
     inputs:
-      date: '2026-09-07'
-      title: 'University Launches New Artificial Intelligence Research Center'
+      date: '2026-09-10'
+      title: 'Scholarships information session'
       heading_level: h3
       show_action_icon: true
       card_border: false
@@ -290,7 +290,7 @@ component_tree:
       equal_height: false
       stretched_link: true
       link_url:
-        uri: 'internal:/news'
+        uri: 'internal:/events'
         options: {  }
       link_target: default
   baebbe7d-5349-4a3b-9d19-844e640a2858:
@@ -405,7 +405,7 @@ component_tree:
     component_id: sdc.vartheme_bs5_educare.heading
     component_version: 0889e2ce906c3164
     inputs:
-      heading_text: 'University Launches New Artificial Intelligence Research Center'
+      heading_text: 'Student-Run Food Bank Marks Its Fifth Year Serving Campus'
       level: 3
       text_size: h5
       target: _self

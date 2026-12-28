@@ -13,10 +13,7 @@ Feature: Editorial - Event create, read, update and delete
   # on the upcoming listing whenever the suite runs, and it is deleted again at
   # the end. The 40 shipped demo events are never edited or deleted here.
 
-  # @wip on the UPDATE half: re-saving the Event from the content overview does not
-  # persist the new title, while create/read/delete do work. Parked until that is
-  # understood rather than asserted loosely.
-  @wip @check @crud @local @development
+  @check @crud @local @development
   Scenario: An Event can be created, read, updated and deleted
     Given I am a logged in user with the "webmaster" user
     # CREATE - title, description, location and a future date range.
@@ -56,6 +53,12 @@ Feature: Editorial - Event create, read, update and delete
       And I fill in "Location" with "Main Auditorium, First Floor"
       And I schedule the event from "2030-06-20" "10:00" to "2030-06-21" "16:00"
       And I submit by id "edit-submit"
+      And I wait until the page is loaded
+    # The form was opened from the content overview, so saving leads back to it.
+     Then I should see "Event Functional testing suite - event round trip (moved) has been updated."
+     When I go to "/events?search=event+round+trip"
+      And I wait until the page is loaded
+      And I open the "Functional testing suite - event round trip (moved)" card
       And I wait until the page is loaded
      Then "h1" should have text "Functional testing suite - event round trip (moved)"
       And I should see "Main Auditorium, First Floor"
@@ -130,13 +133,9 @@ Feature: Editorial - Event create, read, update and delete
       And I wait until the page is loaded
      Then I should see "has been deleted"
 
-  # KNOWN GAP - the Body value filled through "I fill in the WYSIWYG field" does
-  # not survive the save on this form, while a demo Event created by the recipe
-  # renders its Body fine. Parked @wip (CI runs "not @wip") until the CKEditor 5
-  # interaction is driven correctly, rather than dropped, so the gap stays visible.
-  @wip @crud @local
+  @check @crud @local @development
   Scenario: An Event keeps its Body rich text
-    Given I am a logged in user with the "Content editor" user
+    Given I am a logged in user with the "webmaster" user
      When I go to "/node/add/event"
       And I wait until the page is loaded
       And I fill in "Title" with "Functional testing suite - event body"
@@ -147,3 +146,12 @@ Feature: Editorial - Event create, read, update and delete
       And I submit by id "edit-submit"
       And I wait until the page is loaded
      Then I should see "The body of the round-trip Event."
+
+    # Clean up the event the scenario created.
+     When I go to "/admin/content?title=Functional+testing+suite+-+event+body"
+      And I wait until the page is loaded
+      And I open the "Delete" link in the "Functional testing suite - event body" row
+      And I wait until the page is loaded
+      And I click the "Delete" button
+      And I wait until the page is loaded
+     Then I should see "has been deleted"

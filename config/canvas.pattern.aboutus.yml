@@ -101,7 +101,7 @@ component_tree:
     component_version: c4ddb22de87220b3
     inputs:
       text:
-        value: '<p>Founded in 1850, Eduzin is a community-driven institution renowned for its unique contributions.</p>'
+        value: '<p>Founded in 1850, Educare University is a community-driven institution renowned for its unique contributions.</p>'
         format: canvas_html_block
       text_size: fs-6
       text_color: text-muted

@@ -9,6 +9,7 @@ dependencies:
     - canvas.component.sdc.vartheme_bs5_educare.text
     - core.entity_view_mode.node.search_result
     - field.field.node.event.field_description
+    - field.field.node.event.field_when
     - node.type.event
   module:
     - canvas
@@ -88,7 +89,7 @@ component_tree:
     inputs:
       date:
         sourceType: entity-field
-        expression: 'ℹ︎␜entity:node:event␝created␞␟value'
+        expression: 'ℹ︎␜entity:node:event␝field_when␞0␟value'
         adapter: unix_to_date
       text_color: text-muted
 exposed_slots: {  }

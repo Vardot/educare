@@ -84,9 +84,7 @@ Feature: News - Filtering and paging the news listing
       And the "news cards" should have a count of 12
 
   # The listing pages 12 at a time - pager configuration, not content - so the
-  # ranges are stable whatever the total. Which articles land on page two is not
-  # asserted: every demo article shares one authored date, so the order across
-  # the page boundary is not stable.
+  # ranges are stable whatever the total.
   @check @local @development
   Scenario: The news listing pages the remaining articles onto a second page
     Given I am an anonymous user
@@ -98,6 +96,13 @@ Feature: News - Filtering and paging the news listing
       And I wait until the page is loaded
      Then I should see text matching "Shown articles: 13-\d+ of \d+"
       And the "news cards" should have a count of 3
+
+  # Articles published in the same second have no order of their own: they would
+  # move between the pages, and a visitor would find some twice and others never.
+  @check @local @development
+  Scenario: Every news article is on one page of the listing only
+    Given I am an anonymous user
+     Then no "main .view-news a[href^='/news/']" link should be on two pages of "/news"
 
   # A card is only useful if it reaches its article. Assert the card links to
   # the article's own path, then open it and confirm the article page answers

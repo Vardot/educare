@@ -203,7 +203,7 @@ default:
         size: btn-md
         label: 'SEE ALL STORIES'
         href:
-          uri: 'internal:/events/'
+          uri: 'internal:/news'
           options: {  }
         target: self
         disabled: false
@@ -375,6 +375,9 @@ default:
         outline: false
         size: btn-md
         label: 'EXPLORE PROGRAMS'
+        href:
+          uri: 'internal:/programs'
+          options: {  }
         target: self
         disabled: false
         icon: chevron-right
@@ -496,7 +499,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Preparing students to make meaningful contributions to society as engaged citizens and leaders in a complex world</p>'
+          value: '<p>Short answers about programs, admission, scholarships and student services.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -549,7 +552,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Educare University offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -583,7 +586,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>For an undergraduate program you need a completed secondary school certificate, and for a graduate program a bachelor''s degree. The admission notes on each program page tell you what else it asks for.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -617,7 +620,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Yes. New and current students can apply for scholarships, grants and sports awards. The admissions team can tell you which ones fit your program and when to apply.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -651,7 +654,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Yes. Our students come from more than 80 countries. The steps are the same for everyone, and a welcome week helps new international students settle in.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -685,7 +688,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>It depends on the program and the intake. Ask the admissions team before you start, and apply early if you also need a scholarship or a visa.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -719,7 +722,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Reading lists, lecture notes and assignments are in the online learning portal. Sign in with the account you receive when you register.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body

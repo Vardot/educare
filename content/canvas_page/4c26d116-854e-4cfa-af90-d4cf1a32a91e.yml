@@ -467,7 +467,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin is governed by a board of trustees drawn from education, science, industry and public service, who set the university’s direction together with its senior leadership.</p>'
+          value: '<p>Educare University is governed by a board of trustees drawn from education, science, industry and public service, who set the university’s direction together with its senior leadership.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -668,7 +668,7 @@ default:
       inputs:
         number: '250'
         suffix: +
-        description: 'Active research projects driving innovation across science, technology, health, business and the humanities'
+        description: 'Active research projects across science, technology, health, business and the humanities'
         background_color: bg-dark
         number_size: display-1
         number_color: text-white
@@ -683,7 +683,7 @@ default:
       inputs:
         number: $75M
         suffix: +
-        description: 'Active research projects driving innovation across science, technology, health, business and the humanities'
+        description: 'Research funding won by our faculty and their partners each year'
         background_color: bg-dark
         number_size: display-1
         number_color: text-white
@@ -698,7 +698,7 @@ default:
       inputs:
         number: '1,200'
         suffix: +
-        description: 'Active research projects driving innovation across science, technology, health, business and the humanities'
+        description: 'Papers, books and exhibitions published by our researchers every year'
         background_color: bg-dark
         number_size: display-1
         number_color: text-white
@@ -747,7 +747,7 @@ default:
       inputs:
         number: '80'
         suffix: +
-        description: 'Active research projects driving innovation across science, technology, health, business and the humanities'
+        description: 'Countries represented in our community of students and scholars'
         background_color: bg-dark
         number_size: display-1
         number_color: text-white
@@ -762,7 +762,7 @@ default:
       inputs:
         number: '35'
         suffix: +
-        description: 'Active research projects driving innovation across science, technology, health, business and the humanities'
+        description: 'Research centers and institutes open to students at every level'
         background_color: bg-dark
         number_size: display-1
         number_color: text-white
@@ -777,7 +777,7 @@ default:
       inputs:
         number: '150'
         suffix: +
-        description: 'Active research projects driving innovation across science, technology, health, business and the humanities'
+        description: 'Partners in industry, public service and the community'
         background_color: bg-dark
         number_size: display-1
         number_color: text-white
@@ -868,7 +868,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Eduzin began as a small college with a simple aim: to open higher education to anyone ready to work for it. That aim still guides us. Our graduates lead companies, schools, hospitals and public services, and our community brings together students and researchers from around the world. Through teaching, research and service, we work to make a lasting difference close to home and far beyond it.</p>'
+          value: '<p>Educare University began as a small college with a simple aim: to open higher education to anyone ready to work for it. That aim still guides us. Our graduates lead companies, schools, hospitals and public services, and our community brings together students and researchers from around the world. Through teaching, research and service, we work to make a lasting difference close to home and far beyond it.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -1044,7 +1044,7 @@ default:
         radius: rounded-1
         icon_circle_white_text: false
         href:
-          uri: 'internal:/events/'
+          uri: 'internal:/news'
           options: {  }
         icon_circle_grow: true
     -
@@ -1131,7 +1131,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
+          value: '<p>Entry requirements, key dates and how to send your application.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -1224,7 +1224,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
+          value: '<p>Questions about applying, visiting or studying here? Write to us.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-white

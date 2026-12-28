@@ -24,6 +24,6 @@ default:
   field_media_image:
   - alt: Two students walking through campus while reading their notes
     title: Two Students Walking With Notes
-    width: 199
-    height: 292
+    width: 802
+    height: 1177
     entity: 4e8f687c-e959-4b42-96e7-3fe46ecb0b5f

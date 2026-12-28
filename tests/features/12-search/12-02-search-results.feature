@@ -54,6 +54,13 @@ Feature: Search results - The /search results page
       And I remember the result total
      Then every search result row should have one heading and one link
 
+  # Many results share one relevance. Without a second order they would move
+  # between the pages: some shown twice, others never.
+  @check @local @development
+  Scenario: Every result is on one page of the results only
+    Given I am an anonymous user
+     Then no ".view-display-id-results_block .view-content a" link should be on two pages of "/search?keywords=the"
+
   # Refining from the results page has to work the same way as from the header.
   @check @local @development @staging @production
   Scenario: Refining the query from the results page re-runs the search

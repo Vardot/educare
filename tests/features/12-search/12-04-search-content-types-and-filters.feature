@@ -61,8 +61,7 @@ Feature: Search content types and combined filters - Every indexed type renders 
      Then current url should have the "keywords" parameter with the "research" value
       And current url should have the "published" parameter with the "4" value
 
-  # Known gap: the keyword form does not carry f[], so a new keyword drops the facet.
-  @wip @check @local @development @staging @production
+  @check @local @development @staging @production
   Scenario: A new keyword keeps the ticked Content Type
     Given I am an anonymous user
      When I go to "/search?keywords=the&f[0]=content_type:program"

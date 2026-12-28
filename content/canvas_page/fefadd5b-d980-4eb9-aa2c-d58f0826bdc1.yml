@@ -420,6 +420,9 @@ default:
         outline: false
         size: btn-md
         label: 'EXPLORE PROGRAMS'
+        href:
+          uri: 'internal:/programs'
+          options: {  }
         target: self
         disabled: false
         icon: chevron-right
@@ -522,7 +525,7 @@ default:
       slot: col_2
       inputs:
         text:
-          value: '<p>Founded in 1850, Eduzin is a community-driven institution renowned for its unique contributions.</p>'
+          value: '<p>Founded in 1850, Educare University is a community-driven institution renowned for its unique contributions.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -709,7 +712,7 @@ default:
       slot: content
       inputs:
         text:
-          value: '<p>Earn qualifications respected by employers and institutions worldwide.</p>'
+          value: '<p>Study in well-equipped laboratories, libraries and studios, open to every student.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-body
@@ -765,7 +768,7 @@ default:
       slot: content
       inputs:
         text:
-          value: '<p>Earn qualifications respected by employers and institutions worldwide.</p>'
+          value: '<p>Learn from teachers who lead research in the subjects they teach.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-body
@@ -829,7 +832,7 @@ default:
       slot: content
       inputs:
         text:
-          value: '<p>Earn qualifications respected by employers and institutions worldwide.</p>'
+          value: '<p>Share your classes with students from more than 80 countries.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-body
@@ -1170,7 +1173,7 @@ default:
         radius: rounded-1
         icon_circle_white_text: false
         href:
-          uri: 'internal:/events/'
+          uri: 'internal:/news'
           options: {  }
         icon_circle_grow: true
     -
@@ -1298,7 +1301,7 @@ default:
       slot: content
       inputs:
         text:
-          value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
+          value: '<p>Entry requirements, key dates and how to send your application.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -1399,7 +1402,7 @@ default:
       slot: content
       inputs:
         text:
-          value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
+          value: '<p>Questions about applying, visiting or studying here? Write to us.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-white
@@ -1467,7 +1470,7 @@ default:
       slot: col_1
       inputs:
         text:
-          value: '<p>Preparing students to make meaningful contributions to society as engaged citizens and leaders in a complex world</p>'
+          value: '<p>Short answers about programs, admission, scholarships and student services.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -1527,7 +1530,7 @@ default:
         text_size: none
         text_color: text-body
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Educare University offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
           format: canvas_html_block
     -
       uuid: 19c92064-abcb-44e3-aef0-0934276a097e
@@ -1564,7 +1567,7 @@ default:
         text_size: none
         text_color: text-body
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>For an undergraduate program you need a completed secondary school certificate, and for a graduate program a bachelor''s degree. The admission notes on each program page tell you what else it asks for.</p>'
           format: canvas_html_block
     -
       uuid: 68ad3bdf-4f8b-4427-a0ce-ee0359c8cc3c
@@ -1601,7 +1604,7 @@ default:
         text_size: none
         text_color: text-body
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Yes. New and current students can apply for scholarships, grants and sports awards. The admissions team can tell you which ones fit your program and when to apply.</p>'
           format: canvas_html_block
     -
       uuid: 7954d7d9-bc05-48cf-8e94-bf10c8afc6d2
@@ -1638,7 +1641,7 @@ default:
         text_size: none
         text_color: text-body
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Yes. Our students come from more than 80 countries. The steps are the same for everyone, and a welcome week helps new international students settle in.</p>'
           format: canvas_html_block
     -
       uuid: 542f635b-d43e-4654-90e8-04d96557db94
@@ -1675,7 +1678,7 @@ default:
         text_size: none
         text_color: text-body
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>It depends on the program and the intake. Ask the admissions team before you start, and apply early if you also need a scholarship or a visa.</p>'
           format: canvas_html_block
     -
       uuid: d8cca6d1-4206-4e09-b52c-3e188a96e89f
@@ -1712,7 +1715,7 @@ default:
         text_size: none
         text_color: text-body
         text:
-          value: '<p>Eduzin offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
+          value: '<p>Reading lists, lecture notes and assignments are in the online learning portal. Sign in with the account you receive when you register.</p>'
           format: canvas_html_block
   path:
     -

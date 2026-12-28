@@ -12,10 +12,9 @@ Feature: Editorial - Utility page create, read, update and delete
   # The scenario deletes what it created; the 3 shipped demo pages are never
   # edited or deleted here.
 
-  # @wip 2026-08-06: the create confirmation message never appears within 5s
-  # on CI, reproduced live. Cause not yet isolated - possibly the same
-  # autosave-dialog race the menu scenario below hit, possibly separate.
-  @check @crud @local @development @wip
+  # A browser keeps a page for 15 minutes, so a visitor who comes back after a
+  # change reloads the page.
+  @check @crud @local @development
   Scenario: A Utility page can be created, read, updated and deleted
     Given I am a logged in user with the "webmaster" user
     # CREATE - published, with an explicit URL alias so the page has a stable
@@ -57,6 +56,7 @@ Feature: Editorial - Utility page create, read, update and delete
       And I wait until the page is loaded
     Given I am an anonymous user
      When I go to "/functional-testing-suite-utility-page"
+      And I reload the page
       And I wait until the page is loaded
      Then I should see "The revised body of the round-trip Utility page."
       And I should not see "The body of the round-trip Utility page."
@@ -72,7 +72,10 @@ Feature: Editorial - Utility page create, read, update and delete
       And I wait until the page is loaded
      Then I should see "has been deleted"
     Given I am an anonymous user
-     Then I should be refused "/functional-testing-suite-utility-page"
+     When I go to "/functional-testing-suite-utility-page"
+      And I reload the page
+      And I wait until the page is loaded
+     Then I should see "Page not found"
 
   @check @crud @local @development
   Scenario: A Utility page cannot be saved without its required fields
@@ -89,13 +92,7 @@ Feature: Editorial - Utility page create, read, update and delete
   # The Utility page form is the only one offering a menu link. A page created
   # with one must appear in the main navigation, which is how an editor adds a
   # section to the site without touching menu administration.
-  # @wip 2026-08-06: fixed the checkbox-click block (autosave-dialog dismiss,
-  # tests/step-definitions/educare.steps.js), which used to fail this
-  # scenario before it even got here. Now gets all the way through create +
-  # menu link + delete, and fails on the LAST assertion: the deleted page's
-  # menu link still renders in the header right after deletion - looks like
-  # a menu-cache-clear timing gap, not related to autosave.
-  @check @crud @local @development @wip
+  @check @crud @local @development
   Scenario: A Utility page can add itself to the main navigation
     Given I am a logged in user with the "webmaster" user
      When I go to "/node/add/page"
@@ -113,6 +110,7 @@ Feature: Editorial - Utility page create, read, update and delete
      Then I should see "has been created"
     Given I am an anonymous user
      When I go to "/"
+      And I reload the page
       And I wait until the page is loaded
      Then I should see "FTS Menu Page" in the "site header" region
 
@@ -128,5 +126,6 @@ Feature: Editorial - Utility page create, read, update and delete
      Then I should see "has been deleted"
     Given I am an anonymous user
      When I go to "/"
+      And I reload the page
       And I wait until the page is loaded
      Then I should not see "FTS Menu Page" in the "site header" region

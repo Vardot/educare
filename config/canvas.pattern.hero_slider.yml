@@ -64,7 +64,7 @@ component_tree:
       title_size: h1
       overlay_bg: none
       button_text: 'Apply now'
-      button_url: /about
+      button_url: /admissions
     label: 'Hero Slide'
   c3feefad-fcdc-4c1a-829e-235d58291003:
     parent_uuid: dd0b7632-e33a-4cec-8882-8969355dac0b
@@ -75,9 +75,9 @@ component_tree:
     inputs:
       enabled: true
       active: false
-      title: 'Compose your site from recipes'
+      title: 'Study with people who push you further'
       content:
-        value: '<p>Assemble your site from composable Drupal recipes, applied on their own or grouped together. Start from an enterprise-ready baseline instead of wiring everything up by hand.</p>'
+        value: '<p>Small seminars, study groups and faculty who know your name help you do your best work.</p>'
         format: canvas_html_block
       media:
         target_id: '13'
@@ -96,17 +96,17 @@ component_tree:
     inputs:
       enabled: true
       active: false
-      title: 'Design pages without code'
+      title: 'Find your place on campus'
       content:
-        value: '<p>Build and arrange pages visually with Drupal Canvas, no code required. The Bootstrap 5 based Vartheme keeps every layout responsive and on brand.</p>'
+        value: '<p>Clubs, housing, sports and support services make Educare University a place to live as well as to study.</p>'
         format: canvas_html_block
       media:
-        target_id: '17'
+        target_id: '1'
       title_tag: h2
       title_size: h1
       overlay_bg: none
-      button_text: 'Try the page builder'
-      button_url: /features
+      button_text: 'Student life'
+      button_url: /student-life
     label: 'Hero Slide'
   035c2ad1-4dad-4517-a333-51234879c65e:
     parent_uuid: dd0b7632-e33a-4cec-8882-8969355dac0b
@@ -117,15 +117,15 @@ component_tree:
     inputs:
       enabled: true
       active: false
-      title: 'Secure and ready for production'
+      title: 'Come and meet us'
       content:
-        value: '<p>Security hardening, accessibility, and SEO come configured out of the box. Launch with confidence on a foundation built for real-world production sites.</p>'
+        value: '<p>Open days, guest lectures and workshops run all year. Come and see what we do.</p>'
         format: canvas_html_block
       media:
         target_id: '12'
       title_tag: h2
       title_size: h1
       overlay_bg: none
-      button_text: 'Contact us'
-      button_url: /contact-us
+      button_text: 'See all events'
+      button_url: /events
     label: 'Hero Slide'

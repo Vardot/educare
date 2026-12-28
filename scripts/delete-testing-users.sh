@@ -1,4 +1,4 @@
-#!/bin/usr/env bash
+#!/usr/bin/env bash
 
 ## cd PROJECT_DIR_NAME/recipes/educare/scripts
 ## bash delete-testing-users.sh
