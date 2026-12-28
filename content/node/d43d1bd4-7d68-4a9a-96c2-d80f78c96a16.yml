@@ -24,6 +24,9 @@ default:
   title:
     -
       value: 'Class of Graduates Celebrates Commencement in Record Numbers'
+  created:
+    -
+      value: 1781514000
   promote:
     -
       value: false

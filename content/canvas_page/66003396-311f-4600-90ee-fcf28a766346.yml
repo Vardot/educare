@@ -169,7 +169,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Founded in 1850, Eduzin is a community-driven institution renowned for its unique contributions.</p>'
+          value: '<p>Founded in 1850, Educare University is a community-driven institution renowned for its unique contributions.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -288,6 +288,9 @@ default:
         outline: false
         size: btn-md
         label: 'EXPLORE PROGRAMS'
+        href:
+          uri: 'internal:/programs'
+          options: {  }
         target: self
         disabled: false
         icon: chevron-right
@@ -358,7 +361,7 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 50-50
+        columns: '100'
         gutter: 'gx-3 gy-3'
         padding_block_start: pt-5
         padding_block_end: pb-5

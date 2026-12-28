@@ -250,9 +250,9 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p><strong>5 September,&nbsp;</strong><br><strong>9:00 PM</strong></p>'
+          value: '<p>5 September,<br>9:00 PM</p>'
           format: canvas_html_block
-        text_size: none
+        text_size: fs-5
         text_color: text-white
     -
       parent_uuid: 5bc8796a-d460-4210-a82e-b930d84b0fd0
@@ -281,7 +281,7 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 50-50
+        columns: '100'
         gutter: 'gx-3 gy-3'
         padding_block_start: pt-5
         padding_block_end: pb-5

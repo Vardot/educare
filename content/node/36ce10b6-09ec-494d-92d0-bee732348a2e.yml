@@ -24,6 +24,9 @@ default:
   title:
     -
       value: 'Community Clean-Up Day Draws Record Volunteer Turnout'
+  created:
+    -
+      value: 1794819600
   promote:
     -
       value: false

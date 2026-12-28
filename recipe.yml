@@ -680,7 +680,16 @@ config:
       simpleConfigUpdate:
         display.all.display_options.style.options.component_id: vartheme_bs5_educare:grid
         display.latest.display_options.style.options.component_id: vartheme_bs5_educare:views-view-grid
-        display.related.display_options.style.options.component_id: vartheme_bs5_educare:views-view-unformatted
+        display.related.display_options.style.options.component_id: vartheme_bs5_educare:views-view-grid
+        display.related.display_options.style.options.prop_mappings:
+          grid_utility_classes: g-4
+          column_utility_classes: ''
+          col_xs: col-12
+          col_sm: ''
+          col_md: col-md-4
+          col_lg: ''
+          col_xl: ''
+          col_xxl: ''
       setViewsComponentStyleTheme:
         theme: default
     views.view.events:
@@ -712,11 +721,11 @@ config:
           menu_name: main
           parent: ''
           context: '0'
-        # Canvas renders the page through its own chrome, so core's page-title
-        # block never runs and a views page display has no heading of its own.
-        # Each events page display carries its title as the first header area,
-        # keeping the result counter it already inherited from the default
-        # display.
+        # The number of results stands above the first event. The theme prints the
+        # title of the two pages.
+        display.default.display_options.header.result.content: '<span class="vb-result-summary"><span class="vb-result-summary__count">Showing @start-@end of @total</span></span>'
+        display.block_1.display_options.header.result.content: '<span class="vb-result-summary"><span class="vb-result-summary__count">Showing @start-@end of @total</span></span>'
+        # A heading for screen readers between the title of the page and the events.
         display.page_1.display_options.defaults.header: false
         display.page_1.display_options.header:
           area_text_custom:
@@ -727,9 +736,9 @@ config:
             group_type: group
             admin_label: ''
             plugin_id: text_custom
-            empty: true
+            empty: false
+            content: '<h2 class="visually-hidden">All upcoming events</h2>'
             tokenize: false
-            content: '<h1 class="h2">Upcoming Events</h1>'
           result:
             id: result
             table: views
@@ -739,7 +748,7 @@ config:
             admin_label: ''
             plugin_id: result
             empty: false
-            content: 'Showing @start-@end of @total'
+            content: '<span class="vb-result-summary"><span class="vb-result-summary__count">Showing @start-@end of @total</span></span>'
         display.page_2.display_options.defaults.header: false
         display.page_2.display_options.header:
           area_text_custom:
@@ -750,9 +759,9 @@ config:
             group_type: group
             admin_label: ''
             plugin_id: text_custom
-            empty: true
+            empty: false
+            content: '<h2 class="visually-hidden">All past events</h2>'
             tokenize: false
-            content: '<h1 class="h2">Past Events</h1>'
           result:
             id: result
             table: views
@@ -762,41 +771,14 @@ config:
             admin_label: ''
             plugin_id: result
             empty: false
-            content: 'Showing @start-@end of @total'
+            content: '<span class="vb-result-summary"><span class="vb-result-summary__count">Showing @start-@end of @total</span></span>'
       setViewsComponentStyleTheme:
         theme: default
-    # Taxonomy term pages render through the core taxonomy term view, which is
-    # a views page display and therefore also has no heading under Canvas. The
-    # term name is the view argument's own title token. Core's own header area,
-    # which renders the term entity below it, is kept: simpleConfigUpdate
-    # replaces the header map rather than merging into it.
+    # Events, news and programs all have this card, so that a tag page lists them
+    # in one style.
     views.view.taxonomy_term:
       simpleConfigUpdate:
-        display.default.display_options.header:
-          area_text_custom:
-            id: area_text_custom
-            table: views
-            field: area_text_custom
-            relationship: none
-            group_type: group
-            admin_label: ''
-            plugin_id: text_custom
-            empty: true
-            tokenize: true
-            content: '<h1 class="h2">{{ arguments.tid }}</h1>'
-          entity_taxonomy_term:
-            id: entity_taxonomy_term
-            table: views
-            field: entity_taxonomy_term
-            relationship: none
-            group_type: group
-            admin_label: ''
-            plugin_id: entity
-            empty: true
-            target: '{{ raw_arguments.tid }}'
-            view_mode: full
-            tokenize: true
-            bypass_access: false
+        display.default.display_options.row.options.view_mode: text_card_medium
     # The /search results page is a Canvas page; the view supplies its blocks.
     search_api.index.content:
       setProperties:
@@ -892,6 +874,33 @@ config:
     views.view.search:
       setProperties:
         display.default.display_options.filters.search_api_fulltext.expose.placeholder: 'Search by keyword'
+        # Results with the same relevance keep one order, so that none is on two pages.
+        display.default.display_options.sorts.created:
+          id: created
+          table: search_api_index_content
+          field: created
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+        display.default.display_options.sorts.search_api_id:
+          id: search_api_id
+          table: search_api_index_content
+          field: search_api_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
         display.default.display_options.link_display: custom_url
         display.default.display_options.link_url: /search
         display.default.display_options.style:
@@ -1418,7 +1427,7 @@ config:
             component_version: 08fa4d3de5e8376e
             inputs:
               title: Degrees
-              heading_level: h3
+              heading_level: h2
               indented: false
               degrees:
                 sourceType: entity-field

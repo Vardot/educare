@@ -203,7 +203,7 @@ default:
         size: btn-md
         label: 'SEE ALL STORIES'
         href:
-          uri: 'internal:/events/'
+          uri: 'internal:/news'
           options: {  }
         target: self
         disabled: false
@@ -335,7 +335,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
+          value: '<p>Entry requirements, key dates and how to send your application.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-muted
@@ -428,7 +428,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
+          value: '<p>Questions about applying, visiting or studying here? Write to us.</p>'
           format: canvas_html_block
         text_size: fs-6
         text_color: text-white

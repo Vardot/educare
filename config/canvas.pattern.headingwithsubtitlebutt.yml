@@ -93,6 +93,9 @@ component_tree:
       outline: false
       size: btn-md
       label: 'EXPLORE PROGRAMS'
+      href:
+        uri: 'internal:/programs'
+        options: {  }
       target: self
       disabled: false
       icon: chevron-right

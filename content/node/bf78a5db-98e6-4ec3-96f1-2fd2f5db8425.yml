@@ -24,6 +24,9 @@ default:
   title:
     -
       value: 'Global Health Symposium Brings Together Researchers From 20 Countries'
+  created:
+    -
+      value: 1796029200
   promote:
     -
       value: false

@@ -24,6 +24,9 @@ default:
   title:
     -
       value: 'University Signs Exchange Partnership With Three New International Campuses'
+  created:
+    -
+      value: 1790586000
   promote:
     -
       value: false

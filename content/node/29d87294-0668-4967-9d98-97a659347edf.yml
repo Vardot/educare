@@ -25,6 +25,9 @@ default:
   title:
     -
       value: 'Undergraduate Robotics Team Wins Regional Championship'
+  created:
+    -
+      value: 1796634000
   promote:
     -
       value: false

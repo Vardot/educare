@@ -27,6 +27,8 @@ Feature: Quality - Accessibility structure
       | research       | /research                                                    |
       | news listing   | /news                                                        |
       | events listing | /events                                                      |
+      | next events    | /events/upcoming                                             |
+      | past events    | /events/past                                                 |
       | programs       | /programs                                                    |
       | contact us     | /contact-us                                                  |
       | privacy        | /privacy-policy                                              |

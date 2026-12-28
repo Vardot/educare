@@ -13,6 +13,6 @@ default:
   filemime:
   - value: image/jpeg
   filesize:
-  - value: 99395
+  - value: 194858
   status:
   - value: true

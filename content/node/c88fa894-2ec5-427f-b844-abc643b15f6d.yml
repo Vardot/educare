@@ -25,6 +25,9 @@ default:
   title:
     -
       value: 'Chemistry Department Publishes Breakthrough Study on Clean Water Filtration'
+  created:
+    -
+      value: 1795424400
   promote:
     -
       value: false

@@ -20,12 +20,8 @@ Feature: Permissions - What each Educare role may and may not do
   # asking Drupal directly, per role, with an unsaved account carrying only that
   # role. They encode the Educare recipe's own permission grants:
   #
-  #   Program is the restricted bundle. Content editor and Content Admin may
-  #   create and edit Programs. SEO Admin and Site Admin may NOT - neither has
-  #   `create program content`, and neither passes node access `update` on a
-  #   Program. That asymmetry is Educare-specific: Programs are the admissions
-  #   product, and the roles that tune SEO or administer the site are not the
-  #   roles that own the curriculum.
+  #   All four editorial roles may create and edit every content type, Programs
+  #   included (#3639422 gave them to SEO Admin and Site Admin as well).
   #
   #   Canvas pages are for content roles. Content editor, Content Admin and Site
   #   Admin hold `create canvas_page` and `edit canvas_page`; SEO Admin holds
@@ -59,44 +55,29 @@ Feature: Permissions - What each Educare role may and may not do
       And I should be refused "/admin/modules"
       And I should be refused "/admin/config/development/performance"
 
-  # SEO Admin is the sharpest boundary in the template: it authors News, Events
-  # and Utility pages, and must not touch Programs or Canvas pages at all.
+  # SEO Admin authors every content type, and must not touch Canvas pages at all.
   @wip @check @security @local @development
-  Scenario: An SEO Admin may author News, Events and Utility pages
+  Scenario: An SEO Admin may author every Educare content type
     Given I am a logged in user with the "SEO admin" user
      Then I should be allowed "/node/add/news"
       And I should be allowed "/node/add/event"
+      And I should be allowed "/node/add/program"
       And I should be allowed "/node/add/page"
       And I should be allowed "/admin/content"
-
-  @wip @check @security @local @development
-  Scenario: An SEO Admin may not create or edit a Program
-    Given I am a logged in user with the "SEO admin" user
-     Then I should be refused "/node/add/program"
-     When I go to "/programs/biology"
-      And I wait until the page is loaded
-     Then "h1" should have text "Biology"
-      And I should be refused "/programs/biology/edit"
 
   @wip @check @security @local @development
   Scenario: An SEO Admin may not create or edit a Canvas page
     Given I am a logged in user with the "SEO admin" user
      Then I should be refused "/admin/content/pages"
 
-  # Site Admin administers the site and the global Canvas regions, but the
-  # curriculum is not its to edit.
+  # Site Admin administers the site, its content and the global Canvas regions.
   @wip @check @security @local @development
-  Scenario: A Site Admin administers users, taxonomy and the Canvas pages
+  Scenario: A Site Admin administers users, taxonomy, programs and the Canvas pages
     Given I am a logged in user with the "Site admin" user
      Then I should be allowed "/admin/people"
       And I should be allowed "/admin/structure/taxonomy/manage/degrees/overview"
+      And I should be allowed "/node/add/program"
       And I should be allowed "/admin/content/pages"
-
-  @wip @check @security @local @development
-  Scenario: A Site Admin may not create or edit a Program
-    Given I am a logged in user with the "Site admin" user
-     Then I should be refused "/node/add/program"
-      And I should be refused "/programs/biology/edit"
 
   # Content Admin is the role that owns the Educare vocabularies - Degrees,
   # Program type, Study level, Event Categories, News Categories.

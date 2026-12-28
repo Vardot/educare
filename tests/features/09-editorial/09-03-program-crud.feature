@@ -13,10 +13,7 @@ Feature: Editorial - Program create, read, update and delete
   # The scenario deletes what it created; the 20 shipped demo programs are never
   # edited or deleted here.
 
-  # @wip on the UPDATE half: the field_degrees checkboxes do not persist through a
-  # re-save, so "B.S. checked / Ph.D. unchecked" fails when read back off the edit
-  # form. Parked rather than weakened - it may be a real Programs form defect.
-  @wip @check @crud @local @development
+  @check @crud @local @development
   Scenario: A Program can be created, read, updated and deleted
     Given I am a logged in user with the "webmaster" user
     # CREATE - a Graduate program in Sciences awarding two degrees.

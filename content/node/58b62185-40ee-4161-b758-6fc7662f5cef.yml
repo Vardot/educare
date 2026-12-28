@@ -25,6 +25,9 @@ default:
   title:
     -
       value: 'Students Return From Semester Abroad With Stories From Four Continents'
+  created:
+    -
+      value: 1791190800
   promote:
     -
       value: false

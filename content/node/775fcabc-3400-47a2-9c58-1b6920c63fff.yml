@@ -24,6 +24,9 @@ default:
   title:
     -
       value: 'First-Year Students Reflect on Their First Semester on Campus'
+  created:
+    -
+      value: 1797238800
   promote:
     -
       value: false
