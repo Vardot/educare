@@ -874,6 +874,22 @@ config:
     views.view.search:
       setProperties:
         display.default.display_options.filters.search_api_fulltext.expose.placeholder: 'Search by keyword'
+        # Visitors find the pages in the language they read, not every translation.
+        display.default.display_options.filters.search_api_language:
+          id: search_api_language
+          table: search_api_index_content
+          field: search_api_language
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api_language
+          operator: in
+          value:
+            '***LANGUAGE_language_interface***': '***LANGUAGE_language_interface***'
+            und: und
+            zxx: zxx
+          group: 1
+          exposed: false
         # Results with the same relevance keep one order, so that none is on two pages.
         display.default.display_options.sorts.created:
           id: created
