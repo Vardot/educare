@@ -126,12 +126,10 @@ default:
     inputs:
       label: Event filters
       label_display: '0'
-    component_version: fc733bd7999dda1d
   - parent_uuid: b4ffbe66-3f02-46b2-9632-b957aece47af
     slot: col_1
     uuid: b6f0f1a4-3d55-4c2e-9f6f-5c3b7a0e9d21
     component_id: block.views_block.events-block_1
-    component_version: 9e5fa8961a428d5e
     inputs:
       label: Upcoming events
       label_display: '0'
