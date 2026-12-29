@@ -698,6 +698,13 @@ config:
         display.block_1.display_options.exposed_form.options.component_id: vartheme_bs5_educare:views-exposed-filters
         display.default.display_options.title: Upcoming Events
         display.block_1.display_options.title: Upcoming Events
+        # One event in a row on tablets, two from 992 pixels.
+        display.default.display_options.style.options.prop_mappings.col_md: ''
+        display.default.display_options.style.options.prop_mappings.col_lg: col-lg-6
+        display.block_1.display_options.style.options.prop_mappings.col_md: ''
+        display.block_1.display_options.style.options.prop_mappings.col_lg: col-lg-6
+        display.related.display_options.style.options.prop_mappings.col_md: ''
+        display.related.display_options.style.options.prop_mappings.col_lg: col-lg-6
         display.block_1.display_options.link_display: custom_url
         display.block_1.display_options.link_url: events
         display.page_2.display_options.title: Past Events

@@ -452,7 +452,6 @@ default:
     -
       uuid: 09ab5c83-bd5a-4a6a-af49-3890f950c204
       component_id: block.views_block.events-latest
-      component_version: 6ed1e9aa7565cbad
       parent_uuid: 382c783a-faa4-4025-b573-ceca36e88a5f
       slot: col_1
       inputs:

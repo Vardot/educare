@@ -373,7 +373,6 @@ default:
     -
       uuid: 700900f6-530f-4ab7-a852-d422428ba206
       component_id: block.views_block.events-latest
-      component_version: 6ed1e9aa7565cbad
       parent_uuid: 7f1747d3-dd5c-4c38-b93f-31a5514a1d0d
       slot: col_1
       inputs:

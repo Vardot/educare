@@ -324,7 +324,6 @@ default:
     -
       uuid: 953a2b08-c245-4651-a6d3-4eaebcf0538a
       component_id: block.views_block.events-latest
-      component_version: 6ed1e9aa7565cbad
       parent_uuid: a1b85817-fe67-44e3-815f-870eac3a42da
       slot: col_1
       inputs:
@@ -336,7 +335,6 @@ default:
     -
       uuid: bb03ec20-97ec-4b96-af89-6bdff265a414
       component_id: block.views_block.news-featured
-      component_version: e096bc92df683e11
       parent_uuid: a1b85817-fe67-44e3-815f-870eac3a42da
       slot: col_2
       inputs:

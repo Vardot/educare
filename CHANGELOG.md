@@ -14,6 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Follow the components of Vartheme BS5 Educare 1.0.19
   ([#3639443](https://git.drupalcode.org/project/educare/-/work_items/3639443)).
 
+### Fixed
+- Finish the installation when another language than English is chosen in the installer. Before, it stopped
+  while the pages were created
+  ([#3639444](https://git.drupalcode.org/project/educare/-/work_items/3639444)).
+- Show the events in one column on tablets, so that long titles have room
+  ([#3639444](https://git.drupalcode.org/project/educare/-/work_items/3639444)).
+
 ## [1.0.18] - 2026-12-29
 ### Fixed
 - Give every button and menu link an address that opens the right page
