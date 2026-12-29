@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- List the programs and the search results in the language of the page
+  ([#3639443](https://git.drupalcode.org/project/educare/-/work_items/3639443)).
+
+### Changed
+- Follow the components of Vartheme BS5 Educare 1.0.19
+  ([#3639443](https://git.drupalcode.org/project/educare/-/work_items/3639443)).
 
 ## [1.0.18] - 2026-12-29
 ### Fixed
