@@ -7,6 +7,61 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.18] - 2026-12-29
+### Fixed
+- Give every button and menu link an address that opens the right page
+  ([#3639442](https://git.drupalcode.org/project/educare/-/work_items/3639442)).
+- Write the slides, the cards and the answers of the FAQ for the university. Before, some described a Drupal
+  site, and all questions had one answer
+  ([#3639442](https://git.drupalcode.org/project/educare/-/work_items/3639442)).
+- Give every news post its own date. Before, the pages of the listing repeated some posts and left out
+  others
+  ([#3639442](https://git.drupalcode.org/project/educare/-/work_items/3639442)).
+- List events as cards on the tag pages, and show their date in the search results
+  ([#3639442](https://git.drupalcode.org/project/educare/-/work_items/3639442)).
+- Keep one order in the search results. Before, some results showed twice, and others never
+  ([#3639442](https://git.drupalcode.org/project/educare/-/work_items/3639442)).
+- Show the title of every page: error pages, web forms, tag pages, listings and profiles had none
+  ([#3622825](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3622825)).
+- Repair display faults on phones: the text on hero slides, featured and overlay cards, the checkboxes of
+  web forms, and the side spacing of sections
+  ([#3639255](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639255)).
+- A listing with the short pager and more than one page, for example a tag with more than ten items, no
+  longer answers with an error 500
+  ([#3639255](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639255)).
+- A change to the header, the footer or another layout can be published right after the installation.
+  Before, it was refused until the caches had been rebuilt
+  ([#3639613](https://git.drupalcode.org/project/varbase_components/-/work_items/3639613)).
+- Empty the caches at the very end of an installation. Before, a visit in its last seconds could leave the
+  new site with the layouts of that moment until the caches were rebuilt
+  ([#3638959](https://git.drupalcode.org/project/varbase_recipes/-/work_items/3638959)).
+- The status report of a new site no longer calls its layouts invalid when cron ran during the installation
+  ([#3638962](https://git.drupalcode.org/project/varbase_recipes/-/work_items/3638962)).
+- The search of a new site finds the text of lists also when cron ran during the installation
+  ([#3638963](https://git.drupalcode.org/project/varbase_recipes/-/work_items/3638963)).
+- Give the search index and the cron an empty session after a response. Publishing a page with a listing or
+  a form no longer logs errors, and the search index gets the whole text of the page
+  ([#3638961](https://git.drupalcode.org/project/varbase_recipes/-/work_items/3638961)).
+- Give new sites the fallback text format of Drupal. Before, a text that was saved without a format was not
+  printed, and the log got an alert
+  ([#3629533](https://git.drupalcode.org/project/varbase_editor_base/-/work_items/3629533)).
+- Load an image as soon as its edge shows, like the next card of a slider. Before, the edge stayed empty
+  ([#3639155](https://git.drupalcode.org/project/drimage_improved/-/work_items/3639155)).
+- Show an image with a fixed aspect ratio, like in a list of podcast episodes, on a development site.
+  Before, an error stood in its place
+  ([#3639157](https://git.drupalcode.org/project/drimage_improved/-/work_items/3639157)).
+- Call the link to the Drupal CMS documentation "Documentation". Before, the administration menu had two
+  entries called "Help"
+  ([#3634043](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634043)).
+- Show the text of a hero slide in full on phones, and let the image fill the slide. The button was cut off
+  on a small screen
+  ([#3639254](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639254)).
+- Leave the icon out of the names of the social links. A screen reader read the icon out as part of the name
+  ([#3639253](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639253)).
+### Changed
+- Require Varbase Admin Base 1.0.11, Varbase Content Base 1.0.10, Varbase Editor Base 1.0.4, Varbase Demo
+  Content 1.0.2 and Vartheme BS5 Educare 1.0.18.
+
 ## [1.0.17] - 2026-12-28
 ### Fixed
 - A visit during the installation no longer leaves the new site on an HTTP 500 until the caches are rebuilt:
@@ -257,7 +312,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Educare site template recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.17...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.18...1.0.x
+[1.0.18]: https://git.drupalcode.org/project/educare/-/compare/1.0.17...1.0.18
 [1.0.17]: https://git.drupalcode.org/project/educare/-/compare/1.0.16...1.0.17
 [1.0.16]: https://git.drupalcode.org/project/educare/-/compare/1.0.15...1.0.16
 [1.0.15]: https://git.drupalcode.org/project/educare/-/compare/1.0.14...1.0.15
