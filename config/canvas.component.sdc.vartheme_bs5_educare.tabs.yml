@@ -5,7 +5,7 @@ dependencies:
     - options
   theme:
     - vartheme_bs5_educare
-active_version: ead44d287f956a39
+active_version: 1848fe8ad6b117c8
 versioned_properties:
   active:
     settings:
@@ -17,8 +17,56 @@ versioned_properties:
             allowed_values_function: canvas_load_allowed_values_for_component_prop
           field_instance_settings: {  }
           field_widget: options_select
+          default_value:
+            -
+              value: pills
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        active_bg:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: default
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        border_color:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: default
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions:
+        items:
+          title: 'Tab items'
+          description: 'One Tab Item for each tab.'
+        panes:
+          title: 'Tab panes'
+          description: 'One Tab Pane for each Tab Item, in the same order. Leave empty to use the tabs as plain links.'
+  ead44d287f956a39:
+    settings:
+      prop_field_definitions:
+        shape:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
           default_value: null
           expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
     fallback_metadata:
       slot_definitions: {  }
 label: Tabs
