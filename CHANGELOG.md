@@ -6,22 +6,43 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [1.0.19] - 2026-12-30
 ### Added
+- Support languages that are written from right to left, such as Arabic and Hebrew, in every component
+  ([#3639258](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639258)).
 - List the programs and the search results in the language of the page
   ([#3639443](https://git.drupalcode.org/project/educare/-/work_items/3639443)).
-
-### Changed
-- Follow the components of Vartheme BS5 Educare 1.0.19
-  ([#3639443](https://git.drupalcode.org/project/educare/-/work_items/3639443)).
+- Build tabs in Drupal Canvas, with the new components Tab Item and Tab Pane
+  ([#3639259](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639259)).
+- CTA: set the size of the button, and open its link in a new tab
+  ([#3639259](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639259)).
 
 ### Fixed
+- Show the errors of a form at its fields only, and every message below the header. Before, a large list of
+  all errors stood above the header
+  ([#3639263](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639263)).
 - Give a valid and an invalid form field the light border of the design
   ([#3639446](https://git.drupalcode.org/project/educare/-/work_items/3639446)).
 - Finish the installation when another language than English is chosen in the installer. Before, it stopped
   while the pages were created
   ([#3639444](https://git.drupalcode.org/project/educare/-/work_items/3639444)).
+- Follow the components of Vartheme BS5 Educare, so a new site has one version of each component
+  ([#3639443](https://git.drupalcode.org/project/educare/-/work_items/3639443)).
+- CTA: the text and the address of the button are empty by default. They were "bg-none"
+  ([#3639259](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639259)).
+- Field Tags: print the label as its heading, and put the utility classes on the wrapper
+  ([#3639259](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639259)).
 - Show the events in one column on tablets, so that long titles have room
   ([#3639444](https://git.drupalcode.org/project/educare/-/work_items/3639444)).
+- Show the icons on the password page. On a development site, the page stopped with an error
+  ([#3639259](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639259)).
+- Card Hero: print the content of the slots "Actions" and "Card media". Before, a component that was dropped
+  into them did not show
+  ([#3639262](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639262)).
+
+### Changed
+- Require Vartheme BS5 Educare 1.0.19.
 
 ## [1.0.18] - 2026-12-29
 ### Fixed
@@ -328,7 +349,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Educare site template recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.18...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.19...1.0.x
+[1.0.19]: https://git.drupalcode.org/project/educare/-/compare/1.0.18...1.0.19
 [1.0.18]: https://git.drupalcode.org/project/educare/-/compare/1.0.17...1.0.18
 [1.0.17]: https://git.drupalcode.org/project/educare/-/compare/1.0.16...1.0.17
 [1.0.16]: https://git.drupalcode.org/project/educare/-/compare/1.0.15...1.0.16

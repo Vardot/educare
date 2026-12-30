@@ -27,7 +27,7 @@ Educare recipe and drive the whole site through the browser.
 | `03-events` | Events listing (12-per-page summary, Search-by-keyword + Type filters, no Industry) and an Event page. |
 | `04-programs` | Programs listing (Undergraduate/Graduate toggle, keyword filter) and a Program page (degrees, sections, CTA). |
 | `05-exposed-filters` | The exposed filter form is present on News/Events/Programs and absent on non-listing pages (form-scoped). |
-| `06-contact` | The Contact Us page renders a working contact form. |
+| `06-contact` | The Contact Us page renders a working contact form. Its errors stand at the fields, and the thank-you text is in view. |
 
 ## Run against a live Educare site
 
