@@ -75,10 +75,10 @@ Feature: Website Base Requirements - Main navigation and footer
     Given I am an anonymous user
      When I go to "/"
       And I wait until the page is loaded
-     Then the "Linkedin" link should be visible
-      And the "Facebook" link should be visible
-      And the "Instagram" link should be visible
-      And the "X-Twitter" link should be visible
+     Then the "Linkedin (opens in a new tab)" link should be visible
+      And the "Facebook (opens in a new tab)" link should be visible
+      And the "Instagram (opens in a new tab)" link should be visible
+      And the "X-Twitter (opens in a new tab)" link should be visible
 
   # The newsletter block is a call to action, not a form: its Subscribe button
   # sends the visitor to the Newsletter Subscribe form. Asserting the destination
