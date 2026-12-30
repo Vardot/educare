@@ -73,7 +73,7 @@ Feature: Quality - Accessibility structure
     Given I am an anonymous user
      When I go to "/"
       And wait
-     Then the element "nav.navbar" should pass an accessibility audit
+     Then the element ".navbar" should pass an accessibility audit
 
   @a11y @local @development @staging @production
   Scenario: The breadcrumb and the share block on a program page are accessible
