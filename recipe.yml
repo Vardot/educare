@@ -265,9 +265,9 @@ config:
             --bs-secondary-bg-subtle: var(--bs-secondary);
             --bs-focus-ring-color: color-mix(in srgb, var(--bs-primary) calc(var(--bs-focus-ring-opacity, 0.25) * 100%), transparent);
             --bs-form-valid-color: var(--bs-success);
-            --bs-form-valid-border-color: var(--bs-success);
+            --bs-form-valid-border-color: var(--bs-success-border-subtle);
             --bs-form-invalid-color: var(--bs-danger);
-            --bs-form-invalid-border-color: var(--bs-danger);
+            --bs-form-invalid-border-color: var(--bs-danger-border-subtle);
           }
 
           /* Links: Bootstrap colours them from --bs-link-color-rgb. */

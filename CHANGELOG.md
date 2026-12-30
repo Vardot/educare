@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   ([#3639443](https://git.drupalcode.org/project/educare/-/work_items/3639443)).
 
 ### Fixed
+- Give a valid and an invalid form field the light border of the design
+  ([#3639446](https://git.drupalcode.org/project/educare/-/work_items/3639446)).
 - Finish the installation when another language than English is chosen in the installer. Before, it stopped
   while the pages were created
   ([#3639444](https://git.drupalcode.org/project/educare/-/work_items/3639444)).
