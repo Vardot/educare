@@ -33,6 +33,8 @@ Feature: Editorial - Utility page create, read, update and delete
       And I submit by id "edit-submit"
       And I wait until the page is loaded
      Then I should see "Utility page Functional testing suite - utility page has been created."
+    # The message stands in the content, below the header.
+      And "main .alert-success" should have a count of 1
 
     # READ - re-read the page at the alias it was given, as an anonymous visitor,
     # so the assertion is on what the public gets.
