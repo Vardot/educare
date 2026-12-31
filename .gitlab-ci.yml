@@ -386,6 +386,9 @@ workflow:
     - $DPHP '\Drupal::service("module_installer")->uninstall(["antibot"]);' || true
     - $DPHP '\Drupal::configFactory()->getEditable("user.flood")->set("ip_limit", 1000000)->save();'
     - $DPHP '\Drupal::configFactory()->getEditable("user.flood")->set("user_limit", 1000000)->save();'
+    # The test machine cannot send mail. Without this, "Unable to send email."
+    # stands at the top of the page after every form that was sent.
+    - $DPHP '\Drupal::configFactory()->getEditable("symfony_mailer_lite.symfony_mailer_lite_transport.native")->set("plugin", "null")->save();'
     - $DPHP '\Drupal::configFactory()->getEditable("system.logging")->set("error_level", "all")->save();'
     - $DR cache:rebuild
     # Cron fills the search index and publishes the sitemap. Without it, the first
