@@ -374,6 +374,9 @@ workflow:
     - $DRUSH pm:uninstall antibot -y || true
     - $DRUSH config:set user.flood ip_limit 1000000 -y
     - $DRUSH config:set user.flood user_limit 1000000 -y
+    # The test machine cannot send mail. Without this, "Unable to send email."
+    # stands at the top of the page after every form that was sent.
+    - $DRUSH php:eval '\Drupal::configFactory()->getEditable("symfony_mailer_lite.symfony_mailer_lite_transport.native")->set("plugin", "null")->save();'
     - $DRUSH config:set system.logging error_level all -y
     - $DRUSH cache:rebuild
     # Cron fills the search index and publishes the sitemap. Without it, the first
