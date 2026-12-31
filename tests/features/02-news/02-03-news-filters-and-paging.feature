@@ -25,8 +25,8 @@ Feature: News - Filtering and paging the news listing
      When I go to "/news"
       And I wait until the page is loaded
       And I remember the result total
-     Then I should see text matching "Shown articles: 1-12 of \d+"
-     When I fill in "Search by" with "robotics"
+     Then I should see text matching "Showing 1-12 of \d+"
+     When I fill in "Search by keyword" with "robotics"
       And I click the "Apply Filter" button
       And I wait until the page is loaded
      Then the result total should be smaller than before
@@ -74,7 +74,7 @@ Feature: News - Filtering and paging the news listing
      When I go to "/news"
       And I wait until the page is loaded
       And I remember the result total
-      And I fill in "Search by" with "robotics"
+      And I fill in "Search by keyword" with "robotics"
       And I click the "Apply Filter" button
       And I wait until the page is loaded
      Then the result total should be smaller than before
@@ -94,7 +94,7 @@ Feature: News - Filtering and paging the news listing
       And the "news cards" should have a count of 12
      When I click on the link with the title "Go to page 2"
       And I wait until the page is loaded
-     Then I should see text matching "Shown articles: 13-\d+ of \d+"
+     Then I should see text matching "Showing 13-\d+ of \d+"
       And the "news cards" should have a count of 3
 
   # Articles published in the same second have no order of their own: they would

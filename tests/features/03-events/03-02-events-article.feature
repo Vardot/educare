@@ -5,7 +5,7 @@ Feature: Events - Event page
       So that I can read about an event and find more.
 
   # An Event full page renders its title and body, a date/location details card
-  # and an "Events You May Also Like" related section - it must NOT render as an
+  # and an "Events you may also like" related section - it must NOT render as an
   # empty content region (the Canvas full template regression).
   @check @local @development @staging @production
   Scenario: An event page renders its title, details and related events
@@ -15,7 +15,7 @@ Feature: Events - Event page
      Then the page should have a main landmark
       And I should see "Global Education Forum"
       And I should see "Location:"
-      And I should see "Events You May Also Like"
+      And I should see "Events you may also like"
 
   @check @local @development @staging @production
   Scenario: An event page links back to the Events section

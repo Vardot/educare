@@ -31,5 +31,6 @@ Feature: Events - Events listing
       And I wait until the page is loaded
      Then "main form.views-exposed-form" should be visible
       And I should see "Search by keyword"
+      And "main input[placeholder='Enter keyword...']" should be visible
       And I should see "Type"
       And I should not see text matching "Industry" in the "main form.views-exposed-form" element
