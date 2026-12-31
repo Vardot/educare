@@ -112,7 +112,8 @@ admins can edit it.
 The Brand kit colours are the Bootstrap 5.3 colour variables themselves, with Bootstrap's names
 (`--bs-primary`, `--bs-body-bg`, `--bs-link-color`...), set to the colours the theme renders:
 
-- Theme colours: Primary, Secondary, Success, Info, Warning, Danger, Light, Dark.
+- Theme colours: Primary, Accent, Secondary, Success, Info, Warning, Danger, Light, Dark. Accent is
+  the colour of the primary buttons and of the lines and dots of the design.
 - Page colours: Body text, Body background, Emphasis, Secondary text and background, Tertiary
   text and background, Headings, Link, Link hover, Border, Code, Highlight text and background.
 - Named colours: Blue, Indigo, Purple, Pink, Red, Orange, Yellow, Green, Teal, Cyan, White, Black,

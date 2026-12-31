@@ -7,10 +7,10 @@ cssVariable: '--bs-secondary-color'
 value:
   colorSpace: srgb
   components:
-    - 0.019608
-    - 0.031373
-    - 0.2
-  alpha: 0.75
-  hex: '#050833'
+    - 0.25098
+    - 0.266667
+    - 0.337255
+  alpha: 1.0
+  hex: '#404456'
 displayFormat: rgb
 weight: 11
