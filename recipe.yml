@@ -676,10 +676,25 @@ config:
     klaro.texts:
       simpleConfigUpdate:
         consentModal.privacyPolicy.url: internal:/privacy-policy
+    # No sign after a mail address or a phone number.
+    extlink.settings:
+      simpleConfigUpdate:
+        extlink_mailto_class: '0'
+        extlink_tel_class: '0'
     views.view.news:
       simpleConfigUpdate:
         display.all.display_options.style.options.component_id: vartheme_bs5_educare:grid
+        # The words of the filter row and of the number of results.
+        display.all.display_options.filters.search_title.expose.label: 'Search by keyword'
+        display.all.display_options.exposed_form.options.bef.filter.search_title.advanced.placeholder_text: 'Enter keyword...'
+        display.all.display_options.exposed_form.options.bef.filter.search_title.advanced.hide_label: false
+        display.all.display_options.exposed_form.options.bef.filter.field_news_categories_target_id.advanced.rewrite.filter_rewrite_values: 'All|Select type'
+        display.all.display_options.exposed_form.options.bef.filter.field_news_categories_target_id.advanced.rewrite.filter_rewrite_values_key: true
+        display.all.display_options.exposed_form.options.bef.filter.field_tags_target_id.advanced.rewrite.filter_rewrite_values: 'All|Select industry'
+        display.all.display_options.exposed_form.options.bef.filter.field_tags_target_id.advanced.rewrite.filter_rewrite_values_key: true
+        display.all.display_options.header.result.content: '<span class="vb-result-summary"><span class="vb-result-summary__count">Showing @start-@end of @total</span></span>'
         display.latest.display_options.style.options.component_id: vartheme_bs5_educare:views-view-grid
+        display.related.display_options.row.options.view_mode: impressed_card_medium
         display.related.display_options.style.options.component_id: vartheme_bs5_educare:views-view-grid
         display.related.display_options.style.options.prop_mappings:
           grid_utility_classes: g-4
@@ -698,7 +713,18 @@ config:
         display.block_1.display_options.exposed_form.options.component_id: vartheme_bs5_educare:views-exposed-filters
         display.default.display_options.title: Upcoming Events
         display.block_1.display_options.title: Upcoming Events
-        # One event in a row on tablets, two from 992 pixels.
+        display.default.display_options.exposed_form.type: bef
+        display.default.display_options.exposed_form.options.bef.filter.search_title.advanced.hide_label: false
+        display.default.display_options.exposed_form.options.bef.filter.field_event_categories_target_id.advanced.rewrite.filter_rewrite_values: 'All|Select type'
+        display.default.display_options.exposed_form.options.bef.filter.field_event_categories_target_id.advanced.rewrite.filter_rewrite_values_key: true
+        display.block_1.display_options.exposed_form.type: bef
+        display.block_1.display_options.exposed_form.options.bef.filter.search_title.advanced.hide_label: false
+        display.block_1.display_options.exposed_form.options.bef.filter.field_event_categories_target_id.advanced.rewrite.filter_rewrite_values: 'All|Select type'
+        display.block_1.display_options.exposed_form.options.bef.filter.field_event_categories_target_id.advanced.rewrite.filter_rewrite_values_key: true
+        # One event in a row on tablets, two from 992 pixels, the rows close to each other.
+        display.default.display_options.style.options.prop_mappings.grid_utility_classes: 'gx-4 gy-3'
+        display.block_1.display_options.style.options.prop_mappings.grid_utility_classes: 'gx-4 gy-3'
+        display.related.display_options.style.options.prop_mappings.grid_utility_classes: 'gx-4 gy-3'
         display.default.display_options.style.options.prop_mappings.col_md: ''
         display.default.display_options.style.options.prop_mappings.col_lg: col-lg-6
         display.block_1.display_options.style.options.prop_mappings.col_md: ''
@@ -880,7 +906,7 @@ config:
         source_local_id: facet_block:search_category
     views.view.search:
       setProperties:
-        display.default.display_options.filters.search_api_fulltext.expose.placeholder: 'Search by keyword'
+        display.default.display_options.filters.search_api_fulltext.expose.placeholder: 'Search by keyword...'
         # Visitors find the pages in the language they read, not every translation.
         display.default.display_options.filters.search_api_language:
           id: search_api_language
@@ -1177,7 +1203,7 @@ config:
                   remember_roles:
                     authenticated: authenticated
                   expose_fields: false
-                  placeholder: 'Search by keyword'
+                  placeholder: 'Search by keyword...'
                   searched_fields_id: search_api_fulltext_searched_fields
                   value_maxlength: 128
                   value_max_words: null
