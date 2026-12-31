@@ -34,7 +34,7 @@ function absolute(world, path) {
  * Example #2: When I select "Technology" from the "Industry" filter
  * Example #3: And I select "Sciences" from the "Type" filter
  * Example #4: When we select "Conference" from the "Type" filter
- * Example #5: And I select "- Any -" from the "Type" filter
+ * Example #5: And I select "Select type" from the "Type" filter
  */
 When(/^(?:I |we )*select "([^"]*)" from the "([^"]*)" filter$/, async function (option, label) {
   const form = this.page.locator('main form.views-exposed-form');
@@ -63,11 +63,11 @@ async function cardHref(page, name) {
   return page.evaluate((cardName) => {
     const wanted = cardName.trim().toLowerCase();
     const links = Array.from(document.querySelectorAll('.view a[href]'));
-    // A News card's accessible name is "<title> <date>", an Events or Programs
-    // card's is just the title, so match on the leading title.
+    // A News card's accessible name is "<date> <title>", an Events or Programs
+    // card's is just the title, so match on the title at the start or the end.
     const hit = links.find((a) => {
       const label = (a.getAttribute('aria-label') || a.textContent || '').trim().toLowerCase();
-      return label === wanted || label.startsWith(wanted);
+      return label.startsWith(wanted) || label.endsWith(wanted);
     });
     return hit ? hit.getAttribute('href') : null;
   }, name);
@@ -173,7 +173,7 @@ Then(/^the canonical url should end with "([^"]*)"$/, async function (path) {
   assert.ok(href.endsWith(path), `The canonical url is "${href}", which does not end with "${path}".`);
 });
 
-/** Read the "Showing 1-12 of 38" / "Shown articles: 1-12 of 15" total. */
+/** Read the total of "Showing 1-12 of 38". */
 async function resultTotal(page) {
   return page.evaluate(() => {
     const text = (document.querySelector('.view-header') || document.body).textContent || '';
@@ -276,10 +276,10 @@ When(/^(?:I |we )*remember the first card title$/, async function () {
  * content it is given, whatever that content happens to be today.
  *
  * Example #1: When I fill in "Search by keyword" with the remembered card title
- * Example #2: And I fill in "Search by" with the remembered card title
+ * Example #2: And we fill in "Search by keyword" with the remembered card title
  * Example #3: When we fill in "Search by keyword" with the remembered card title
  * Example #4: And I fill in "Search by keyword" with the remembered card title
- * Example #5: Given I fill in "Search by" with the remembered card title
+ * Example #5: Given I fill in "Search by keyword" with the remembered card title
  */
 When(/^(?:I |we )*fill in "([^"]*)" with the remembered card title$/, async function (label) {
   if (!this.educareFirstCardTitle) {
@@ -424,7 +424,7 @@ Then(/^the "([^"]*)" should have a count of (\d+)(?: within (\d+) seconds?)?$/, 
  * Assert text is or is not inside a registered region — scoping the assertion so
  * the same words elsewhere on the page cannot stand in for it.
  *
- * Example #1: Then I should see "Quicklinks" in the "footer" region
+ * Example #1: Then I should see "Subscribe to Our Newsletters" in the "footer" region
  * Example #2: Then I should see "News" in the "breadcrumb" region
  * Example #3: And I should not see "Apply Filter" in the "footer" region
  * Example #4: Then I should see "About" in the "site header" region
@@ -616,13 +616,16 @@ Then(/^(?:the page should have|(?:I |we )*should have) a working footer$/, async
   const footer = this.page.getByRole('contentinfo').first();
   const text = (await footer.textContent().catch(() => '')) || '';
   const expected = [
-    'Subscribe to Our Newsletters', 'Quicklinks',
+    'Subscribe to Our Newsletters',
     'About', 'Programs', 'Admissions', 'Research', 'Student Life', 'News',
   ];
   for (const item of expected) {
     if (!text.includes(item)) {
       throw friendly(`Footer is missing "${item}".`, 'Check the Canvas Footer region and the Secondary menu.');
     }
+  }
+  if ((await footer.getByRole('navigation', { name: 'Quicklinks' }).count()) === 0) {
+    throw friendly('Footer is missing the Quicklinks menu.', 'Check the Canvas Footer region and the Secondary menu.');
   }
   for (const network of ['Linkedin', 'Facebook', 'Instagram', 'X-Twitter']) {
     if ((await footer.getByRole('link', { name: network }).count()) === 0) {

@@ -5,8 +5,8 @@ Feature: News - News article
       So that I can read a story and find more like it.
 
   # A News full page renders its title and lead paragraph, a "Share" block and a
-  # "Stories You May Also Like" related section. The featured image renders
-  # through drimage as a 16:9 hero.
+  # "Stories you may also like" related section, whose stories are cards with a
+  # picture. The featured image renders through drimage as a wide picture.
   @check @local @development @staging @production
   Scenario: A news article renders its title, share and related stories
     Given I am an anonymous user
@@ -14,7 +14,8 @@ Feature: News - News article
       And I wait until the page is loaded
      Then the page should have a main landmark
       And I should see "Share"
-      And I should see "Stories You May Also Like"
+      And I should see "Stories you may also like"
+      And "main .view-news .card-impressed img" should be visible
       And "main img" should be visible
 
   # The article page carries a breadcrumb back to the News listing.

@@ -43,15 +43,15 @@ Feature: Website Base Requirements - Main navigation and footer
       And the link "Events" with the href "/events" within the element "header[role='banner']" should exist
       And the link "Contact Us" with the href "/contact-us" within the element "header[role='banner']" should exist
 
-  # The footer carries a Quicklinks column repeating the main sections, the
-  # institution's contact details and the social profiles. Each is asserted
+  # The footer carries a menu (named Quicklinks for screen readers) that repeats
+  # the main sections, the institution's contact details and the social profiles. Each is asserted
   # inside the footer landmark so a match in page copy cannot stand in for it.
   @check @local @development @staging @production
   Scenario: The footer repeats the main sections as quicklinks
     Given I am an anonymous user
      When I go to "/"
       And I wait until the page is loaded
-     Then I should see "Quicklinks" in the "footer" region
+     Then "footer[role='contentinfo'] nav[aria-label='Quicklinks']" should be visible
       And the link "About" with the href "/about" within the element "footer[role='contentinfo']" should exist
       And the link "Programs" with the href "/programs" within the element "footer[role='contentinfo']" should exist
       And the link "Admissions" with the href "/admissions" within the element "footer[role='contentinfo']" should exist
