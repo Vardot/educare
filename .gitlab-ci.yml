@@ -97,7 +97,7 @@ workflow:
 # caches. The functional jobs pull this (see .functional_cache) so they skip the
 # whole host build and only restore the DB dump. One host now, so ONE key.
 .build_cache: &build_cache
-  key: "educare-cms-build-v1-$CI_COMMIT_REF_SLUG"
+  key: "educare-cms-build-v2-$CI_COMMIT_REF_SLUG"
   paths:
     - .cache/composer
     - .cache/ms-playwright
@@ -105,7 +105,7 @@ workflow:
     - node_modules
 
 .functional_cache: &functional_cache
-  key: "educare-cms-build-v1-$CI_COMMIT_REF_SLUG"
+  key: "educare-cms-build-v2-$CI_COMMIT_REF_SLUG"
   policy: pull
   paths:
     - .cache/composer
