@@ -24,22 +24,23 @@ component_tree:
   d787610c-b5fa-4a52-9530-67825603bfc3:
     uuid: d787610c-b5fa-4a52-9530-67825603bfc3
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
-      container_type: container
-      columns: '100'
-      padding_block_start: pt-4
-      padding_block_end: pb-2
+      container_type: none
+      columns: 75-25
+      padding_block_start: pt-0
+      padding_block_end: pb-0
       section_header: false
       section_footer: false
       aos_once: true
+      gutter: 'gx-4 gy-4'
   5f41a41b-12fa-4b6e-847e-f16f92a2b215:
     parent_uuid: d787610c-b5fa-4a52-9530-67825603bfc3
     slot: col_1
     uuid: 5f41a41b-12fa-4b6e-847e-f16f92a2b215
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text:
         sourceType: entity-field
@@ -48,24 +49,19 @@ component_tree:
   96b00dcc-0e56-45cf-861d-87f49c22b5fd:
     uuid: 96b00dcc-0e56-45cf-861d-87f49c22b5fd
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
-      container_type: container
-      columns: '100'
-      padding_block_start: pt-2
-      padding_block_end: pb-5
+      container_type: none
+      columns: 67-33
+      padding_block_start: pt-0
+      padding_block_end: pb-0
       section_header: false
       section_footer: false
       aos_once: true
-  be42dd83-d4a4-4bc7-93ba-c2d2869dcecb:
-    parent_uuid: 96b00dcc-0e56-45cf-861d-87f49c22b5fd
-    slot: col_1
-    uuid: be42dd83-d4a4-4bc7-93ba-c2d2869dcecb
-    component_id: sdc.vartheme_bs5_educare.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-2
+      margin_block_start: mt-5
+      margin_block_end: mb-5
+      gutter: 'gx-4 gy-4'
   c2a1f3d0-2b3d-4b6b-9a2c-7e6f1a9c8b4e:
     parent_uuid: 96b00dcc-0e56-45cf-861d-87f49c22b5fd
     slot: col_1
