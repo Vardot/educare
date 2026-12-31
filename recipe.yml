@@ -1297,36 +1297,29 @@ config:
           c8d2b3e4-0003-4a03-9a03-000000000101:
             uuid: c8d2b3e4-0003-4a03-9a03-000000000101
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
-              columns: 67-33
+              container_type: none
+              columns: 75-25
               vertical_alignment: align-items-end
-              padding_block_start: pt-4
-              padding_block_end: pb-2
+              padding_block_start: pt-0
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              gutter: 'gx-4 gy-4'
           c8d2b3e4-0003-4a03-9a03-000000000102:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-000000000101
             slot: col_1
             uuid: c8d2b3e4-0003-4a03-9a03-000000000102
             component_id: sdc.vartheme_bs5_educare.heading
-            component_version: 0889e2ce906c3164
+            component_version: 3626c8bf50a3240f
             inputs:
               heading_text:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:program␝title␞␟value
               level: 1
-          c8d2b3e4-0003-4a03-9a03-000000000103:
-            parent_uuid: c8d2b3e4-0003-4a03-9a03-000000000101
-            slot: col_1
-            uuid: c8d2b3e4-0003-4a03-9a03-000000000103
-            component_id: sdc.vartheme_bs5_educare.spacer
-            component_version: 80de1b3919d08f87
-            inputs:
-              size: py-1
           c8d2b3e4-0003-4a03-9a03-000000000104:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-000000000101
             slot: col_1
@@ -1337,8 +1330,8 @@ config:
               text:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:program␝field_description␞␟value
-              text_size: fs-5
               text_color: text-muted
+              text_size: none
           c8d2b3e4-0003-4a03-9a03-000000000105:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-000000000101
             slot: col_2
@@ -1360,20 +1353,21 @@ config:
             component_id: sdc.vartheme_bs5_educare.spacer
             component_version: 80de1b3919d08f87
             inputs:
-              size: py-2
+              size: py-3
           c8d2b3e4-0003-4a03-9a03-000000000107:
             uuid: c8d2b3e4-0003-4a03-9a03-000000000107
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
+              container_type: none
               columns: '100'
               padding_block_start: pt-0
-              padding_block_end: pb-3
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              gutter: 'gx-4 gy-4'
           c8d2b3e4-0003-4a03-9a03-000000000108:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-000000000107
             slot: col_1
@@ -1405,7 +1399,7 @@ config:
             slot: content
             uuid: c8d2b3e4-0003-4a03-9a03-000000000109
             component_id: sdc.vartheme_bs5_educare.badge
-            component_version: 13d91759ac4fcdfe
+            component_version: 765eca69781114e2
             inputs:
               label:
                 sourceType: entity-field
@@ -1423,7 +1417,7 @@ config:
             slot: content
             uuid: c8d2b3e4-0003-4a03-9a03-00000000010a
             component_id: sdc.vartheme_bs5_educare.badge
-            component_version: 13d91759ac4fcdfe
+            component_version: 765eca69781114e2
             inputs:
               label:
                 sourceType: entity-field
@@ -1443,7 +1437,7 @@ config:
             component_id: sdc.vartheme_bs5_educare.spacer
             component_version: 80de1b3919d08f87
             inputs:
-              size: py-2
+              size: py-3
           c8d2b3e4-0003-4a03-9a03-00000000010c:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-000000000107
             slot: col_1
@@ -1469,16 +1463,18 @@ config:
           c8d2b3e4-0003-4a03-9a03-00000000010d:
             uuid: c8d2b3e4-0003-4a03-9a03-00000000010d
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
-              columns: '100'
+              container_type: none
+              columns: 67-33
               padding_block_start: pt-0
-              padding_block_end: pb-5
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              margin_block_start: mt-5
+              gutter: 'gx-4 gy-4'
           c8d2b3e4-0003-4a03-9a03-00000000010e:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-00000000010d
             slot: col_1
@@ -1493,22 +1489,25 @@ config:
           c8d2b3e4-0003-4a03-9a03-00000000010f:
             uuid: c8d2b3e4-0003-4a03-9a03-00000000010f
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
-              columns: 75-25
-              padding_block_start: pt-3
-              padding_block_end: pb-4
+              container_type: none
+              columns: 60-40
+              padding_block_start: pt-0
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              vertical_alignment: align-items-end
+              margin_block_start: mt-section
+              gutter: 'gx-4 gy-4'
           c8d2b3e4-0003-4a03-9a03-000000000110:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-00000000010f
             slot: col_1
             uuid: c8d2b3e4-0003-4a03-9a03-000000000110
             component_id: sdc.vartheme_bs5_educare.heading
-            component_version: 0889e2ce906c3164
+            component_version: 3626c8bf50a3240f
             inputs:
               heading_text: Explore other programs
               level: 2
@@ -1517,9 +1516,9 @@ config:
             slot: col_2
             uuid: c8d2b3e4-0003-4a03-9a03-000000000111
             component_id: sdc.vartheme_bs5_educare.button
-            component_version: a3bdd446d7020573
+            component_version: dd0ecb2e14456315
             inputs:
-              variant: btn-link
+              variant: btn-primary
               outline: false
               size: btn-md
               label: View all programs
@@ -1527,30 +1526,36 @@ config:
                 uri: internal:/programs
                 options: {}
               disabled: false
-              icon: arrow-right
-              icon_first: true
+              icon: chevron-right
+              icon_first: false
               alignment: right
               full_width: false
               radius: rounded-pill
+              icon_circle: true
+              icon_circle_white_text: false
+              icon_circle_grow: true
           c8d2b3e4-0003-4a03-9a03-000000000112:
             uuid: c8d2b3e4-0003-4a03-9a03-000000000112
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
+              container_type: none
               columns: '100'
               padding_block_start: pt-0
-              padding_block_end: pb-5
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              margin_block_start: mt-section
+              margin_block_end: mb-5
+              gutter: 'gx-4 gy-4'
           c8d2b3e4-0003-4a03-9a03-000000000113:
             parent_uuid: c8d2b3e4-0003-4a03-9a03-000000000112
             slot: col_1
             uuid: c8d2b3e4-0003-4a03-9a03-000000000113
             component_id: sdc.vartheme_bs5_educare.cta
-            component_version: 5e15d2b8bbbe566b
+            component_version: 98a4810c5c8088ef
             inputs:
               bg_edge2edge: false
               heading_text: Ready to take the next step?
@@ -1578,23 +1583,24 @@ config:
           ea11f0a1-4444-4a44-9444-e0e1e2e3f402:
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f402
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
-              columns: 67-33
+              container_type: none
+              columns: 75-25
               vertical_alignment: align-items-end
-              padding_block_start: pt-4
-              padding_block_end: pb-3
+              padding_block_start: pt-0
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              gutter: 'gx-4 gy-4'
           ea11f0a1-4444-4a44-9444-e0e1e2e3f403:
             parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f402
             slot: col_1
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f403
             component_id: sdc.vartheme_bs5_educare.heading
-            component_version: 0889e2ce906c3164
+            component_version: 3626c8bf50a3240f
             inputs:
               heading_text:
                 sourceType: entity-field
@@ -1616,19 +1622,27 @@ config:
               share_title:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:event␝title␞␟value
+          f4939d20-f883-55e9-a4e2-c6df2734c69a:
+            uuid: f4939d20-f883-55e9-a4e2-c6df2734c69a
+            component_id: sdc.vartheme_bs5_educare.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-3
           ea11f0a1-4444-4a44-9444-e0e1e2e3f405:
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f405
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
+              container_type: none
               columns: 67-33
-              padding_block_start: pt-2
-              padding_block_end: pb-5
+              padding_block_start: pt-0
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              margin_block_start: mt-5
+              gutter: 'gx-4 gy-4'
           ea11f0a1-4444-4a44-9444-e0e1e2e3f406:
             parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f405
             slot: col_1
@@ -1643,8 +1657,8 @@ config:
             parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f405
             slot: col_2
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f407
-            component_id: sdc.vartheme_bs5_educare.card-text
-            component_version: e029fefa26d20f4f
+            component_id: sdc.vartheme_bs5_educare.card-action-text
+            component_version: b66d7dffa42a9998
             inputs:
               card_border: false
               background_color: bg-dark
@@ -1653,6 +1667,7 @@ config:
               corner_style: rounded-0
               equal_height: false
               stretched_link: false
+              show_action_icon: false
           ea11f0a1-4444-4a44-9444-e0e1e2e3f408:
             parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f407
             slot: content
@@ -1666,16 +1681,20 @@ config:
                 adapter: unix_to_date
               text_color: text-white
               size: fs-5
-          ea11f0a1-4444-4a44-9444-e0e1e2e3f409:
+          ed1e974e-6099-544a-b7bb-284c89b84157:
             parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f407
             slot: content
-            uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f409
-            component_id: sdc.vartheme_bs5_educare.spacer
-            component_version: 80de1b3919d08f87
+            uuid: ed1e974e-6099-544a-b7bb-284c89b84157
+            component_id: sdc.vartheme_bs5_educare.group
+            component_version: aef7f7b22127c944
             inputs:
-              size: py-2
+              direction: vertical
+              gap: gap-0
+              wrap: wrap
+              align_items: align-items-stretch
+              justify_content: justify-content-start
           ea11f0a1-4444-4a44-9444-e0e1e2e3f410:
-            parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f407
+            parent_uuid: ed1e974e-6099-544a-b7bb-284c89b84157
             slot: content
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f410
             component_id: sdc.vartheme_bs5_educare.text
@@ -1683,9 +1702,9 @@ config:
             inputs:
               text: 'Location:'
               text_size: fs-6
-              text_color: text-white
+              text_color: text-muted
           ea11f0a1-4444-4a44-9444-e0e1e2e3f411:
-            parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f407
+            parent_uuid: ed1e974e-6099-544a-b7bb-284c89b84157
             slot: content
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f411
             component_id: sdc.vartheme_bs5_educare.text
@@ -1695,26 +1714,13 @@ config:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:event␝field_location␞␟value
               text_size: fs-6
-              text_color: text-white
-          ea11f0a1-4444-4a44-9444-e0e1e2e3f412:
-            uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f412
-            component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
-            inputs:
-              bg_edge2edge: false
-              container_type: container
-              columns: 75-25
-              padding_block_start: pt-5
-              padding_block_end: pb-4
-              section_header: false
-              section_footer: false
-              aos_once: true
+              text_color: text-muted
           ea11f0a1-4444-4a44-9444-e0e1e2e3f413:
             parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f412
             slot: col_1
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f413
             component_id: sdc.vartheme_bs5_educare.heading
-            component_version: 0889e2ce906c3164
+            component_version: 3626c8bf50a3240f
             inputs:
               heading_text: Events you may also like
               level: 2
@@ -1723,9 +1729,9 @@ config:
             slot: col_2
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f414
             component_id: sdc.vartheme_bs5_educare.button
-            component_version: a3bdd446d7020573
+            component_version: dd0ecb2e14456315
             inputs:
-              variant: btn-link
+              variant: btn-primary
               outline: false
               size: btn-md
               label: Explore more events
@@ -1733,24 +1739,47 @@ config:
                 uri: internal:/events
                 options: {}
               disabled: false
-              icon: arrow-right
-              icon_first: true
+              icon: chevron-right
+              icon_first: false
               alignment: right
               full_width: false
               radius: rounded-pill
+              icon_circle: true
+              icon_circle_white_text: false
+              icon_circle_grow: true
           ea11f0a1-4444-4a44-9444-e0e1e2e3f416:
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f416
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
+              container_type: none
               columns: '100'
-              padding_block_start: pt-3
-              padding_block_end: pb-5
+              padding_block_start: pt-0
+              padding_block_end: pb-0
+              section_header: true
+              section_footer: false
+              aos_once: true
+              gutter: 'gx-4 gy-4'
+              margin_block_start: mt-section
+              margin_block_end: mb-5
+          ea11f0a1-4444-4a44-9444-e0e1e2e3f412:
+            parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f416
+            slot: header_slot
+            uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f412
+            component_id: sdc.vartheme_bs5_educare.section
+            component_version: 4896590bd77028f8
+            inputs:
+              bg_edge2edge: false
+              container_type: none
+              columns: 60-40
+              padding_block_start: pt-0
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              vertical_alignment: align-items-end
+              gutter: 'gx-4 gy-4'
           ea11f0a1-4444-4a44-9444-e0e1e2e3f415:
             parent_uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f416
             slot: col_1
@@ -2035,36 +2064,29 @@ config:
           ebb5dca6-e2d9-4220-b19c-e0505d445e34:
             uuid: ebb5dca6-e2d9-4220-b19c-e0505d445e34
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
-              columns: 67-33
+              container_type: none
+              columns: 75-25
               vertical_alignment: align-items-end
-              padding_block_start: pt-2
-              padding_block_end: pb-2
+              padding_block_start: pt-0
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              gutter: 'gx-4 gy-4'
           12f585e3-f476-48b1-a7d2-16614ec08489:
             parent_uuid: ebb5dca6-e2d9-4220-b19c-e0505d445e34
             slot: col_1
             uuid: 12f585e3-f476-48b1-a7d2-16614ec08489
             component_id: sdc.vartheme_bs5_educare.heading
-            component_version: 0889e2ce906c3164
+            component_version: 3626c8bf50a3240f
             inputs:
               heading_text:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:news␝title␞␟value
               level: 1
-          61ee420f-a3c5-47da-87d1-8821baf57d7b:
-            parent_uuid: ebb5dca6-e2d9-4220-b19c-e0505d445e34
-            slot: col_1
-            uuid: 61ee420f-a3c5-47da-87d1-8821baf57d7b
-            component_id: sdc.vartheme_bs5_educare.spacer
-            component_version: 80de1b3919d08f87
-            inputs:
-              size: py-1
           1a87765a-fb43-4623-b661-2c93b0a6d05d:
             parent_uuid: ebb5dca6-e2d9-4220-b19c-e0505d445e34
             slot: col_1
@@ -2076,6 +2098,7 @@ config:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:news␝created␞␟value
                 adapter: unix_to_date
+              text_color: text-muted
           7dff0181-d5ea-417e-a49d-9f4a2faa29b6:
             parent_uuid: ebb5dca6-e2d9-4220-b19c-e0505d445e34
             slot: col_2
@@ -2100,17 +2123,17 @@ config:
             component_id: sdc.vartheme_bs5_educare.spacer
             component_version: 80de1b3919d08f87
             inputs:
-              size: py-2
+              size: py-3
           02a93dcf-d3fa-4718-b7ef-5a019d0a66b9:
             uuid: 02a93dcf-d3fa-4718-b7ef-5a019d0a66b9
             component_id: sdc.vartheme_bs5_educare.image
-            component_version: 20b07c548b4cf729
+            component_version: 98a199666e49a591
             inputs:
               media:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:news␝field_featured_image␞␟entity␜␜entity:media:image␝field_media_image␞␟{src↠src_with_alternate_widths,alt↠alt,width↠width,height↠height}
               target: self
-              ratio: ratio-16x9
+              ratio: ratio-16x5
               width: w-100
               rounded: none
               loading: lazy
@@ -2119,30 +2142,22 @@ config:
             component_id: sdc.vartheme_bs5_educare.spacer
             component_version: 80de1b3919d08f87
             inputs:
-              size: py-4
+              size: py-3
           cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc:
             uuid: cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              columns: '100'
-              padding_inline_start: ps-5
-              padding_inline_end: pe-5
-              margin_inline_start: ms-5
-              margin_inline_end: me-5
-              radius: none
+              columns: 67-33
               section_header: false
               section_footer: false
               aos_once: true
-          3cd84d95-0b0c-4fa1-bc29-a1a5a941f076:
-            parent_uuid: cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc
-            slot: col_1
-            uuid: 3cd84d95-0b0c-4fa1-bc29-a1a5a941f076
-            component_id: sdc.vartheme_bs5_educare.spacer
-            component_version: 80de1b3919d08f87
-            inputs:
-              size: py-4
+              margin_block_start: mt-5
+              container_type: none
+              gutter: 'gx-4 gy-4'
+              padding_block_start: pt-0
+              padding_block_end: pb-0
           eb3e968b-08ca-456a-853f-7a62ca1abee3:
             parent_uuid: cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc
             slot: col_1
@@ -2154,25 +2169,25 @@ config:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:news␝field_content␞␟processed
               trim: false
-          4fea5db6-4bbf-452e-8ae5-39942420afa0:
-            uuid: 4fea5db6-4bbf-452e-8ae5-39942420afa0
-            component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+          5e70b978-1841-52ed-bdb6-350aedf73a0d:
+            parent_uuid: 4fea5db6-4bbf-452e-8ae5-39942420afa0
+            slot: col_1
+            uuid: 5e70b978-1841-52ed-bdb6-350aedf73a0d
+            component_id: sdc.vartheme_bs5_educare.subtitle
+            component_version: b86e67a882361219
             inputs:
-              bg_edge2edge: false
-              container_type: container
-              columns: 75-25
-              padding_block_start: pt-5
-              padding_block_end: pb-4
-              section_header: false
-              section_footer: false
-              aos_once: true
+              subtitle_text: News
+              font_size: small
+              font_weight: fw-semibold
+              text_transform: text-uppercase
+              line_position: start
+              line_size: sm
           6cb8c52d-5d82-49eb-92ed-0e8539ac1a3f:
             parent_uuid: 4fea5db6-4bbf-452e-8ae5-39942420afa0
             slot: col_1
             uuid: 6cb8c52d-5d82-49eb-92ed-0e8539ac1a3f
             component_id: sdc.vartheme_bs5_educare.heading
-            component_version: 0889e2ce906c3164
+            component_version: 3626c8bf50a3240f
             inputs:
               heading_text: Stories you may also like
               level: 2
@@ -2181,9 +2196,9 @@ config:
             slot: col_2
             uuid: c766a642-27d4-4c08-a60d-d8eb4cb0a09e
             component_id: sdc.vartheme_bs5_educare.button
-            component_version: a3bdd446d7020573
+            component_version: dd0ecb2e14456315
             inputs:
-              variant: btn-link
+              variant: btn-primary
               outline: false
               size: btn-md
               label: Explore more stories
@@ -2191,24 +2206,47 @@ config:
                 uri: internal:/news
                 options: {}
               disabled: false
-              icon: arrow-right
-              icon_first: true
+              icon: chevron-right
+              icon_first: false
               alignment: right
               full_width: false
               radius: rounded-pill
+              icon_circle: true
+              icon_circle_white_text: false
+              icon_circle_grow: true
           a5374df5-e01b-4b12-81e5-3162d0e41a8c:
             uuid: a5374df5-e01b-4b12-81e5-3162d0e41a8c
             component_id: sdc.vartheme_bs5_educare.section
-            component_version: 9b679273be9319ad
+            component_version: 4896590bd77028f8
             inputs:
               bg_edge2edge: false
-              container_type: container
+              container_type: none
               columns: '100'
               padding_block_start: pt-0
-              padding_block_end: pb-5
+              padding_block_end: pb-0
+              section_header: true
+              section_footer: false
+              aos_once: true
+              gutter: 'gx-4 gy-4'
+              margin_block_start: mt-section
+              margin_block_end: mb-5
+          4fea5db6-4bbf-452e-8ae5-39942420afa0:
+            parent_uuid: a5374df5-e01b-4b12-81e5-3162d0e41a8c
+            slot: header_slot
+            uuid: 4fea5db6-4bbf-452e-8ae5-39942420afa0
+            component_id: sdc.vartheme_bs5_educare.section
+            component_version: 4896590bd77028f8
+            inputs:
+              bg_edge2edge: false
+              container_type: none
+              columns: 60-40
+              padding_block_start: pt-0
+              padding_block_end: pb-0
               section_header: false
               section_footer: false
               aos_once: true
+              vertical_alignment: align-items-end
+              gutter: 'gx-4 gy-4'
           e2f2eaca-3425-4e5e-8e2f-2eaca3425e5e:
             parent_uuid: a5374df5-e01b-4b12-81e5-3162d0e41a8c
             slot: col_1
@@ -2244,6 +2282,9 @@ config:
     canvas.content_template.node.news.featured_card_medium:
       repointComponentTreeToTheme:
         theme: default
+      setProperties:
+        component_tree.3244fcc5-d876-45f9-9e22-8be46b1283c0.inputs.ratio: ratio-3x2
+        component_tree.3244fcc5-d876-45f9-9e22-8be46b1283c0.inputs.corner_style: rounded-0
     canvas.content_template.node.news.featured_card_large:
       repointComponentTreeToTheme:
         theme: default
@@ -2262,13 +2303,13 @@ config:
           89b58bd7-8727-4b98-b2d7-8726085c7951:
             uuid: 89b58bd7-8727-4b98-b2d7-8726085c7951
             component_id: sdc.vartheme_bs5_educare.card-impressed
-            component_version: d4ef0abda2d86155
+            component_version: 5bd0ad1dc96fbbc6
             inputs:
               media_position: top
               media_image:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:news␝field_featured_image␞␟entity␜␜entity:media:image␝field_media_image␞␟{src↠src_with_alternate_widths,alt↠alt,width↠width,height↠height}
-              ratio: ratio-4x3
+              ratio: ratio-16x10
               fit: object-fit-cover
               card_border: false
               padded: false
@@ -2279,17 +2320,6 @@ config:
               link_url:
                 sourceType: host-entity-url
                 absolute: false
-          10923ba4-b5af-4fa1-918e-143feb8ca8c4:
-            parent_uuid: 89b58bd7-8727-4b98-b2d7-8726085c7951
-            slot: content
-            uuid: 10923ba4-b5af-4fa1-918e-143feb8ca8c4
-            component_id: sdc.vartheme_bs5_educare.heading
-            component_version: 0889e2ce906c3164
-            inputs:
-              heading_text:
-                sourceType: entity-field
-                expression: ℹ︎␜entity:node:news␝title␞␟value
-              level: 3
           3efbb442-1e3d-4085-be67-3a0894eb5a1b:
             parent_uuid: 89b58bd7-8727-4b98-b2d7-8726085c7951
             slot: content
@@ -2301,24 +2331,31 @@ config:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:news␝created␞␟value
                 adapter: unix_to_date
+              text_color: text-muted
+              size: fs-6
+          10923ba4-b5af-4fa1-918e-143feb8ca8c4:
+            parent_uuid: 89b58bd7-8727-4b98-b2d7-8726085c7951
+            slot: content
+            uuid: 10923ba4-b5af-4fa1-918e-143feb8ca8c4
+            component_id: sdc.vartheme_bs5_educare.heading
+            component_version: 3626c8bf50a3240f
+            inputs:
+              heading_text:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:news␝title␞␟value
+              level: 3
+              text_size: h5
           f3a1c9d2-6b4e-4a1b-9c3d-8e2f5a7b6c9d:
             parent_uuid: 89b58bd7-8727-4b98-b2d7-8726085c7951
             slot: overlay
             uuid: f3a1c9d2-6b4e-4a1b-9c3d-8e2f5a7b6c9d
-            component_id: sdc.vartheme_bs5_educare.badge
-            component_version: 13d91759ac4fcdfe
+            component_id: sdc.vartheme_bs5_educare.taxonomy
+            component_version: 4847ad9c11a690a1
             inputs:
               label:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:news␝field_news_categories␞0␟entity␜␜entity:taxonomy_term:news_categories␝name␞␟value
-              variant: text-bg-dark
-              size: fs-6 px-2 py-1
-              icon: none
-              icon_first: true
-              radius: rounded-1
-              indicator: none
-              indicator_text: 99+
-              url: ''
+              size: taxonomy-sm
     canvas.content_template.node.news.impressed_card_large:
       repointComponentTreeToTheme:
         theme: default
