@@ -1,0 +1,16 @@
+langcode: en
+status: true
+dependencies: {}
+uuid: 72699b08-e1a5-5067-9284-7bec948a2532
+name: 'Accent'
+cssVariable: '--bs-accent'
+value:
+  colorSpace: srgb
+  components:
+    - 1.0
+    - 0.603922
+    - 0.321569
+  alpha: 1.0
+  hex: '#ff9a52'
+displayFormat: hex
+weight: 1

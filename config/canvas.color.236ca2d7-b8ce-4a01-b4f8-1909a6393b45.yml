@@ -7,10 +7,10 @@ cssVariable: '--bs-dark'
 value:
   colorSpace: srgb
   components:
-    - 0.019608
-    - 0.031373
-    - 0.2
+    - 0.0
+    - 0.117647
+    - 0.419608
   alpha: 1.0
-  hex: '#050833'
+  hex: '#001e6b'
 displayFormat: hex
 weight: 7
