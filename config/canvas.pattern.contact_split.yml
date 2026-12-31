@@ -20,23 +20,26 @@ component_tree:
   179b3860-636c-4074-a550-fd021ff11904:
     uuid: 179b3860-636c-4074-a550-fd021ff11904
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: true
       container_type: container
       columns: 67-33
-      gutter: 'gx-5 gy-5'
-      padding_block_end: pb-5
+      gutter: 'gx-4 gy-4'
+      padding_block_end: pb-0
       section_header: false
       section_footer: false
       aos_once: false
+      margin_block_start: mt-section
+      margin_block_end: mb-0
+      padding_block_start: pt-0
     label: Section
   56995c7f-6523-4ef7-af34-246d05eed027:
     parent_uuid: 179b3860-636c-4074-a550-fd021ff11904
     slot: col_1
     uuid: 56995c7f-6523-4ef7-af34-246d05eed027
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Ask us about anything'
       level: 2
@@ -68,7 +71,7 @@ component_tree:
       padding_block_end: pb-5
       padding_inline_start: ps-5
       padding_inline_end: pe-5
-      radius: rounded-2
+      radius: rounded-0
       aos_once: true
     label: Group
   06914e88-8bb5-4caa-9676-234439736ca6:
@@ -76,7 +79,7 @@ component_tree:
     slot: content
     uuid: 06914e88-8bb5-4caa-9676-234439736ca6
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Contact Information'
       level: 3
@@ -86,7 +89,7 @@ component_tree:
     slot: content
     uuid: ee32062c-c51f-4c76-9b0d-4e2ab3065f06
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'US & Canada'
       level: 4
@@ -118,7 +121,7 @@ component_tree:
     slot: content
     uuid: 357f664e-f887-4637-920d-6d973abe27da
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: true

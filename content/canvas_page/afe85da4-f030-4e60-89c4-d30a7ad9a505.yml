@@ -77,7 +77,6 @@ default:
       inputs:
         heading_text: 'Student Life'
         level: 1
-        text_size: h2
         target: _self
     -
       parent_uuid: c83c4f92-f549-4b46-82a5-1e4f8a996fcc
@@ -105,13 +104,13 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 67-33
-        gutter: 'gx-5 gy-5'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-section
         margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
@@ -175,7 +174,7 @@ default:
         text:
           value: '<p>Founded in 1850, Educare University is a community-driven institution renowned for its unique contributions.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
     -
       uuid: a1b85817-fe67-44e3-815f-870eac3a42da
@@ -188,12 +187,12 @@ default:
         background_overlay: none
         columns: 50-50
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
-        margin_block_end: mb-5
+        margin_block_start: mt-section
+        margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -221,9 +220,9 @@ default:
         text_color: auto
         background_overlay: none
         columns: 60-40
-        gutter: 'gx-3 gy-3'
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
-        padding_block_end: pb-0
+        padding_block_end: pb-2
         padding_inline_start: ps-0
         padding_inline_end: pe-0
         margin_block_start: mt-0
@@ -273,11 +272,22 @@ default:
         text:
           value: '<p>Preparing students to make meaningful contributions to society as engaged citizens and leaders in a complex world</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
     -
       parent_uuid: 2ca25468-b59a-4644-8a18-ea7c129b6d5a
       slot: col_2
+      uuid: ef8a78ee-9d5d-5f54-b27b-6973c14a3385
+      component_id: sdc.vartheme_bs5_educare.group
+      inputs:
+        direction: horizontal
+        gap: gap-4
+        wrap: wrap
+        align_items: align-items-center
+        justify_content: justify-content-end
+    -
+      parent_uuid: ef8a78ee-9d5d-5f54-b27b-6973c14a3385
+      slot: content
       uuid: 25349e82-5e56-4b5c-9550-0fb28646fca5
       component_id: sdc.vartheme_bs5_educare.button
       inputs:
@@ -294,13 +304,13 @@ default:
         icon_first: true
         icon_circle: true
         icon_circle_white_text: false
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_grow: true
     -
-      parent_uuid: 2ca25468-b59a-4644-8a18-ea7c129b6d5a
-      slot: col_2
+      parent_uuid: ef8a78ee-9d5d-5f54-b27b-6973c14a3385
+      slot: content
       uuid: e5d7bac0-1df5-465b-aaf3-50f239c041b2
       component_id: sdc.vartheme_bs5_educare.button
       inputs:
@@ -317,9 +327,9 @@ default:
         icon_first: true
         icon_circle: true
         icon_circle_white_text: false
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_grow: true
     -
       uuid: 953a2b08-c245-4651-a6d3-4eaebcf0538a
@@ -354,11 +364,11 @@ default:
         background_overlay: none
         columns: 33-33-33
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-3
-        padding_block_end: pb-2
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-section
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -366,7 +376,7 @@ default:
         border: none
         border_color: none
         border_width: none
-        vertical_alignment: align-items-start
+        vertical_alignment: align-items-stretch
         horizontal_alignment: text-start
         section_header: false
         section_footer: false
@@ -374,6 +384,7 @@ default:
         aos_duration: default
         aos_delay: '0'
         aos_once: true
+        margin_block_end: mb-5
     -
       parent_uuid: 57f55928-a6ac-4e0a-8a88-102325b7a893
       slot: col_1
@@ -386,7 +397,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/admissions/'
@@ -402,13 +413,6 @@ default:
         level: 3
         text_size: h5
         target: _self
-    -
-      parent_uuid: 27083047-9e5c-442a-9766-f17e6be65b6b
-      slot: content
-      uuid: c5e49437-2482-4108-b3fd-8c2b8c1217a7
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
     -
       parent_uuid: 27083047-9e5c-442a-9766-f17e6be65b6b
       slot: content
@@ -432,7 +436,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/programs/'
@@ -448,13 +452,6 @@ default:
         level: 3
         text_size: h5
         target: _self
-    -
-      parent_uuid: 7a8e6f00-dece-4fc5-9dfc-4370c05bc860
-      slot: content
-      uuid: ec853da2-8122-4bf6-8a98-72186d830693
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
     -
       parent_uuid: 7a8e6f00-dece-4fc5-9dfc-4370c05bc860
       slot: content
@@ -478,7 +475,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/contact-us'
@@ -498,13 +495,6 @@ default:
     -
       parent_uuid: 29d35e0d-71d0-42fc-ad0e-78ddeb1383a6
       slot: content
-      uuid: ca636dff-6e31-4c6a-b25e-8ec2f59282d2
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
-    -
-      parent_uuid: 29d35e0d-71d0-42fc-ad0e-78ddeb1383a6
-      slot: content
       uuid: 7473d1d2-1147-4f37-8953-8f0b2105e659
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
@@ -512,7 +502,7 @@ default:
           value: '<p>Questions about applying, visiting or studying here? Write to us.</p>'
           format: canvas_html_block
         text_size: fs-6
-        text_color: text-white
+        text_color: text-muted
   path:
     -
       alias: /student-life

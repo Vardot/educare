@@ -43,12 +43,7 @@ default:
     inputs:
       heading_text: Newsletter
       level: 1
-      text_size: h2
       target: _self
-  - uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000104
-    component_id: sdc.vartheme_bs5_educare.spacer
-    inputs:
-      size: py-3
   - uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000105
     component_id: sdc.vartheme_bs5_educare.section
     inputs:
@@ -57,12 +52,14 @@ default:
       background_color: none
       text_color: auto
       columns: 67-33
-      gutter: gx-5 gy-5
+      gutter: 'gx-4 gy-4'
       padding_block_start: pt-0
-      padding_block_end: pb-5
+      padding_block_end: pb-0
       section_header: false
       section_footer: false
       aos_once: false
+      margin_block_start: mt-section
+      margin_block_end: mb-5
   - parent_uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000105
     slot: col_1
     uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000106
@@ -118,7 +115,7 @@ default:
       background_color: bg-primary-subtle
       padded: true
       box_shadow: shadow-none
-      corner_style: rounded-4
+      corner_style: rounded-0
       equal_height: false
       stretched_link: false
       link_url: ''
@@ -160,7 +157,7 @@ default:
       background_color: bg-primary-subtle
       padded: true
       box_shadow: shadow-none
-      corner_style: rounded-4
+      corner_style: rounded-0
       equal_height: false
       stretched_link: false
       link_url: ''
@@ -202,7 +199,7 @@ default:
       background_color: bg-primary-subtle
       padded: true
       box_shadow: shadow-none
-      corner_style: rounded-4
+      corner_style: rounded-0
       equal_height: false
       stretched_link: false
       link_url: ''

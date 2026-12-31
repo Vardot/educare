@@ -6,6 +6,7 @@ dependencies:
     - canvas.component.sdc.vartheme_bs5_educare.card-dated-vertical
     - canvas.component.sdc.vartheme_bs5_educare.card-featured
     - canvas.component.sdc.vartheme_bs5_educare.date
+    - canvas.component.sdc.vartheme_bs5_educare.group
     - canvas.component.sdc.vartheme_bs5_educare.heading
     - canvas.component.sdc.vartheme_bs5_educare.section
     - canvas.component.sdc.vartheme_bs5_educare.spacer
@@ -35,7 +36,7 @@ component_tree:
   9829e07d-3ffa-43c1-83a7-f260a8025356:
     uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
@@ -44,12 +45,12 @@ component_tree:
       background_overlay: none
       columns: 50-50
       gutter: 'gx-4 gy-4'
-      padding_block_start: pt-5
-      padding_block_end: pb-5
+      padding_block_start: pt-0
+      padding_block_end: pb-0
       padding_inline_start: ps-0
       padding_inline_end: pe-0
-      margin_block_start: mt-5
-      margin_block_end: mb-5
+      margin_block_start: mt-section
+      margin_block_end: mb-0
       margin_inline_start: ms-0
       margin_inline_end: me-0
       shadow: none
@@ -70,7 +71,7 @@ component_tree:
     slot: header_slot
     uuid: e8341ee0-a777-476d-b43e-71f05f070123
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
@@ -78,9 +79,9 @@ component_tree:
       text_color: auto
       background_overlay: none
       columns: 60-40
-      gutter: 'gx-3 gy-3'
+      gutter: 'gx-4 gy-4'
       padding_block_start: pt-0
-      padding_block_end: pb-0
+      padding_block_end: pb-2
       padding_inline_start: ps-0
       padding_inline_end: pe-0
       margin_block_start: mt-0
@@ -118,7 +119,7 @@ component_tree:
     slot: col_1
     uuid: dea28c43-fb8a-4320-ab18-ea7f4d0fb7aa
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'How Our Students Are Thriving'
       level: 2
@@ -133,14 +134,26 @@ component_tree:
       text:
         value: '<p>Preparing students to make meaningful contributions to society as engaged citizens and leaders in a complex world</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: none
       text_color: text-muted
-  bb03abe1-238f-4a29-be51-0f25252c7eb5:
+  95b448a4-84ad-5dd1-a84f-4f8ce8091f8f:
     parent_uuid: e8341ee0-a777-476d-b43e-71f05f070123
     slot: col_2
+    uuid: 95b448a4-84ad-5dd1-a84f-4f8ce8091f8f
+    component_id: sdc.vartheme_bs5_educare.group
+    component_version: aef7f7b22127c944
+    inputs:
+      direction: horizontal
+      gap: gap-4
+      wrap: wrap
+      align_items: align-items-center
+      justify_content: justify-content-end
+  bb03abe1-238f-4a29-be51-0f25252c7eb5:
+    parent_uuid: 95b448a4-84ad-5dd1-a84f-4f8ce8091f8f
+    slot: content
     uuid: bb03abe1-238f-4a29-be51-0f25252c7eb5
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: false
@@ -155,15 +168,15 @@ component_tree:
       icon_first: true
       icon_circle: true
       icon_circle_white_text: false
-      alignment: inline
+      alignment: left
       full_width: false
-      radius: rounded-1
+      radius: rounded-pill
   a9bb69ac-982a-4d1c-85e6-66c48142612e:
-    parent_uuid: e8341ee0-a777-476d-b43e-71f05f070123
-    slot: col_2
+    parent_uuid: 95b448a4-84ad-5dd1-a84f-4f8ce8091f8f
+    slot: content
     uuid: a9bb69ac-982a-4d1c-85e6-66c48142612e
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: false
@@ -178,15 +191,15 @@ component_tree:
       icon_first: true
       icon_circle: true
       icon_circle_white_text: false
-      alignment: inline
+      alignment: left
       full_width: false
-      radius: rounded-1
+      radius: rounded-pill
   cc779bdb-7227-4981-9660-42afa96e6cf2:
     parent_uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
     slot: col_1
     uuid: cc779bdb-7227-4981-9660-42afa96e6cf2
     component_id: sdc.vartheme_bs5_educare.card-dated-vertical
-    component_version: 1b941df5cf10c438
+    component_version: 8ae1a0c2f309e5b8
     inputs:
       date: '2026-09-03'
       title: 'Open Day. Meet faculty, tour campus'
@@ -210,13 +223,13 @@ component_tree:
     component_id: sdc.vartheme_bs5_educare.spacer
     component_version: 80de1b3919d08f87
     inputs:
-      size: py-3
+      size: py-2
   52248d91-bae0-4d79-98c5-073985246562:
     parent_uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
     slot: col_1
     uuid: 52248d91-bae0-4d79-98c5-073985246562
     component_id: sdc.vartheme_bs5_educare.card-dated-vertical
-    component_version: 1b941df5cf10c438
+    component_version: 8ae1a0c2f309e5b8
     inputs:
       date: '2026-09-07'
       title: 'Welcome Week for new students'
@@ -240,13 +253,13 @@ component_tree:
     component_id: sdc.vartheme_bs5_educare.spacer
     component_version: 80de1b3919d08f87
     inputs:
-      size: py-3
+      size: py-2
   00515e8b-dc78-4220-b006-672d67af7bc4:
     parent_uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
     slot: col_1
     uuid: 00515e8b-dc78-4220-b006-672d67af7bc4
     component_id: sdc.vartheme_bs5_educare.card-dated-vertical
-    component_version: 1b941df5cf10c438
+    component_version: 8ae1a0c2f309e5b8
     inputs:
       date: '2026-09-08'
       title: 'Library and study skills tour'
@@ -270,13 +283,13 @@ component_tree:
     component_id: sdc.vartheme_bs5_educare.spacer
     component_version: 80de1b3919d08f87
     inputs:
-      size: py-3
+      size: py-2
   060ccfde-721b-4dd0-9cd2-b228c35aadc8:
     parent_uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
     slot: col_1
     uuid: 060ccfde-721b-4dd0-9cd2-b228c35aadc8
     component_id: sdc.vartheme_bs5_educare.card-dated-vertical
-    component_version: 1b941df5cf10c438
+    component_version: 8ae1a0c2f309e5b8
     inputs:
       date: '2026-09-10'
       title: 'Scholarships information session'
@@ -298,12 +311,12 @@ component_tree:
     slot: col_2
     uuid: baebbe7d-5349-4a3b-9d19-844e640a2858
     component_id: sdc.vartheme_bs5_educare.card-featured
-    component_version: 237ffff7f07edb9f
+    component_version: eafa4c2f52eb010c
     inputs:
       media_position: start
       media_image:
         target_id: '14'
-      ratio: ratio-auto
+      ratio: ratio-3x2
       fit: object-fit-cover
       card_border: false
       corner_style: rounded-0
@@ -337,7 +350,7 @@ component_tree:
     slot: content
     uuid: 39a41e6c-2091-412c-aaa9-4071ad9f0800
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'University Launches New Artificial Intelligence Research Center'
       level: 3
@@ -351,25 +364,17 @@ component_tree:
     component_version: 80de1b3919d08f87
     inputs:
       size: py-2
-  0a01832d-9bfa-4ae1-99fd-fe1fbe42eac7:
-    parent_uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
-    slot: col_2
-    uuid: 0a01832d-9bfa-4ae1-99fd-fe1fbe42eac7
-    component_id: sdc.vartheme_bs5_educare.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-1
   9a1fd507-a0d3-4027-820b-4bff687c93f2:
     parent_uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
     slot: col_2
     uuid: 9a1fd507-a0d3-4027-820b-4bff687c93f2
     component_id: sdc.vartheme_bs5_educare.card-featured
-    component_version: 237ffff7f07edb9f
+    component_version: eafa4c2f52eb010c
     inputs:
       media_position: start
       media_image:
         target_id: '12'
-      ratio: ratio-auto
+      ratio: ratio-3x2
       fit: object-fit-cover
       card_border: false
       corner_style: rounded-0
@@ -403,7 +408,7 @@ component_tree:
     slot: content
     uuid: d8c23a94-61de-41a2-9105-74c504d6c07a
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Student-Run Food Bank Marks Its Fifth Year Serving Campus'
       level: 3

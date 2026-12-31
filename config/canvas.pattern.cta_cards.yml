@@ -19,23 +19,25 @@ component_tree:
   aa4cd243-a564-405d-83fb-27454c5db46f:
     uuid: aa4cd243-a564-405d-83fb-27454c5db46f
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: true
       container_type: container
       gutter: 'gx-4 gy-4'
-      margin_block_start: mt-5
-      margin_block_end: mb-5
+      margin_block_start: mt-section
+      margin_block_end: mb-0
       vertical_alignment: align-items-stretch
       section_header: true
       section_footer: false
+      padding_block_start: pt-0
+      padding_block_end: pb-0
     label: Section
   a9167d87-1921-432e-bdc8-6f018d5d5773:
     parent_uuid: aa4cd243-a564-405d-83fb-27454c5db46f
     slot: header_slot
     uuid: a9167d87-1921-432e-bdc8-6f018d5d5773
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Explore More'
       level: 2
@@ -60,7 +62,7 @@ component_tree:
     slot: content
     uuid: 77efcf07-6f26-48f6-bc57-1bf4ff871796
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'About us'
       level: 3
@@ -92,7 +94,7 @@ component_tree:
     slot: content
     uuid: 7f65fa7d-17f4-4064-bcde-abdf26e8e75c
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: true
@@ -127,7 +129,7 @@ component_tree:
     slot: content
     uuid: 170cb322-ecb7-470b-91e0-8cefdef99932
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: News
       level: 3
@@ -159,7 +161,7 @@ component_tree:
     slot: content
     uuid: 5ce80e8c-39e3-4946-9aae-e60156b93ab7
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: true

@@ -45,12 +45,12 @@ default:
         text_color: auto
         background_overlay: none
         columns: 50-50
-        gutter: 'gx-3 gy-3'
-        padding_block_start: pt-0
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-3
         padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-0
+        margin_block_start: mt-3
         margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
@@ -59,7 +59,7 @@ default:
         border: none
         border_color: none
         border_width: none
-        vertical_alignment: align-items-start
+        vertical_alignment: align-items-stretch
         horizontal_alignment: text-start
         section_header: false
         section_footer: false
@@ -68,53 +68,64 @@ default:
         aos_delay: '0'
         aos_once: true
     -
-      uuid: 69647a62-5320-4ba2-ae21-0e34989c0db5
-      component_id: sdc.vartheme_bs5_educare.heading
       parent_uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
       slot: col_1
+      uuid: 25f384ae-7bec-5d48-b7ac-50fa2163465a
+      component_id: sdc.vartheme_bs5_educare.group
+      inputs:
+        direction: vertical
+        gap: gap-4
+        wrap: wrap
+        align_items: align-items-stretch
+        justify_content: justify-content-between
+    -
+      uuid: 69647a62-5320-4ba2-ae21-0e34989c0db5
+      component_id: sdc.vartheme_bs5_educare.heading
+      parent_uuid: 25f384ae-7bec-5d48-b7ac-50fa2163465a
+      slot: content
       inputs:
         heading_text: 'Shape Your Future and Open Global Opportunities'
         level: 1
         target: _self
-        text_size: display-1
-        font_weight: fw-bold
+        text_size: display-hero
     -
-      uuid: 1a7d845d-2085-4100-ace5-1292babd58e8
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
-      slot: col_1
+      parent_uuid: 25f384ae-7bec-5d48-b7ac-50fa2163465a
+      slot: content
+      uuid: 33097bba-c17d-54b3-8690-7e254c1f1ca0
+      component_id: sdc.vartheme_bs5_educare.group
       inputs:
-        size: py-5
-    -
-      uuid: f12d1889-fb0d-4b15-95b0-7a2ca5499be1
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
-      slot: col_1
-      inputs:
-        size: py-3
+        direction: vertical
+        gap: gap-4
+        wrap: wrap
+        align_items: align-items-stretch
+        justify_content: justify-content-start
     -
       uuid: adfedc30-99bc-4d03-a993-4ec0e938a9a8
       component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
-      slot: col_1
+      parent_uuid: 33097bba-c17d-54b3-8690-7e254c1f1ca0
+      slot: content
       inputs:
         text:
           value: '<p>Choose from undergraduate, graduate, and doctoral programs designed to prepare you for leadership, innovation, and meaningful impact in your field.</p>'
           format: canvas_html_block
         text_size: none
-        text_color: text-body
+        text_color: text-muted
     -
-      uuid: 5b2d854a-1d91-4a2e-9b37-1a38649734a9
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
-      slot: col_1
+      parent_uuid: 33097bba-c17d-54b3-8690-7e254c1f1ca0
+      slot: content
+      uuid: 8aded633-40e8-5076-aa86-07f0ef1775ea
+      component_id: sdc.vartheme_bs5_educare.group
       inputs:
-        size: py-2
+        direction: horizontal
+        gap: gap-4
+        wrap: wrap
+        align_items: align-items-center
+        justify_content: justify-content-start
     -
       uuid: 5d4c5de8-f63b-42c9-9b14-23b5220ef728
       component_id: sdc.vartheme_bs5_educare.button
-      parent_uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
-      slot: col_1
+      parent_uuid: 8aded633-40e8-5076-aa86-07f0ef1775ea
+      slot: content
       inputs:
         variant: btn-primary
         outline: false
@@ -125,9 +136,9 @@ default:
         icon: chevron-right
         icon_first: true
         icon_circle: true
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         href:
           uri: 'internal:/admissions/'
           options: {  }
@@ -136,8 +147,8 @@ default:
     -
       uuid: 4f4ea152-8e52-4145-898d-ad9a7899e48a
       component_id: sdc.vartheme_bs5_educare.button
-      parent_uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
-      slot: col_1
+      parent_uuid: 8aded633-40e8-5076-aa86-07f0ef1775ea
+      slot: content
       inputs:
         variant: btn-primary
         outline: false
@@ -148,9 +159,9 @@ default:
         icon: chevron-right
         icon_first: true
         icon_circle: true
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         href:
           uri: 'internal:/programs/'
           options: {  }
@@ -167,7 +178,7 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 67-33
+        columns: 60-40
         gutter: 'gx-3 gy-3'
         padding_block_start: pt-0
         padding_block_end: pb-0
@@ -182,7 +193,7 @@ default:
         border: none
         border_color: none
         border_width: none
-        vertical_alignment: align-items-start
+        vertical_alignment: align-items-stretch
         horizontal_alignment: text-start
         section_header: false
         section_footer: false
@@ -202,14 +213,25 @@ default:
         ratio: ratio-auto
         fit: object-fit-cover
         align: me-auto
-        width: w-auto
+        width: w-100
         rounded: none
         loading: lazy
     -
-      uuid: c8bd9adc-9faf-4c75-b915-9971ae3e67cf
-      component_id: sdc.vartheme_bs5_educare.image
       parent_uuid: b096e9ab-b633-4a11-9c0a-5ebcd6b6ecda
       slot: col_2
+      uuid: 9ab73b30-ac8b-5b0d-aaec-e58b5a685bc2
+      component_id: sdc.vartheme_bs5_educare.group
+      inputs:
+        direction: vertical
+        gap: gap-3
+        wrap: wrap
+        align_items: align-items-stretch
+        justify_content: justify-content-between
+    -
+      uuid: c8bd9adc-9faf-4c75-b915-9971ae3e67cf
+      component_id: sdc.vartheme_bs5_educare.image
+      parent_uuid: 9ab73b30-ac8b-5b0d-aaec-e58b5a685bc2
+      slot: content
       inputs:
         media:
           target_id: '6'
@@ -217,78 +239,27 @@ default:
         ratio: ratio-auto
         fit: object-fit-cover
         align: me-auto
-        width: w-auto
+        width: w-100
         rounded: none
         loading: lazy
     -
-      uuid: 796cb508-c9c8-491b-b4c7-02bfc2847b34
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: b096e9ab-b633-4a11-9c0a-5ebcd6b6ecda
-      slot: col_2
-      inputs:
-        size: py-2
-    -
       uuid: deae1f01-02a9-4a4b-9222-b5979aaa948e
-      component_id: sdc.vartheme_bs5_educare.card-text
-      parent_uuid: b096e9ab-b633-4a11-9c0a-5ebcd6b6ecda
-      slot: col_2
+      component_id: sdc.vartheme_bs5_educare.quote-card
+      parent_uuid: 9ab73b30-ac8b-5b0d-aaec-e58b5a685bc2
+      slot: content
       inputs:
         card_border: false
         background_color: bg-dark
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: false
         link_target: default
-        icon_image: null
-        icon_alignment: start
-    -
-      uuid: 51a78644-789c-4318-b185-dab29ab917a1
-      component_id: sdc.vartheme_bs5_educare.card-logo
-      parent_uuid: deae1f01-02a9-4a4b-9222-b5979aaa948e
-      slot: content
-      inputs:
-        media:
+        description: 'The scholarship program made it possible for me to pursue my dream of earning a world-class education.'
+        author_name: 'John Doe, Master’s in Economics'
+        icon_image:
           target_id: '8'
-        shadow: shadow-none
-        alignment: left
-    -
-      uuid: 6185729a-20a5-47ce-906f-4ad5ec96e5b7
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: deae1f01-02a9-4a4b-9222-b5979aaa948e
-      slot: content
-      inputs:
-        size: py-5
-    -
-      uuid: c0d9c171-32af-4744-828d-aad70c5de082
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: deae1f01-02a9-4a4b-9222-b5979aaa948e
-      slot: content
-      inputs:
-        size: py-2
-    -
-      uuid: 5fd06f84-a1cc-4429-b914-68a1700af390
-      component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: deae1f01-02a9-4a4b-9222-b5979aaa948e
-      slot: content
-      inputs:
-        text:
-          value: '<p>The scholarship program made it possible for me to pursue my dream of earning a world-class education.</p>'
-          format: canvas_html_block
-        text_size: fs-6
-        text_color: text-white
-    -
-      uuid: a4bf491e-2939-4a0a-8ead-a41e67ff21c8
-      component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: deae1f01-02a9-4a4b-9222-b5979aaa948e
-      slot: content
-      inputs:
-        text:
-          value: '<p>John Doe, &nbsp;Master’s in Economics</p>'
-          format: canvas_html_block
-        text_size: fs-6
-        text_color: text-secondary
     -
       uuid: b1bde110-d1f6-4943-8511-6632d9c36c99
       component_id: sdc.vartheme_bs5_educare.section
@@ -300,11 +271,11 @@ default:
         background_overlay: none
         columns: '100'
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-5
-        padding_block_end: pb-2
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-section
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -320,6 +291,7 @@ default:
         aos_duration: default
         aos_delay: '0'
         aos_once: true
+        margin_block_end: mb-0
     -
       uuid: 599bd409-5de5-43a5-9119-c05a5c1c237f
       component_id: sdc.vartheme_bs5_educare.section
@@ -331,10 +303,10 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 75-25
-        gutter: 'gx-3 gy-3'
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
-        padding_block_end: pb-0
+        padding_block_end: pb-2
         padding_inline_start: ps-0
         padding_inline_end: pe-0
         margin_block_start: mt-0
@@ -384,7 +356,7 @@ default:
         text:
           value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
     -
       uuid: fd44a1c0-6af9-4989-a902-876387767d9d
@@ -404,9 +376,9 @@ default:
         icon: chevron-right
         icon_first: true
         icon_circle: true
-        alignment: inline
+        alignment: right
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_white_text: false
         icon_circle_grow: true
     -
@@ -429,13 +401,13 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 67-33
-        gutter: 'gx-5 gy-5'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-section
         margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
@@ -497,7 +469,7 @@ default:
         text:
           value: '<p>Founded in 1850, Educare University is a community-driven institution renowned for its unique contributions.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
     -
       uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
@@ -510,11 +482,283 @@ default:
         background_overlay: none
         columns: 33-33-33
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-5
+        padding_block_start: pt-0
+        padding_block_end: pb-0
+        padding_inline_start: ps-0
+        padding_inline_end: pe-0
+        margin_block_start: mt-section
+        margin_inline_start: ms-0
+        margin_inline_end: me-0
+        shadow: none
+        radius: none
+        border: none
+        border_color: none
+        border_width: none
+        vertical_alignment: align-items-stretch
+        horizontal_alignment: text-start
+        section_header: true
+        section_footer: false
+        aos_animation: none
+        aos_duration: default
+        aos_delay: '0'
+        aos_once: true
+        margin_block_end: mb-0
+    -
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: header_slot
+      uuid: 9ab1f204-d368-5794-925a-2105765b8972
+      component_id: sdc.vartheme_bs5_educare.section
+      inputs:
+        bg_edge2edge: false
+        container_type: none
+        background_color: none
+        text_color: auto
+        background_overlay: none
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
         padding_block_end: pb-2
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-0
+        margin_block_end: mb-0
+        margin_inline_start: ms-0
+        margin_inline_end: me-0
+        shadow: none
+        radius: none
+        border: none
+        border_color: none
+        border_width: none
+        vertical_alignment: align-items-start
+        horizontal_alignment: text-start
+        section_header: false
+        section_footer: false
+        aos_animation: none
+        aos_duration: default
+        aos_delay: '0'
+        aos_once: true
+    -
+      uuid: 3b2e0bc8-af15-456a-9247-87f5e76ea43f
+      component_id: sdc.vartheme_bs5_educare.subtitle
+      parent_uuid: 9ab1f204-d368-5794-925a-2105765b8972
+      slot: col_1
+      inputs:
+        subtitle_text: 'Why choose us'
+        font_size: small
+        font_weight: fw-semibold
+        text_transform: text-uppercase
+        line_position: start
+        line_size: sm
+    -
+      uuid: 175ec679-969e-45c7-9318-dc3bca87abc4
+      component_id: sdc.vartheme_bs5_educare.heading
+      parent_uuid: 9ab1f204-d368-5794-925a-2105765b8972
+      slot: col_1
+      inputs:
+        heading_text: 'Why Students Choose Our University'
+        level: 2
+        target: _self
+    -
+      uuid: 3e821c2e-3371-4803-9468-c4e862bebcbd
+      component_id: sdc.vartheme_bs5_educare.text
+      parent_uuid: 9ab1f204-d368-5794-925a-2105765b8972
+      slot: col_1
+      inputs:
+        text:
+          value: '<p>Small classes, research from the first year and a campus where every student belongs.</p>'
+          format: canvas_html_block
+        text_size: none
+        text_color: text-muted
+    -
+      uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
+      component_id: sdc.vartheme_bs5_educare.card-action-text
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: col_1
+      inputs:
+        card_border: false
+        background_color: bg-secondary-subtle
+        padded: true
+        box_shadow: shadow-none
+        corner_style: rounded-0
+        equal_height: false
+        stretched_link: false
+        link_target: default
+        show_action_icon: false
+    -
+      uuid: 0e0226d8-e684-4c85-b893-bbee58e68b77
+      component_id: sdc.vartheme_bs5_educare.heading
+      parent_uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
+      slot: content
+      inputs:
+        heading_text: 'Globally Recognised Degrees'
+        level: 3
+        text_size: h5
+        target: _self
+    -
+      uuid: dafd6520-8ca1-48cf-ae6c-cd0c81096a8a
+      component_id: sdc.vartheme_bs5_educare.text
+      parent_uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
+      slot: content
+      inputs:
+        text:
+          value: '<p>Earn qualifications respected by employers and institutions worldwide.</p>'
+          format: canvas_html_block
+        text_size: fs-6
+        text_color: text-muted
+    -
+      uuid: 365c4bdc-eb95-4054-b7e9-cf3b1e4f6194
+      component_id: sdc.vartheme_bs5_educare.spacer
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: col_1
+      inputs:
+        size: py-3
+    -
+      uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
+      component_id: sdc.vartheme_bs5_educare.card-action-text
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: col_1
+      inputs:
+        card_border: false
+        background_color: bg-secondary-subtle
+        padded: true
+        box_shadow: shadow-none
+        corner_style: rounded-0
+        equal_height: false
+        stretched_link: false
+        link_target: default
+        show_action_icon: false
+    -
+      uuid: 191e1225-3b32-4d99-ba12-2a4ad8da1207
+      component_id: sdc.vartheme_bs5_educare.heading
+      parent_uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
+      slot: content
+      inputs:
+        heading_text: 'Modern Campus and Facilities'
+        level: 3
+        text_size: h5
+        target: _self
+    -
+      uuid: 90e8a790-cfdd-47c5-a777-0c62a25a91e6
+      component_id: sdc.vartheme_bs5_educare.text
+      parent_uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
+      slot: content
+      inputs:
+        text:
+          value: '<p>Study in well-equipped laboratories, libraries and studios, open to every student.</p>'
+          format: canvas_html_block
+        text_size: fs-6
+        text_color: text-muted
+    -
+      uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
+      component_id: sdc.vartheme_bs5_educare.card-action-text
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: col_2
+      inputs:
+        card_border: false
+        background_color: bg-secondary-subtle
+        padded: true
+        box_shadow: shadow-none
+        corner_style: rounded-0
+        equal_height: false
+        stretched_link: false
+        link_target: default
+        show_action_icon: false
+    -
+      uuid: 559868eb-9677-43c3-b52f-0454200e2b13
+      component_id: sdc.vartheme_bs5_educare.heading
+      parent_uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
+      slot: content
+      inputs:
+        heading_text: 'Expert Faculty'
+        level: 3
+        text_size: h5
+        target: _self
+    -
+      uuid: c2c5c2ca-6883-4a8b-834a-2fe3f497d867
+      component_id: sdc.vartheme_bs5_educare.text
+      parent_uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
+      slot: content
+      inputs:
+        text:
+          value: '<p>Learn from teachers who lead research in the subjects they teach.</p>'
+          format: canvas_html_block
+        text_size: fs-6
+        text_color: text-muted
+    -
+      uuid: e5ee1ab8-9133-41bd-b905-661bb1f94106
+      component_id: sdc.vartheme_bs5_educare.spacer
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: col_2
+      inputs:
+        size: py-3
+    -
+      uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
+      component_id: sdc.vartheme_bs5_educare.card-action-text
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: col_2
+      inputs:
+        card_border: false
+        background_color: bg-secondary-subtle
+        padded: true
+        box_shadow: shadow-none
+        corner_style: rounded-0
+        equal_height: false
+        stretched_link: false
+        link_target: default
+        show_action_icon: false
+    -
+      uuid: eb257fd0-afb8-4a29-a6eb-4429590bfde3
+      component_id: sdc.vartheme_bs5_educare.heading
+      parent_uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
+      slot: content
+      inputs:
+        heading_text: 'Global Perspective'
+        level: 3
+        text_size: h5
+        target: _self
+    -
+      uuid: 05d89ac7-9292-4446-b26d-e69feda44a63
+      component_id: sdc.vartheme_bs5_educare.text
+      parent_uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
+      slot: content
+      inputs:
+        text:
+          value: '<p>Share your classes with students from more than 80 countries.</p>'
+          format: canvas_html_block
+        text_size: fs-6
+        text_color: text-muted
+    -
+      uuid: d0366d03-d503-4235-8f79-5bc706055aa5
+      component_id: sdc.vartheme_bs5_educare.image
+      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
+      slot: col_3
+      inputs:
+        media:
+          target_id: '10'
+        target: self
+        ratio: ratio-auto
+        fit: object-fit-cover
+        align: me-auto
+        width: w-100
+        rounded: none
+        loading: lazy
+    -
+      uuid: c2ab1b06-d97d-4fc6-a8af-8399f293b541
+      component_id: sdc.vartheme_bs5_educare.section
+      inputs:
+        bg_edge2edge: true
+        container_type: container
+        background_color: bg-dark
+        text_color: auto
+        background_overlay: none
+        columns: 33-33-33
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-section
+        padding_block_end: pb-section
+        padding_inline_start: ps-0
+        padding_inline_end: pe-0
+        margin_block_start: mt-section
+        margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -531,315 +775,6 @@ default:
         aos_delay: '0'
         aos_once: true
     -
-      uuid: 3b2e0bc8-af15-456a-9247-87f5e76ea43f
-      component_id: sdc.vartheme_bs5_educare.subtitle
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: header_slot
-      inputs:
-        subtitle_text: 'Why choose us'
-        font_size: small
-        font_weight: fw-semibold
-        text_transform: text-uppercase
-        line_position: start
-        line_size: sm
-    -
-      uuid: 175ec679-969e-45c7-9318-dc3bca87abc4
-      component_id: sdc.vartheme_bs5_educare.heading
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: header_slot
-      inputs:
-        heading_text: 'Why Students Choose Our University'
-        level: 2
-        target: _self
-    -
-      uuid: 3e821c2e-3371-4803-9468-c4e862bebcbd
-      component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: header_slot
-      inputs:
-        text:
-          value: '<p>Small classes, research from the first year and a campus where every student belongs.</p>'
-          format: canvas_html_block
-        text_size: fs-6
-        text_color: text-muted
-    -
-      uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
-      component_id: sdc.vartheme_bs5_educare.card-text
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: col_1
-      inputs:
-        card_border: false
-        background_color: bg-secondary-subtle
-        padded: true
-        box_shadow: shadow-none
-        corner_style: rounded-0
-        equal_height: false
-        stretched_link: false
-        link_target: default
-        icon_image: null
-        icon_alignment: start
-    -
-      uuid: 0e0226d8-e684-4c85-b893-bbee58e68b77
-      component_id: sdc.vartheme_bs5_educare.heading
-      parent_uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
-      slot: content
-      inputs:
-        heading_text: 'Globally Recognised Degrees'
-        level: 3
-        text_size: h5
-        target: _self
-    -
-      uuid: 45708afa-0207-4efd-a146-f99efb373578
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
-      slot: content
-      inputs:
-        size: py-5
-    -
-      uuid: d717c593-4908-4389-812a-a322bfcf0cd8
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
-      slot: content
-      inputs:
-        size: py-2
-    -
-      uuid: dafd6520-8ca1-48cf-ae6c-cd0c81096a8a
-      component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: 814341c4-b0e3-494f-9f92-6e533b358ab8
-      slot: content
-      inputs:
-        text:
-          value: '<p>Earn qualifications respected by employers and institutions worldwide.</p>'
-          format: canvas_html_block
-        text_size: fs-6
-        text_color: text-body
-    -
-      uuid: 365c4bdc-eb95-4054-b7e9-cf3b1e4f6194
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: col_1
-      inputs:
-        size: py-3
-    -
-      uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
-      component_id: sdc.vartheme_bs5_educare.card-text
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: col_1
-      inputs:
-        card_border: false
-        background_color: bg-secondary-subtle
-        padded: true
-        box_shadow: shadow-none
-        corner_style: rounded-0
-        equal_height: false
-        stretched_link: false
-        link_target: default
-        icon_image: null
-        icon_alignment: start
-    -
-      uuid: 191e1225-3b32-4d99-ba12-2a4ad8da1207
-      component_id: sdc.vartheme_bs5_educare.heading
-      parent_uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
-      slot: content
-      inputs:
-        heading_text: 'Modern Campus and Facilities'
-        level: 3
-        text_size: h5
-        target: _self
-    -
-      uuid: f8cf70f9-b6ba-4aa5-8315-04409dfe7e33
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
-      slot: content
-      inputs:
-        size: py-5
-    -
-      uuid: 2ea60758-7785-4caf-ab56-8803130eab17
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
-      slot: content
-      inputs:
-        size: py-1
-    -
-      uuid: 90e8a790-cfdd-47c5-a777-0c62a25a91e6
-      component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: 7ff039e7-0a97-40b9-8872-4921960b940b
-      slot: content
-      inputs:
-        text:
-          value: '<p>Study in well-equipped laboratories, libraries and studios, open to every student.</p>'
-          format: canvas_html_block
-        text_size: fs-6
-        text_color: text-body
-    -
-      uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
-      component_id: sdc.vartheme_bs5_educare.card-text
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: col_2
-      inputs:
-        card_border: false
-        background_color: bg-secondary-subtle
-        padded: true
-        box_shadow: shadow-none
-        corner_style: rounded-0
-        equal_height: false
-        stretched_link: false
-        link_target: default
-        icon_image: null
-        icon_alignment: start
-    -
-      uuid: 559868eb-9677-43c3-b52f-0454200e2b13
-      component_id: sdc.vartheme_bs5_educare.heading
-      parent_uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
-      slot: content
-      inputs:
-        heading_text: 'Expert Faculty'
-        level: 3
-        text_size: h5
-        target: _self
-    -
-      uuid: a5e22c42-e198-4bd5-b04a-661629b97e89
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
-      slot: content
-      inputs:
-        size: py-5
-    -
-      uuid: 206e2c90-2564-43eb-b39d-6cf5aea67c4a
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
-      slot: content
-      inputs:
-        size: py-2
-    -
-      uuid: c2c5c2ca-6883-4a8b-834a-2fe3f497d867
-      component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: 9f368bb6-1ded-42a9-8d4d-426b3381d4ce
-      slot: content
-      inputs:
-        text:
-          value: '<p>Learn from teachers who lead research in the subjects they teach.</p>'
-          format: canvas_html_block
-        text_size: fs-6
-        text_color: text-body
-    -
-      uuid: e5ee1ab8-9133-41bd-b905-661bb1f94106
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: col_2
-      inputs:
-        size: py-3
-    -
-      uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
-      component_id: sdc.vartheme_bs5_educare.card-text
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: col_2
-      inputs:
-        card_border: false
-        background_color: bg-secondary-subtle
-        padded: true
-        box_shadow: shadow-none
-        corner_style: rounded-0
-        equal_height: false
-        stretched_link: false
-        link_target: default
-        icon_image: null
-        icon_alignment: start
-    -
-      uuid: eb257fd0-afb8-4a29-a6eb-4429590bfde3
-      component_id: sdc.vartheme_bs5_educare.heading
-      parent_uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
-      slot: content
-      inputs:
-        heading_text: 'Global Perspective'
-        level: 3
-        text_size: h5
-        target: _self
-    -
-      uuid: a9223729-31b7-4a35-89b8-078694f7de38
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
-      slot: content
-      inputs:
-        size: py-5
-    -
-      uuid: f244f391-7ff1-4e25-acf3-db6bd2a228df
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
-      slot: content
-      inputs:
-        size: py-1
-    -
-      uuid: 05d89ac7-9292-4446-b26d-e69feda44a63
-      component_id: sdc.vartheme_bs5_educare.text
-      parent_uuid: 55d7d965-46d1-41c2-add9-a7654330d18f
-      slot: content
-      inputs:
-        text:
-          value: '<p>Share your classes with students from more than 80 countries.</p>'
-          format: canvas_html_block
-        text_size: fs-6
-        text_color: text-body
-    -
-      uuid: d0366d03-d503-4235-8f79-5bc706055aa5
-      component_id: sdc.vartheme_bs5_educare.image
-      parent_uuid: 302910b3-866f-49e0-a8d6-f8abe4b29ec0
-      slot: col_3
-      inputs:
-        media:
-          target_id: '10'
-        target: self
-        ratio: ratio-auto
-        fit: object-fit-cover
-        align: me-auto
-        width: w-auto
-        rounded: none
-        loading: lazy
-    -
-      uuid: e33d0a39-fdce-48bf-9292-90abcef81920
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-4
-    -
-      uuid: c2ab1b06-d97d-4fc6-a8af-8399f293b541
-      component_id: sdc.vartheme_bs5_educare.section
-      inputs:
-        bg_edge2edge: true
-        container_type: container
-        background_color: bg-dark
-        text_color: auto
-        background_overlay: none
-        columns: 33-33-33
-        gutter: 'gx-4 gy-4'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
-        padding_inline_start: ps-0
-        padding_inline_end: pe-0
-        margin_block_start: mt-5
-        margin_block_end: mb-5
-        margin_inline_start: ms-0
-        margin_inline_end: me-0
-        shadow: none
-        radius: none
-        border: none
-        border_color: none
-        border_width: none
-        vertical_alignment: align-items-start
-        horizontal_alignment: text-start
-        section_header: true
-        section_footer: true
-        aos_animation: none
-        aos_duration: default
-        aos_delay: '0'
-        aos_once: true
-    -
-      uuid: e85f1229-e862-40bf-9c80-24ec0d3f4d82
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: c2ab1b06-d97d-4fc6-a8af-8399f293b541
-      slot: header_slot
-      inputs:
-        size: py-4
-    -
       uuid: e75a338a-a5ca-4c33-a89f-a8bddef2cc78
       component_id: sdc.vartheme_bs5_educare.section
       parent_uuid: c2ab1b06-d97d-4fc6-a8af-8399f293b541
@@ -850,10 +785,10 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 75-25
-        gutter: 'gx-3 gy-3'
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
-        padding_block_end: pb-0
+        padding_block_end: pb-5
         padding_inline_start: ps-0
         padding_inline_end: pe-0
         margin_block_start: mt-0
@@ -903,8 +838,8 @@ default:
         text:
           value: '<p>Our achievements reflect the success of our students, faculty, and global community</p>'
           format: canvas_html_block
-        text_size: fs-6
-        text_color: text-secondary
+        text_size: none
+        text_color: text-muted
     -
       uuid: 22422e17-595f-414d-ae16-4771ed933485
       component_id: sdc.vartheme_bs5_educare.button
@@ -920,9 +855,9 @@ default:
         icon: chevron-right
         icon_first: true
         icon_circle: true
-        alignment: inline
+        alignment: right
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_white_text: true
         href:
           uri: 'internal:/programs/'
@@ -937,8 +872,8 @@ default:
         number: 20k
         suffix: +
         description: 'Students from 80+ countries'
-        background_color: bg-dark
-        number_size: display-1
+        background_color: bg-transparent
+        number_size: display-numbers
         number_color: text-white
         suffix_color: text-white-50
         description_size: fs-6
@@ -952,8 +887,8 @@ default:
         number: '120'
         suffix: +
         description: ' Expert Instructors'
-        background_color: bg-dark
-        number_size: display-1
+        background_color: bg-transparent
+        number_size: display-numbers
         number_color: text-white
         suffix_color: text-white-50
         description_size: fs-6
@@ -967,19 +902,12 @@ default:
         number: '95'
         suffix: '%'
         description: 'Graduate Employment Rate'
-        background_color: bg-dark
-        number_size: display-1
+        background_color: bg-transparent
+        number_size: display-numbers
         number_color: text-white
         suffix_color: text-white-50
         description_size: fs-6
         description_color: text-white-50
-    -
-      uuid: a5ce27e6-1531-4a43-bdb2-90002e75b908
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: c2ab1b06-d97d-4fc6-a8af-8399f293b541
-      slot: footer_slot
-      inputs:
-        size: py-3
     -
       uuid: 9829e07d-3ffa-43c1-83a7-f260a8025356
       component_id: sdc.vartheme_bs5_educare.section
@@ -991,12 +919,12 @@ default:
         background_overlay: none
         columns: 50-50
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
-        margin_block_end: mb-5
+        margin_block_start: mt-section
+        margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -1024,9 +952,9 @@ default:
         text_color: auto
         background_overlay: none
         columns: 60-40
-        gutter: 'gx-3 gy-3'
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
-        padding_block_end: pb-0
+        padding_block_end: pb-2
         padding_inline_start: ps-0
         padding_inline_end: pe-0
         margin_block_start: mt-0
@@ -1076,13 +1004,24 @@ default:
         text:
           value: '<p>Preparing students to make meaningful contributions to society as engaged citizens and leaders in a complex world</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
+    -
+      parent_uuid: e8341ee0-a777-476d-b43e-71f05f070123
+      slot: col_2
+      uuid: c9c65026-0028-5fb1-8854-032cba04d917
+      component_id: sdc.vartheme_bs5_educare.group
+      inputs:
+        direction: horizontal
+        gap: gap-4
+        wrap: wrap
+        align_items: align-items-center
+        justify_content: justify-content-end
     -
       uuid: bb03abe1-238f-4a29-be51-0f25252c7eb5
       component_id: sdc.vartheme_bs5_educare.button
-      parent_uuid: e8341ee0-a777-476d-b43e-71f05f070123
-      slot: col_2
+      parent_uuid: c9c65026-0028-5fb1-8854-032cba04d917
+      slot: content
       inputs:
         variant: btn-primary
         outline: false
@@ -1093,9 +1032,9 @@ default:
         icon: chevron-right
         icon_first: true
         icon_circle: true
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_white_text: false
         href:
           uri: 'internal:/news'
@@ -1104,8 +1043,8 @@ default:
     -
       uuid: a9bb69ac-982a-4d1c-85e6-66c48142612e
       component_id: sdc.vartheme_bs5_educare.button
-      parent_uuid: e8341ee0-a777-476d-b43e-71f05f070123
-      slot: col_2
+      parent_uuid: c9c65026-0028-5fb1-8854-032cba04d917
+      slot: content
       inputs:
         variant: btn-primary
         outline: false
@@ -1116,9 +1055,9 @@ default:
         icon: chevron-right
         icon_first: true
         icon_circle: true
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_white_text: false
         href:
           uri: 'internal:/events/'
@@ -1157,8 +1096,8 @@ default:
         background_overlay: none
         columns: 33-33-33
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-3
-        padding_block_end: pb-2
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
         margin_inline_start: ms-0
@@ -1168,7 +1107,7 @@ default:
         border: none
         border_color: none
         border_width: none
-        vertical_alignment: align-items-start
+        vertical_alignment: align-items-stretch
         horizontal_alignment: text-start
         section_header: false
         section_footer: false
@@ -1176,6 +1115,8 @@ default:
         aos_duration: default
         aos_delay: '0'
         aos_once: true
+        margin_block_start: mt-section
+        margin_block_end: mb-0
     -
       uuid: 2f59b8e5-572d-4ba6-acf0-d35691e3e648
       component_id: sdc.vartheme_bs5_educare.card-action-text
@@ -1188,7 +1129,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/admissions/'
@@ -1204,13 +1145,6 @@ default:
         level: 3
         text_size: h5
         target: _self
-    -
-      uuid: 44c0c5bb-99b0-46e6-b057-0cbd9273a5e7
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 2f59b8e5-572d-4ba6-acf0-d35691e3e648
-      slot: content
-      inputs:
-        size: py-5
     -
       uuid: ef4d7aae-a428-4b51-9eca-63b48f74d4f3
       component_id: sdc.vartheme_bs5_educare.text
@@ -1234,7 +1168,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/programs/'
@@ -1250,13 +1184,6 @@ default:
         level: 3
         text_size: h5
         target: _self
-    -
-      uuid: 0dc7cb9d-b470-4c27-81c1-94999e349f6e
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: 2b56883b-dde2-40f1-8580-d5922352b349
-      slot: content
-      inputs:
-        size: py-5
     -
       uuid: 94f7ba71-1231-421f-8bda-7a280a405c04
       component_id: sdc.vartheme_bs5_educare.text
@@ -1280,7 +1207,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/contact-us/'
@@ -1298,13 +1225,6 @@ default:
         target: _self
         text_color: text-white
     -
-      uuid: a0253a94-ebb2-4403-ae4a-2b6183943ae3
-      component_id: sdc.vartheme_bs5_educare.spacer
-      parent_uuid: eb7abe7b-0b11-49dd-853e-3b616c60f884
-      slot: content
-      inputs:
-        size: py-5
-    -
       uuid: e6e115be-69cc-46a6-b586-9081f2ecf5c5
       component_id: sdc.vartheme_bs5_educare.text
       parent_uuid: eb7abe7b-0b11-49dd-853e-3b616c60f884
@@ -1314,7 +1234,7 @@ default:
           value: '<p>Questions about applying, visiting or studying here? Write to us.</p>'
           format: canvas_html_block
         text_size: fs-6
-        text_color: text-white
+        text_color: text-muted
     -
       uuid: 236ec750-2e55-4729-adad-562ff7f5a6aa
       component_id: sdc.vartheme_bs5_educare.section
@@ -1325,12 +1245,12 @@ default:
         text_color: auto
         background_overlay: none
         columns: 50-50
-        gutter: 'gx-3 gy-3'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-section
         margin_block_end: mb-5
         margin_inline_start: ms-0
         margin_inline_end: me-0
@@ -1377,31 +1297,38 @@ default:
         text:
           value: '<p>Short answers about programs, admission, scholarships and student services.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
+    -
+      parent_uuid: 236ec750-2e55-4729-adad-562ff7f5a6aa
+      slot: col_1
+      uuid: 31f125de-bdaf-5227-9711-b8dde8ff7fd5
+      component_id: sdc.vartheme_bs5_educare.spacer
+      inputs:
+        size: py-2
     -
       uuid: 4f9a13f2-d942-471b-a165-9c0456bb2e53
       component_id: sdc.vartheme_bs5_educare.button
       parent_uuid: 236ec750-2e55-4729-adad-562ff7f5a6aa
       slot: col_1
       inputs:
-        variant: btn-primary
+        variant: btn-link
         outline: false
         size: btn-md
         label: 'CONTACT US'
         target: self
         disabled: false
-        icon: chevron-right
+        icon: none
         icon_first: false
-        icon_circle: true
+        icon_circle: false
         icon_circle_white_text: false
         alignment: inline
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         href:
           uri: 'internal:/contact-us/'
           options: {  }
-        icon_circle_grow: true
+        icon_circle_grow: false
     -
       uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
       component_id: sdc.vartheme_bs5_educare.accordion-container
@@ -1429,7 +1356,7 @@ default:
       slot: accordion_content
       inputs:
         text_size: none
-        text_color: text-body
+        text_color: text-muted
         text:
           value: '<p>Educare University offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
           format: canvas_html_block
@@ -1440,10 +1367,10 @@ default:
       slot: accordion_content
       inputs:
         border_width: border-1
-        border_color: border-black
-        opacity: opacity-25
-        margin_top: mt-3
-        margin_bottom: mb-3
+        border_color: none
+        opacity: opacity-100
+        margin_top: mt-0
+        margin_bottom: mb-0
     -
       uuid: 74d72c9d-fc2c-4080-8c99-8c6b40f22b75
       component_id: sdc.vartheme_bs5_educare.accordion-block
@@ -1463,7 +1390,7 @@ default:
       slot: accordion_content
       inputs:
         text_size: none
-        text_color: text-body
+        text_color: text-muted
         text:
           value: '<p>For an undergraduate program you need a completed secondary school certificate, and for a graduate program a bachelor''s degree. The admission notes on each program page tell you what else it asks for.</p>'
           format: canvas_html_block
@@ -1474,10 +1401,10 @@ default:
       slot: accordion_content
       inputs:
         border_width: border-1
-        border_color: border-black
-        opacity: opacity-25
-        margin_top: mt-3
-        margin_bottom: mb-3
+        border_color: none
+        opacity: opacity-100
+        margin_top: mt-0
+        margin_bottom: mb-0
     -
       uuid: 673e597f-39e0-4ce1-8617-6fb23fd009de
       component_id: sdc.vartheme_bs5_educare.accordion-block
@@ -1497,7 +1424,7 @@ default:
       slot: accordion_content
       inputs:
         text_size: none
-        text_color: text-body
+        text_color: text-muted
         text:
           value: '<p>Yes. New and current students can apply for scholarships, grants and sports awards. The admissions team can tell you which ones fit your program and when to apply.</p>'
           format: canvas_html_block
@@ -1508,10 +1435,10 @@ default:
       slot: accordion_content
       inputs:
         border_width: border-1
-        border_color: border-black
-        opacity: opacity-25
-        margin_top: mt-3
-        margin_bottom: mb-3
+        border_color: none
+        opacity: opacity-100
+        margin_top: mt-0
+        margin_bottom: mb-0
     -
       uuid: 68a494c2-9bfa-4d6a-9c2c-126a5250f532
       component_id: sdc.vartheme_bs5_educare.accordion-block
@@ -1531,7 +1458,7 @@ default:
       slot: accordion_content
       inputs:
         text_size: none
-        text_color: text-body
+        text_color: text-muted
         text:
           value: '<p>Yes. Our students come from more than 80 countries. The steps are the same for everyone, and a welcome week helps new international students settle in.</p>'
           format: canvas_html_block
@@ -1542,10 +1469,10 @@ default:
       slot: accordion_content
       inputs:
         border_width: border-1
-        border_color: border-black
-        opacity: opacity-25
-        margin_top: mt-3
-        margin_bottom: mb-3
+        border_color: none
+        opacity: opacity-100
+        margin_top: mt-0
+        margin_bottom: mb-0
     -
       uuid: 71320361-1c09-43ee-adec-06a470e09574
       component_id: sdc.vartheme_bs5_educare.accordion-block
@@ -1565,7 +1492,7 @@ default:
       slot: accordion_content
       inputs:
         text_size: none
-        text_color: text-body
+        text_color: text-muted
         text:
           value: '<p>It depends on the program and the intake. Ask the admissions team before you start, and apply early if you also need a scholarship or a visa.</p>'
           format: canvas_html_block
@@ -1576,10 +1503,10 @@ default:
       slot: accordion_content
       inputs:
         border_width: border-1
-        border_color: border-black
-        opacity: opacity-25
-        margin_top: mt-3
-        margin_bottom: mb-3
+        border_color: none
+        opacity: opacity-100
+        margin_top: mt-0
+        margin_bottom: mb-0
     -
       uuid: c99a9da1-b8b0-49c7-90e6-9033c2cec34c
       component_id: sdc.vartheme_bs5_educare.accordion-block
@@ -1593,13 +1520,24 @@ default:
         color: inherit
         dash_indicator: hover
     -
+      parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
+      slot: accordion_content
+      uuid: eb54c5df-7de1-54b1-9aa8-38aed08f8844
+      component_id: sdc.vartheme_bs5_educare.divider
+      inputs:
+        border_width: border-1
+        border_color: none
+        opacity: opacity-100
+        margin_top: mt-0
+        margin_bottom: mb-0
+    -
       uuid: d9e78039-a7ad-4c3d-a13a-0c775d920f6c
       component_id: sdc.vartheme_bs5_educare.text
       parent_uuid: c99a9da1-b8b0-49c7-90e6-9033c2cec34c
       slot: accordion_content
       inputs:
         text_size: none
-        text_color: text-body
+        text_color: text-muted
         text:
           value: '<p>Reading lists, lecture notes and assignments are in the online learning portal. Sign in with the account you receive when you register.</p>'
           format: canvas_html_block

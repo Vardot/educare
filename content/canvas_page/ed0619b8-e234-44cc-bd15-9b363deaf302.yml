@@ -75,7 +75,6 @@ default:
       inputs:
         heading_text: 'Tech & AI Innovation Conference'
         level: 1
-        text_size: h2
         target: _self
     -
       parent_uuid: f7f76352-b727-45d2-bc0a-3ed06ca98084
@@ -105,12 +104,12 @@ default:
         background_overlay: none
         columns: 50-50
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
-        margin_block_end: mb-5
+        margin_block_start: mt-section
+        margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -138,9 +137,9 @@ default:
         text_color: auto
         background_overlay: none
         columns: 60-40
-        gutter: 'gx-3 gy-3'
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
-        padding_block_end: pb-0
+        padding_block_end: pb-2
         padding_inline_start: ps-0
         padding_inline_end: pe-0
         margin_block_start: mt-0
@@ -190,11 +189,22 @@ default:
         text:
           value: '<p>Preparing students to make meaningful contributions to society as engaged citizens and leaders in a complex world</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
     -
       parent_uuid: 788ff584-f1a5-4eff-ab41-e63ee0d67bbb
       slot: col_2
+      uuid: bd577c53-59cc-5a3e-a6ee-a76117e7b279
+      component_id: sdc.vartheme_bs5_educare.group
+      inputs:
+        direction: horizontal
+        gap: gap-4
+        wrap: wrap
+        align_items: align-items-center
+        justify_content: justify-content-end
+    -
+      parent_uuid: bd577c53-59cc-5a3e-a6ee-a76117e7b279
+      slot: content
       uuid: dacd0442-47f5-4a42-8bfa-ef184e154723
       component_id: sdc.vartheme_bs5_educare.button
       inputs:
@@ -211,13 +221,13 @@ default:
         icon_first: true
         icon_circle: true
         icon_circle_white_text: false
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_grow: true
     -
-      parent_uuid: 788ff584-f1a5-4eff-ab41-e63ee0d67bbb
-      slot: col_2
+      parent_uuid: bd577c53-59cc-5a3e-a6ee-a76117e7b279
+      slot: content
       uuid: 42cd846b-6113-4f65-b81f-8a9b7d24b26c
       component_id: sdc.vartheme_bs5_educare.button
       inputs:
@@ -234,9 +244,9 @@ default:
         icon_first: true
         icon_circle: true
         icon_circle_white_text: false
-        alignment: inline
+        alignment: left
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_grow: true
     -
       uuid: 8accca8d-08c1-45fd-ab28-30586575f47d
@@ -271,11 +281,11 @@ default:
         background_overlay: none
         columns: 33-33-33
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-3
-        padding_block_end: pb-2
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-section
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -283,7 +293,7 @@ default:
         border: none
         border_color: none
         border_width: none
-        vertical_alignment: align-items-start
+        vertical_alignment: align-items-stretch
         horizontal_alignment: text-start
         section_header: false
         section_footer: false
@@ -291,6 +301,7 @@ default:
         aos_duration: default
         aos_delay: '0'
         aos_once: true
+        margin_block_end: mb-5
     -
       parent_uuid: fa117bf1-1b24-4950-8244-c804e5614e21
       slot: col_1
@@ -303,7 +314,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/admissions/'
@@ -319,13 +330,6 @@ default:
         level: 3
         text_size: h5
         target: _self
-    -
-      parent_uuid: 4da9dc6f-ca33-4f43-8aeb-027ab5c32896
-      slot: content
-      uuid: 8aef3641-6720-41da-a38b-856a16d1ef6e
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
     -
       parent_uuid: 4da9dc6f-ca33-4f43-8aeb-027ab5c32896
       slot: content
@@ -349,7 +353,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/programs/'
@@ -365,13 +369,6 @@ default:
         level: 3
         text_size: h5
         target: _self
-    -
-      parent_uuid: 54e2adee-d5b5-4f67-893e-e882b58298a1
-      slot: content
-      uuid: 17284563-bed1-4aea-973e-5d622ffb3fea
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
     -
       parent_uuid: 54e2adee-d5b5-4f67-893e-e882b58298a1
       slot: content
@@ -395,7 +392,7 @@ default:
         padded: true
         box_shadow: shadow-none
         corner_style: rounded-0
-        equal_height: false
+        equal_height: true
         stretched_link: true
         link_url:
           uri: 'internal:/contact-us'
@@ -415,13 +412,6 @@ default:
     -
       parent_uuid: d86a76fa-4675-486b-a7d6-725200731c3c
       slot: content
-      uuid: 76d66f24-a431-4001-b444-41391efdb0bb
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
-    -
-      parent_uuid: d86a76fa-4675-486b-a7d6-725200731c3c
-      slot: content
       uuid: 5ecc5412-6b04-44fd-8321-9f1564be0997
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
@@ -429,7 +419,7 @@ default:
           value: '<p>Questions about applying, visiting or studying here? Write to us.</p>'
           format: canvas_html_block
         text_size: fs-6
-        text_color: text-white
+        text_color: text-muted
   path:
     -
       alias: /tech-ai-innovation-conference

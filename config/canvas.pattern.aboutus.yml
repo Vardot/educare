@@ -24,20 +24,20 @@ component_tree:
   dd6b70fb-c5e2-4ee7-94bd-e792e3f1ec0a:
     uuid: dd6b70fb-c5e2-4ee7-94bd-e792e3f1ec0a
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
       background_color: none
       text_color: auto
       background_overlay: none
-      columns: 67-33
-      gutter: 'gx-5 gy-5'
-      padding_block_start: pt-5
-      padding_block_end: pb-5
+      columns: 60-40
+      gutter: 'gx-4 gy-4'
+      padding_block_start: pt-0
+      padding_block_end: pb-0
       padding_inline_start: ps-0
       padding_inline_end: pe-0
-      margin_block_start: mt-5
+      margin_block_start: mt-section
       margin_block_end: mb-0
       margin_inline_start: ms-0
       margin_inline_end: me-0
@@ -88,7 +88,7 @@ component_tree:
     slot: col_2
     uuid: 5f21c150-449f-4c75-a80d-c41dfb4c1356
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'When Dreams Align With the Right Chance, the Possibilities Become Endless'
       level: 2
@@ -103,5 +103,5 @@ component_tree:
       text:
         value: '<p>Founded in 1850, Educare University is a community-driven institution renowned for its unique contributions.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: none
       text_color: text-muted
