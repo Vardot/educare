@@ -6,9 +6,52 @@ dependencies:
     - options
   theme:
     - vartheme_bs5_educare
-active_version: 9bc1e1a79ad3aca5
+active_version: 3eb0a596015bba1c
 versioned_properties:
   active:
+    settings:
+      prop_field_definitions:
+        icon:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings:
+            allowed_icon_pack:
+              - bootstrap_icons
+          field_widget: canvas_icon_picker
+          default_value:
+            -
+              value: people
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        icon_size:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: fs-4
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        color:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: text-body
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+  9bc1e1a79ad3aca5:
     settings:
       prop_field_definitions:
         icon:
