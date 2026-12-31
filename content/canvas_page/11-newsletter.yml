@@ -65,7 +65,7 @@ default:
     uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000106
     component_id: sdc.vartheme_bs5_educare.heading
     inputs:
-      heading_text: Stay informed
+      heading_text: Stay Informed
       level: 2
       text_size: h3
       target: _self
@@ -134,7 +134,7 @@ default:
     uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000112
     component_id: sdc.vartheme_bs5_educare.heading
     inputs:
-      heading_text: Campus news
+      heading_text: Campus News
       level: 3
       text_size: h6
       target: _self
@@ -176,7 +176,7 @@ default:
     uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000116
     component_id: sdc.vartheme_bs5_educare.heading
     inputs:
-      heading_text: Research highlights
+      heading_text: Research Highlights
       level: 3
       text_size: h6
       target: _self

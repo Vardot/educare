@@ -106,7 +106,7 @@ default:
     uuid: 35452c95-8597-5ed1-8c0e-6361e8142780
     component_id: sdc.vartheme_bs5_educare.heading
     inputs:
-      heading_text: Content type
+      heading_text: Content Type
       level: 2
       text_size: h5
       target: _self
@@ -132,7 +132,7 @@ default:
     uuid: fdad08c7-3eab-594b-ad26-73ba5cf623ba
     component_id: sdc.vartheme_bs5_educare.heading
     inputs:
-      heading_text: Date published
+      heading_text: Date Published
       level: 2
       text_size: h5
       target: _self
