@@ -18,7 +18,7 @@ component_tree:
   baa39131-18c3-466a-95ea-15034b6fb94a:
     uuid: baa39131-18c3-466a-95ea-15034b6fb94a
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: true
       container_type: container
@@ -71,7 +71,7 @@ component_tree:
     slot: content
     uuid: 77119e05-adda-427e-9ad6-7e4b2157f57a
     component_id: sdc.vartheme_bs5_educare.icon-toggle
-    component_version: f94416574e5a0133
+    component_version: bbef89eae824ba74
     inputs:
       icon: search
       label: Search
@@ -79,4 +79,5 @@ component_tree:
       placement: end
       panel: bar
       show_label: true
+      expand_in_editor: false
 

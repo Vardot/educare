@@ -5,7 +5,6 @@ _meta:
   bundle: menu_link_content
   default_langcode: en
   depends:
-    d6d4c475-2a54-4c8c-bf68-ae0e40ccb63d: menu_link_content
     afe85da4-f030-4e60-89c4-d30a7ad9a505: canvas_page
 default:
   revision_user:
@@ -43,9 +42,6 @@ default:
   expanded:
     -
       value: false
-  parent:
-    -
-      value: 'menu_link_content:d6d4c475-2a54-4c8c-bf68-ae0e40ccb63d'
   revision_translation_affected:
     -
       value: true
