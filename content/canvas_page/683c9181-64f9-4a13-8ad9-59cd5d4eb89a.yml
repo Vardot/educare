@@ -30,7 +30,7 @@ default:
         text_color: auto
         background_overlay: none
         columns: 75-25
-        gutter: 'gx-3 gy-3'
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
         padding_block_end: pb-0
         padding_inline_start: ps-0
@@ -68,7 +68,6 @@ default:
       inputs:
         heading_text: 'University Launches New Artificial Intelligence Research Center'
         level: 1
-        text_size: h2
         target: _self
     -
       parent_uuid: 391f6dcd-a218-471f-94ee-37b62584460e
@@ -94,13 +93,13 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 75-25
-        gutter: 'gx-5 gy-5'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        columns: 67-33
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-0
+        margin_block_start: mt-section
         margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
@@ -231,7 +230,7 @@ default:
       parent_uuid: 0be9328f-df28-4a04-9710-2d7d066263b7
       slot: col_2
       uuid: 5bc8796a-d460-4210-a82e-b930d84b0fd0
-      component_id: sdc.vartheme_bs5_educare.card-text
+      component_id: sdc.vartheme_bs5_educare.card-action-text
       inputs:
         card_border: false
         background_color: bg-dark
@@ -241,8 +240,7 @@ default:
         equal_height: false
         stretched_link: false
         link_target: default
-        icon_image: null
-        icon_alignment: start
+        show_action_icon: false
     -
       parent_uuid: 5bc8796a-d460-4210-a82e-b930d84b0fd0
       slot: content
@@ -257,13 +255,6 @@ default:
     -
       parent_uuid: 5bc8796a-d460-4210-a82e-b930d84b0fd0
       slot: content
-      uuid: 542d1a12-1d03-40f5-b4bc-4b080c0bcef4
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-4
-    -
-      parent_uuid: 5bc8796a-d460-4210-a82e-b930d84b0fd0
-      slot: content
       uuid: c8d19003-8afd-467e-b68b-c00c170121e0
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
@@ -271,7 +262,7 @@ default:
           value: '<p>Location: The University Hall, Central Campus</p>'
           format: canvas_html_block
         text_size: fs-6
-        text_color: text-secondary
+        text_color: text-muted
     -
       uuid: 7f1747d3-dd5c-4c38-b93f-31a5514a1d0d
       component_id: sdc.vartheme_bs5_educare.section
@@ -282,13 +273,13 @@ default:
         text_color: auto
         background_overlay: none
         columns: '100'
-        gutter: 'gx-3 gy-3'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-0
-        margin_block_end: mb-0
+        margin_block_start: mt-section
+        margin_block_end: mb-5
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -315,8 +306,8 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 75-25
-        gutter: 'gx-3 gy-3'
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
         padding_block_end: pb-0
         padding_inline_start: ps-0
@@ -362,9 +353,9 @@ default:
         icon: chevron-right
         icon_first: true
         icon_circle: true
-        alignment: inline
+        alignment: right
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
         icon_circle_white_text: false
         href:
           uri: 'internal:/events/'

@@ -8,6 +8,7 @@ dependencies:
     - canvas.component.sdc.vartheme_bs5_educare.divider
     - canvas.component.sdc.vartheme_bs5_educare.heading
     - canvas.component.sdc.vartheme_bs5_educare.section
+    - canvas.component.sdc.vartheme_bs5_educare.spacer
     - canvas.component.sdc.vartheme_bs5_educare.subtitle
     - canvas.component.sdc.vartheme_bs5_educare.text
     - filter.format.canvas_html_block
@@ -21,7 +22,7 @@ component_tree:
   236ec750-2e55-4729-adad-562ff7f5a6aa:
     uuid: 236ec750-2e55-4729-adad-562ff7f5a6aa
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
@@ -29,13 +30,13 @@ component_tree:
       text_color: auto
       background_overlay: none
       columns: 50-50
-      gutter: 'gx-3 gy-3'
-      padding_block_start: pt-5
-      padding_block_end: pb-5
+      gutter: 'gx-4 gy-4'
+      padding_block_start: pt-0
+      padding_block_end: pb-0
       padding_inline_start: ps-0
       padding_inline_end: pe-0
-      margin_block_start: mt-5
-      margin_block_end: mb-5
+      margin_block_start: mt-section
+      margin_block_end: mb-0
       margin_inline_start: ms-0
       margin_inline_end: me-0
       shadow: none
@@ -69,7 +70,7 @@ component_tree:
     slot: col_1
     uuid: e211f58b-ce5a-4135-8c4c-84fa3641f4ae
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Frequently Asked Questions'
       level: 2
@@ -84,16 +85,24 @@ component_tree:
       text:
         value: '<p>Short answers about programs, admission, scholarships and student services.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: none
       text_color: text-muted
+  e21d303b-8da5-5b8e-bcb3-8316926adf4e:
+    parent_uuid: 236ec750-2e55-4729-adad-562ff7f5a6aa
+    slot: col_1
+    uuid: e21d303b-8da5-5b8e-bcb3-8316926adf4e
+    component_id: sdc.vartheme_bs5_educare.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
   4f9a13f2-d942-471b-a165-9c0456bb2e53:
     parent_uuid: 236ec750-2e55-4729-adad-562ff7f5a6aa
     slot: col_1
     uuid: 4f9a13f2-d942-471b-a165-9c0456bb2e53
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
-      variant: btn-primary
+      variant: btn-link
       outline: false
       size: btn-md
       label: 'CONTACT US'
@@ -102,13 +111,14 @@ component_tree:
         options: {  }
       target: self
       disabled: false
-      icon: chevron-right
+      icon: none
       icon_first: false
-      icon_circle: true
+      icon_circle: false
       icon_circle_white_text: false
       alignment: inline
       full_width: false
-      radius: rounded-1
+      radius: rounded-pill
+      icon_circle_grow: false
   40fbc65a-2838-4e96-8d82-85d3410a83c5:
     parent_uuid: 236ec750-2e55-4729-adad-562ff7f5a6aa
     slot: col_2
@@ -130,7 +140,7 @@ component_tree:
       open_by_default: false
       always_open: false
       color: inherit
-      dash_indicator: never
+      dash_indicator: hover
   3488f022-08d1-4bee-b8b3-b41c5a9faad7:
     parent_uuid: 26489441-26cc-4e2b-976f-31ea10b59ee8
     slot: accordion_content
@@ -142,7 +152,7 @@ component_tree:
         value: '<p>Educare University offers undergraduate and graduate programs across the arts and humanities, the natural and social sciences, engineering, health, law, education and business. Students can combine subjects, join research early and learn alongside classmates from many backgrounds.</p>'
         format: canvas_html_block
       text_size: none
-      text_color: text-body
+      text_color: text-muted
   19c92064-abcb-44e3-aef0-0934276a097e:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -151,10 +161,10 @@ component_tree:
     component_version: 62f9294bba931609
     inputs:
       border_width: border-1
-      border_color: border-black
-      opacity: opacity-25
-      margin_top: mt-3
-      margin_bottom: mb-3
+      border_color: none
+      opacity: opacity-100
+      margin_top: mt-0
+      margin_bottom: mb-0
   74d72c9d-fc2c-4080-8c99-8c6b40f22b75:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -167,7 +177,7 @@ component_tree:
       open_by_default: false
       always_open: false
       color: inherit
-      dash_indicator: never
+      dash_indicator: hover
   93ca0407-58d3-4744-a742-ce7d8c9496ab:
     parent_uuid: 74d72c9d-fc2c-4080-8c99-8c6b40f22b75
     slot: accordion_content
@@ -179,7 +189,7 @@ component_tree:
         value: '<p>For an undergraduate program you need a completed secondary school certificate, and for a graduate program a bachelor''s degree. The admission notes on each program page tell you what else it asks for.</p>'
         format: canvas_html_block
       text_size: none
-      text_color: text-body
+      text_color: text-muted
   68ad3bdf-4f8b-4427-a0ce-ee0359c8cc3c:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -188,10 +198,10 @@ component_tree:
     component_version: 62f9294bba931609
     inputs:
       border_width: border-1
-      border_color: border-black
-      opacity: opacity-25
-      margin_top: mt-3
-      margin_bottom: mb-3
+      border_color: none
+      opacity: opacity-100
+      margin_top: mt-0
+      margin_bottom: mb-0
   673e597f-39e0-4ce1-8617-6fb23fd009de:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -204,7 +214,7 @@ component_tree:
       open_by_default: false
       always_open: false
       color: inherit
-      dash_indicator: never
+      dash_indicator: hover
   5f96cabf-fb16-46ad-af8a-28705e33898c:
     parent_uuid: 673e597f-39e0-4ce1-8617-6fb23fd009de
     slot: accordion_content
@@ -216,7 +226,7 @@ component_tree:
         value: '<p>Yes. New and current students can apply for scholarships, grants and sports awards. The admissions team can tell you which ones fit your program and when to apply.</p>'
         format: canvas_html_block
       text_size: none
-      text_color: text-body
+      text_color: text-muted
   7954d7d9-bc05-48cf-8e94-bf10c8afc6d2:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -225,10 +235,10 @@ component_tree:
     component_version: 62f9294bba931609
     inputs:
       border_width: border-1
-      border_color: border-black
-      opacity: opacity-25
-      margin_top: mt-3
-      margin_bottom: mb-3
+      border_color: none
+      opacity: opacity-100
+      margin_top: mt-0
+      margin_bottom: mb-0
   68a494c2-9bfa-4d6a-9c2c-126a5250f532:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -241,7 +251,7 @@ component_tree:
       open_by_default: false
       always_open: false
       color: inherit
-      dash_indicator: never
+      dash_indicator: hover
   8ea03019-01b4-4edc-a9ec-c9eab3d753f0:
     parent_uuid: 68a494c2-9bfa-4d6a-9c2c-126a5250f532
     slot: accordion_content
@@ -253,7 +263,7 @@ component_tree:
         value: '<p>Yes. Our students come from more than 80 countries. The steps are the same for everyone, and a welcome week helps new international students settle in.</p>'
         format: canvas_html_block
       text_size: none
-      text_color: text-body
+      text_color: text-muted
   542f635b-d43e-4654-90e8-04d96557db94:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -262,10 +272,10 @@ component_tree:
     component_version: 62f9294bba931609
     inputs:
       border_width: border-1
-      border_color: border-black
-      opacity: opacity-25
-      margin_top: mt-3
-      margin_bottom: mb-3
+      border_color: none
+      opacity: opacity-100
+      margin_top: mt-0
+      margin_bottom: mb-0
   71320361-1c09-43ee-adec-06a470e09574:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -278,7 +288,7 @@ component_tree:
       open_by_default: false
       always_open: false
       color: inherit
-      dash_indicator: never
+      dash_indicator: hover
   a3188508-4ccd-4cb0-bd16-c585162cb099:
     parent_uuid: 71320361-1c09-43ee-adec-06a470e09574
     slot: accordion_content
@@ -290,7 +300,7 @@ component_tree:
         value: '<p>It depends on the program and the intake. Ask the admissions team before you start, and apply early if you also need a scholarship or a visa.</p>'
         format: canvas_html_block
       text_size: none
-      text_color: text-body
+      text_color: text-muted
   d8cca6d1-4206-4e09-b52c-3e188a96e89f:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -299,10 +309,10 @@ component_tree:
     component_version: 62f9294bba931609
     inputs:
       border_width: border-1
-      border_color: border-black
-      opacity: opacity-25
-      margin_top: mt-3
-      margin_bottom: mb-3
+      border_color: none
+      opacity: opacity-100
+      margin_top: mt-0
+      margin_bottom: mb-0
   c99a9da1-b8b0-49c7-90e6-9033c2cec34c:
     parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
     slot: accordion_content
@@ -315,7 +325,19 @@ component_tree:
       open_by_default: false
       always_open: false
       color: inherit
-      dash_indicator: never
+      dash_indicator: hover
+  5894149c-aa00-553f-aa3e-caacceea0642:
+    parent_uuid: 40fbc65a-2838-4e96-8d82-85d3410a83c5
+    slot: accordion_content
+    uuid: 5894149c-aa00-553f-aa3e-caacceea0642
+    component_id: sdc.vartheme_bs5_educare.divider
+    component_version: 2b16b5cb458718a4
+    inputs:
+      border_width: border-1
+      border_color: none
+      opacity: opacity-100
+      margin_top: mt-0
+      margin_bottom: mb-0
   d9e78039-a7ad-4c3d-a13a-0c775d920f6c:
     parent_uuid: c99a9da1-b8b0-49c7-90e6-9033c2cec34c
     slot: accordion_content
@@ -327,4 +349,4 @@ component_tree:
         value: '<p>Reading lists, lecture notes and assignments are in the online learning portal. Sign in with the account you receive when you register.</p>'
         format: canvas_html_block
       text_size: none
-      text_color: text-body
+      text_color: text-muted

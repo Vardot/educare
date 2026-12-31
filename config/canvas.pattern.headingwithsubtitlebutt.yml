@@ -17,15 +17,15 @@ component_tree:
   599bd409-5de5-43a5-9119-c05a5c1c237f:
     uuid: 599bd409-5de5-43a5-9119-c05a5c1c237f
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
       background_color: none
       text_color: auto
       background_overlay: none
-      columns: 75-25
-      gutter: 'gx-3 gy-3'
+      columns: 60-40
+      gutter: 'gx-4 gy-4'
       padding_block_start: pt-0
       padding_block_end: pb-0
       padding_inline_start: ps-0
@@ -65,7 +65,7 @@ component_tree:
     slot: col_1
     uuid: 9d83f972-ac46-489a-abaf-2bb112bf90bf
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Find the Program That Matches Your Ambition'
       level: 2
@@ -80,14 +80,14 @@ component_tree:
       text:
         value: '<p>Explore degrees across business, technology, health sciences, engineering, arts, and more.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: none
       text_color: text-muted
   fd44a1c0-6af9-4989-a902-876387767d9d:
     parent_uuid: 599bd409-5de5-43a5-9119-c05a5c1c237f
     slot: col_2
     uuid: fd44a1c0-6af9-4989-a902-876387767d9d
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: false
@@ -101,6 +101,6 @@ component_tree:
       icon: chevron-right
       icon_first: true
       icon_circle: true
-      alignment: inline
+      alignment: right
       full_width: false
-      radius: rounded-1
+      radius: rounded-pill

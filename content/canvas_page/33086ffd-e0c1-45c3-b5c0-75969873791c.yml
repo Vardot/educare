@@ -72,7 +72,6 @@ default:
         heading_text: News
         level: 1
         target: _self
-        text_size: h2
     -
       parent_uuid: ad35e58c-ebc4-4f82-853c-c687958cb577
       slot: col_1
@@ -91,29 +90,27 @@ default:
         rounded: none
         loading: lazy
     -
-      uuid: d5fadb51-a3ec-4e7c-9f47-d2d37e6527b1
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
-    -
-      uuid: 3525871b-5b8c-42e4-84dd-df2ff8b9f1f6
-      component_id: sdc.vartheme_bs5_educare.heading
-      inputs:
-        heading_text: 'Latest Updates'
-        level: 2
-    -
-      uuid: e29550f9-ebe1-407f-86f6-6de7dbfdac9f
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs: {  }
-    -
       uuid: 5a258afe-3992-4d6a-a556-502d052b81a5
       component_id: sdc.vartheme_bs5_educare.section
       inputs:
         bg_edge2edge: true
         container_type: container
-        section_header: false
+        section_header: true
         section_footer: false
         columns: '100'
+        margin_block_start: mt-section
+        margin_block_end: mb-5
+        padding_block_start: pt-0
+        padding_block_end: pb-0
+        gutter: 'gx-4 gy-4'
+    -
+      parent_uuid: 5a258afe-3992-4d6a-a556-502d052b81a5
+      slot: header_slot
+      uuid: 3525871b-5b8c-42e4-84dd-df2ff8b9f1f6
+      component_id: sdc.vartheme_bs5_educare.heading
+      inputs:
+        heading_text: 'Latest Updates'
+        level: 2
     -
       parent_uuid: 5a258afe-3992-4d6a-a556-502d052b81a5
       slot: col_1

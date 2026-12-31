@@ -63,7 +63,6 @@ default:
     inputs:
       heading_text: Events
       level: 1
-      text_size: h2
       target: _self
   - parent_uuid: 2d4873cd-e74f-43ff-8270-aa97f8b53778
     slot: col_1
@@ -90,11 +89,11 @@ default:
       text_color: auto
       background_overlay: none
       columns: '100'
-      gutter: gx-3 gy-3
-      padding_block_start: pt-5
+      gutter: 'gx-4 gy-4'
+      padding_block_start: pt-0
       padding_inline_start: ps-0
       padding_inline_end: pe-0
-      margin_block_start: mt-5
+      margin_block_start: mt-section
       margin_inline_start: ms-0
       margin_inline_end: me-0
       shadow: none
@@ -110,6 +109,8 @@ default:
       aos_duration: default
       aos_delay: '0'
       aos_once: true
+      margin_block_end: mb-5
+      padding_block_end: pb-0
   - parent_uuid: b4ffbe66-3f02-46b2-9632-b957aece47af
     slot: header_slot
     uuid: b1e32492-174b-4e4f-91a2-26d7281952c1
@@ -117,7 +118,6 @@ default:
     inputs:
       heading_text: Upcoming Events
       level: 2
-      text_size: h3
       target: _self
   - parent_uuid: b4ffbe66-3f02-46b2-9632-b957aece47af
     slot: col_1

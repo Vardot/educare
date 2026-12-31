@@ -19,16 +19,19 @@ component_tree:
   620d4371-d5a7-4d05-947f-2474e2cf2c2a:
     uuid: 620d4371-d5a7-4d05-947f-2474e2cf2c2a
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
       columns: '100'
-      margin_block_start: mt-5
-      margin_block_end: mb-5
+      margin_block_start: mt-section
+      margin_block_end: mb-0
       section_header: false
       section_footer: false
       aos_once: false
+      padding_block_start: pt-0
+      padding_block_end: pb-0
+      gutter: 'gx-4 gy-4'
     label: Section
   0f9eae57-57e6-4e19-ad4f-9a1044d312ed:
     parent_uuid: 620d4371-d5a7-4d05-947f-2474e2cf2c2a
@@ -57,7 +60,7 @@ component_tree:
     slot: content
     uuid: a653b100-fccc-42c5-806f-54b69db2cce2
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Kick-start Your Journey with us Today!'
       level: 2
@@ -101,7 +104,7 @@ component_tree:
     slot: content
     uuid: 587e62cb-8c98-48cb-9ba4-911c967e0e08
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: false
@@ -115,7 +118,7 @@ component_tree:
       icon_first: false
       alignment: center
       full_width: false
-      radius: rounded-1
+      radius: rounded-pill
     label: Button
   adec4b28-34ab-4bfc-b21d-7ba34c471477:
     parent_uuid: 0f9eae57-57e6-4e19-ad4f-9a1044d312ed

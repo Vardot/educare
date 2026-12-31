@@ -2,8 +2,8 @@ langcode: en
 status: true
 dependencies:
   config:
+    - canvas.component.block.views_block.events-latest
     - canvas.component.sdc.vartheme_bs5_educare.button
-    - canvas.component.sdc.vartheme_bs5_educare.card-dated-vertical
     - canvas.component.sdc.vartheme_bs5_educare.heading
     - canvas.component.sdc.vartheme_bs5_educare.section
   module:
@@ -16,7 +16,7 @@ component_tree:
   7f1747d3-dd5c-4c38-b93f-31a5514a1d0d:
     uuid: 7f1747d3-dd5c-4c38-b93f-31a5514a1d0d
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
@@ -24,12 +24,12 @@ component_tree:
       text_color: auto
       background_overlay: none
       columns: '100'
-      gutter: 'gx-3 gy-3'
-      padding_block_start: pt-5
-      padding_block_end: pb-5
+      gutter: 'gx-4 gy-4'
+      padding_block_start: pt-0
+      padding_block_end: pb-0
       padding_inline_start: ps-0
       padding_inline_end: pe-0
-      margin_block_start: mt-0
+      margin_block_start: mt-section
       margin_block_end: mb-0
       margin_inline_start: ms-0
       margin_inline_end: me-0
@@ -51,15 +51,15 @@ component_tree:
     slot: header_slot
     uuid: 98e23de5-b386-41c4-8d43-03c564c8f20e
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
       background_color: none
       text_color: auto
       background_overlay: none
-      columns: 75-25
-      gutter: 'gx-3 gy-3'
+      columns: 60-40
+      gutter: 'gx-4 gy-4'
       padding_block_start: pt-0
       padding_block_end: pb-0
       padding_inline_start: ps-0
@@ -86,7 +86,7 @@ component_tree:
     slot: col_1
     uuid: 45f74777-018b-4190-a3ea-9abcb8c1a4db
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Events you may also like'
       level: 2
@@ -96,7 +96,7 @@ component_tree:
     slot: col_2
     uuid: 7bdabad3-8845-4da4-9bfb-e7e935ce7629
     component_id: sdc.vartheme_bs5_educare.button
-    component_version: a3bdd446d7020573
+    component_version: dd0ecb2e14456315
     inputs:
       variant: btn-primary
       outline: false
@@ -111,9 +111,9 @@ component_tree:
       icon_first: true
       icon_circle: true
       icon_circle_white_text: false
-      alignment: inline
+      alignment: right
       full_width: false
-      radius: rounded-1
+      radius: rounded-pill
   0a1b2c3d-4e5f-4a6b-a7c8-d9e0f1a2b3c4:
     parent_uuid: 7f1747d3-dd5c-4c38-b93f-31a5514a1d0d
     slot: col_1

@@ -5,7 +5,6 @@ dependencies:
     - canvas.component.sdc.vartheme_bs5_educare.card-action-text
     - canvas.component.sdc.vartheme_bs5_educare.heading
     - canvas.component.sdc.vartheme_bs5_educare.section
-    - canvas.component.sdc.vartheme_bs5_educare.spacer
     - canvas.component.sdc.vartheme_bs5_educare.text
     - filter.format.canvas_html_block
   module:
@@ -18,7 +17,7 @@ component_tree:
   4bc5314c-28f9-4a6b-bceb-4edf8b19a4fe:
     uuid: 4bc5314c-28f9-4a6b-bceb-4edf8b19a4fe
     component_id: sdc.vartheme_bs5_educare.section
-    component_version: 9b679273be9319ad
+    component_version: 4896590bd77028f8
     inputs:
       bg_edge2edge: false
       container_type: none
@@ -27,11 +26,11 @@ component_tree:
       background_overlay: none
       columns: 33-33-33
       gutter: 'gx-4 gy-4'
-      padding_block_start: pt-3
-      padding_block_end: pb-2
+      padding_block_start: pt-0
+      padding_block_end: pb-0
       padding_inline_start: ps-0
       padding_inline_end: pe-0
-      margin_block_start: mt-5
+      margin_block_start: mt-section
       margin_inline_start: ms-0
       margin_inline_end: me-0
       shadow: none
@@ -39,7 +38,7 @@ component_tree:
       border: none
       border_color: none
       border_width: none
-      vertical_alignment: align-items-start
+      vertical_alignment: align-items-stretch
       horizontal_alignment: text-start
       section_header: false
       section_footer: false
@@ -47,6 +46,7 @@ component_tree:
       aos_duration: default
       aos_delay: '0'
       aos_once: true
+      margin_block_end: mb-0
   8ada5a5a-7ea4-423d-8043-9a75014196c9:
     parent_uuid: 4bc5314c-28f9-4a6b-bceb-4edf8b19a4fe
     slot: col_1
@@ -60,7 +60,7 @@ component_tree:
       padded: true
       box_shadow: shadow-none
       corner_style: rounded-0
-      equal_height: false
+      equal_height: true
       stretched_link: true
       link_url:
         uri: 'internal:/admissions/'
@@ -71,20 +71,12 @@ component_tree:
     slot: content
     uuid: eb6bd4ba-48cf-4f1c-a18b-fd6883d09817
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: Admissions
       level: 3
       text_size: h5
       target: _self
-  08dbde59-dd0d-4114-9065-efd09c83bb78:
-    parent_uuid: 8ada5a5a-7ea4-423d-8043-9a75014196c9
-    slot: content
-    uuid: 08dbde59-dd0d-4114-9065-efd09c83bb78
-    component_id: sdc.vartheme_bs5_educare.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-5
   6dddc673-9967-42a2-b0ce-c0edcd6add62:
     parent_uuid: 8ada5a5a-7ea4-423d-8043-9a75014196c9
     slot: content
@@ -110,7 +102,7 @@ component_tree:
       padded: true
       box_shadow: shadow-none
       corner_style: rounded-0
-      equal_height: false
+      equal_height: true
       stretched_link: true
       link_url:
         uri: 'internal:/programs/'
@@ -121,20 +113,12 @@ component_tree:
     slot: content
     uuid: 62fc0f75-4d23-496d-9130-6ce35e477127
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: Programs
       level: 3
       text_size: h5
       target: _self
-  cfb1939e-1078-45cf-a057-99063d2c5119:
-    parent_uuid: 0332e3b4-71ee-4439-80a0-12223e16ea62
-    slot: content
-    uuid: cfb1939e-1078-45cf-a057-99063d2c5119
-    component_id: sdc.vartheme_bs5_educare.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-5
   7074d3d9-cd3c-4296-8ac1-669f2e23a17b:
     parent_uuid: 0332e3b4-71ee-4439-80a0-12223e16ea62
     slot: content
@@ -160,7 +144,7 @@ component_tree:
       padded: true
       box_shadow: shadow-none
       corner_style: rounded-0
-      equal_height: false
+      equal_height: true
       stretched_link: true
       link_url:
         uri: 'internal:/contact-us'
@@ -171,21 +155,13 @@ component_tree:
     slot: content
     uuid: 1ef7d328-b0ff-4c10-9566-faf92ae6a836
     component_id: sdc.vartheme_bs5_educare.heading
-    component_version: 0889e2ce906c3164
+    component_version: 3626c8bf50a3240f
     inputs:
       heading_text: 'Contact Us'
       level: 3
       text_size: h5
       text_color: text-white
       target: _self
-  7d8469c4-5aed-4394-922f-58a5fdd058f2:
-    parent_uuid: 238da25a-a4d0-47f4-92dc-409309aed392
-    slot: content
-    uuid: 7d8469c4-5aed-4394-922f-58a5fdd058f2
-    component_id: sdc.vartheme_bs5_educare.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-5
   6aa3d7d3-8569-4568-97eb-f9efc8330a69:
     parent_uuid: 238da25a-a4d0-47f4-92dc-409309aed392
     slot: content
@@ -197,4 +173,4 @@ component_tree:
         value: '<p>Questions about applying, visiting or studying here? Write to us.</p>'
         format: canvas_html_block
       text_size: fs-6
-      text_color: text-white
+      text_color: text-muted

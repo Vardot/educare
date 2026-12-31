@@ -73,7 +73,6 @@ default:
       inputs:
         heading_text: Anthropology
         level: 1
-        text_size: h2
         target: _self
     -
       parent_uuid: cf820eb2-13b4-4b58-960c-9e5c7961f759
@@ -101,13 +100,13 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 67-33
-        gutter: 'gx-5 gy-5'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
+        margin_block_start: mt-section
         margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
@@ -171,7 +170,7 @@ default:
         text:
           value: '<p>Founded in 1850, Educare University is a community-driven institution renowned for its unique contributions.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-muted
     -
       uuid: 583a706b-2d14-4077-b9ac-3205c72bceb0
@@ -184,12 +183,12 @@ default:
         background_overlay: none
         columns: 33-33-33
         gutter: 'gx-4 gy-4'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        padding_block_start: pt-section
+        padding_block_end: pb-section
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-5
-        margin_block_end: mb-5
+        margin_block_start: mt-section
+        margin_block_end: mb-0
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -200,18 +199,11 @@ default:
         vertical_alignment: align-items-start
         horizontal_alignment: text-start
         section_header: true
-        section_footer: true
+        section_footer: false
         aos_animation: none
         aos_duration: default
         aos_delay: '0'
         aos_once: true
-    -
-      parent_uuid: 583a706b-2d14-4077-b9ac-3205c72bceb0
-      slot: header_slot
-      uuid: c2a1a2a7-70f3-4d4c-99b0-6433aaeba506
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-4
     -
       parent_uuid: 583a706b-2d14-4077-b9ac-3205c72bceb0
       slot: header_slot
@@ -223,10 +215,10 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 75-25
-        gutter: 'gx-3 gy-3'
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
-        padding_block_end: pb-0
+        padding_block_end: pb-5
         padding_inline_start: ps-0
         padding_inline_end: pe-0
         margin_block_start: mt-0
@@ -276,8 +268,8 @@ default:
         text:
           value: '<p>Our achievements reflect the success of our students, faculty, and global community</p>'
           format: canvas_html_block
-        text_size: fs-6
-        text_color: text-secondary
+        text_size: none
+        text_color: text-muted
     -
       parent_uuid: 7ed7a2ee-4dd3-45be-af6a-cdeb0f887586
       slot: col_2
@@ -297,9 +289,9 @@ default:
         icon_first: true
         icon_circle: true
         icon_circle_white_text: true
-        alignment: inline
+        alignment: right
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
     -
       parent_uuid: 583a706b-2d14-4077-b9ac-3205c72bceb0
       slot: col_1
@@ -309,8 +301,8 @@ default:
         number: 20k
         suffix: +
         description: 'Students from 80+ countries'
-        background_color: bg-dark
-        number_size: display-1
+        background_color: bg-transparent
+        number_size: display-numbers
         number_color: text-white
         suffix_color: text-white-50
         description_size: fs-6
@@ -324,8 +316,8 @@ default:
         number: '120'
         suffix: +
         description: ' Expert Instructors'
-        background_color: bg-dark
-        number_size: display-1
+        background_color: bg-transparent
+        number_size: display-numbers
         number_color: text-white
         suffix_color: text-white-50
         description_size: fs-6
@@ -339,19 +331,12 @@ default:
         number: '95'
         suffix: '%'
         description: 'Graduate Employment Rate'
-        background_color: bg-dark
-        number_size: display-1
+        background_color: bg-transparent
+        number_size: display-numbers
         number_color: text-white
         suffix_color: text-white-50
         description_size: fs-6
         description_color: text-white-50
-    -
-      parent_uuid: 583a706b-2d14-4077-b9ac-3205c72bceb0
-      slot: footer_slot
-      uuid: 4d8fe446-7000-4429-a9e2-71b9ed5309e7
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-3
     -
       uuid: 382c783a-faa4-4025-b573-ceca36e88a5f
       component_id: sdc.vartheme_bs5_educare.section
@@ -362,13 +347,13 @@ default:
         text_color: auto
         background_overlay: none
         columns: '100'
-        gutter: 'gx-3 gy-3'
-        padding_block_start: pt-5
-        padding_block_end: pb-5
+        gutter: 'gx-4 gy-4'
+        padding_block_start: pt-0
+        padding_block_end: pb-0
         padding_inline_start: ps-0
         padding_inline_end: pe-0
-        margin_block_start: mt-0
-        margin_block_end: mb-0
+        margin_block_start: mt-section
+        margin_block_end: mb-5
         margin_inline_start: ms-0
         margin_inline_end: me-0
         shadow: none
@@ -395,8 +380,8 @@ default:
         background_color: none
         text_color: auto
         background_overlay: none
-        columns: 75-25
-        gutter: 'gx-3 gy-3'
+        columns: 60-40
+        gutter: 'gx-4 gy-4'
         padding_block_start: pt-0
         padding_block_end: pb-0
         padding_inline_start: ps-0
@@ -446,9 +431,9 @@ default:
         icon_first: true
         icon_circle: true
         icon_circle_white_text: false
-        alignment: inline
+        alignment: right
         full_width: false
-        radius: rounded-1
+        radius: rounded-pill
     -
       uuid: 09ab5c83-bd5a-4a6a-af49-3890f950c204
       component_id: block.views_block.events-latest

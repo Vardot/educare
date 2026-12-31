@@ -71,7 +71,6 @@ default:
       inputs:
         heading_text: 'Contact Us'
         level: 1
-        text_size: h2
         target: _self
     -
       parent_uuid: b2cdb137-3390-482f-b25e-e46c355cd3c6
@@ -91,11 +90,6 @@ default:
         rounded: none
         loading: lazy
     -
-      uuid: 3fd9081e-64e2-4539-897b-8508995df18c
-      component_id: sdc.vartheme_bs5_educare.spacer
-      inputs:
-        size: py-5
-    -
       uuid: e35f7f76-b49e-4356-9bd3-46863e47d7ce
       component_id: sdc.vartheme_bs5_educare.section
       inputs:
@@ -103,10 +97,13 @@ default:
         columns: 60-40
         section_header: false
         section_footer: false
-        gutter: 'gx-5 gy-5'
-        padding_block_end: pb-5
+        gutter: 'gx-4 gy-4'
+        padding_block_end: pb-0
         container_type: container
         aos_once: false
+        margin_block_start: mt-section
+        margin_block_end: mb-5
+        padding_block_start: pt-0
     -
       parent_uuid: e35f7f76-b49e-4356-9bd3-46863e47d7ce
       slot: col_1
@@ -134,7 +131,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.group
       inputs:
         background_color: bg-secondary-subtle
-        radius: rounded-2
+        radius: rounded-0
         aos_once: true
         padding_block_start: pt-5
         padding_block_end: pb-5
