@@ -8,6 +8,7 @@ _meta:
     b9b98417-8aff-4476-a392-b5271633a980: media
     4fd5f018-8a76-44a0-9f2e-0df56776cd72: taxonomy_term
     3ab8a507-e00c-4f54-9e4d-5222387a0bda: taxonomy_term
+    d022bed1-e3ad-43ab-89a0-c35c4e898359: taxonomy_term
 default:
   revision_uid:
     -
@@ -58,3 +59,5 @@ default:
   field_tags:
     -
       entity: 3ab8a507-e00c-4f54-9e4d-5222387a0bda
+    -
+      entity: d022bed1-e3ad-43ab-89a0-c35c4e898359

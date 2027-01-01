@@ -18,6 +18,15 @@ Feature: News - News article
       And "main .view-news .card-impressed img" should be visible
       And "main img" should be visible
 
+  # Only one other story has the first tag of this article. The list reads all
+  # tags, so three stories are shown, as in the design.
+  @check @local @development @staging @production
+  Scenario: A news article shows three related stories
+    Given I am an anonymous user
+     When I go to "/news/university-signs-exchange-partnership-three-new-international-campuses"
+      And I wait until the page is loaded
+     Then ".view-display-id-related .card-impressed" should have a count of 3
+
   # The article page carries a breadcrumb back to the News listing.
   @check @local @development @staging @production
   Scenario: A news article links back to the News section
