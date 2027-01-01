@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.20] - 2027-01-01
+### Fixed
+- Follow the approved design on all pages, in the header, the footer and the brand kit. Existing sites keep
+  their pages
+  ([#3639448](https://git.drupalcode.org/project/educare/-/work_items/3639448)).
+- Texts are 16 px, before 18 px. Headings are written as typed, without forced title case
+  ([#3639269](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639269)).
+- Accessibility: a clear focus ring on links and buttons, a hero slider that waits for the visitor, and
+  names for menus and links
+  ([#3639265](https://git.drupalcode.org/project/vartheme_bs5_educare/-/work_items/3639265)).
+- Screen readers skip the decorative quotation marks
+  ([#3639447](https://git.drupalcode.org/project/educare/-/work_items/3639447)).
+
+### Changed
+- Require Vartheme BS5 Educare 1.0.20.
+
 ## [1.0.19] - 2026-12-30
 ### Added
 - Support languages that are written from right to left, such as Arabic and Hebrew, in every component
@@ -349,7 +365,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Educare site template recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.19...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.20...1.0.x
+[1.0.20]: https://git.drupalcode.org/project/educare/-/compare/1.0.19...1.0.20
 [1.0.19]: https://git.drupalcode.org/project/educare/-/compare/1.0.18...1.0.19
 [1.0.18]: https://git.drupalcode.org/project/educare/-/compare/1.0.17...1.0.18
 [1.0.17]: https://git.drupalcode.org/project/educare/-/compare/1.0.16...1.0.17
