@@ -657,6 +657,7 @@ config:
         display.all.display_options.style.options.component_id: vartheme_bs5_educare:grid
         # The words of the filter row and of the number of results.
         display.all.display_options.filters.search_title.expose.label: 'Search by keyword'
+        display.all.display_options.filters.field_tags_target_id.expose.label: Industry
         display.all.display_options.exposed_form.options.bef.filter.search_title.advanced.placeholder_text: 'Enter keyword...'
         display.all.display_options.exposed_form.options.bef.filter.search_title.advanced.hide_label: false
         display.all.display_options.exposed_form.options.bef.filter.field_news_categories_target_id.advanced.rewrite.filter_rewrite_values: 'All|Select type'
@@ -783,6 +784,10 @@ config:
     views.view.taxonomy_term:
       simpleConfigUpdate:
         display.default.display_options.row.options.view_mode: text_card_medium
+    # The search index takes the texts of a news post, not its author and date.
+    node.type.news:
+      setProperties:
+        display_submitted: false
     # The /search results page is a Canvas page; the view supplies its blocks.
     search_api.index.content:
       setProperties:
@@ -951,10 +956,9 @@ config:
             empty: true
             content: '<p>No results match your search. Try other keywords or clear a filter.</p>'
             tokenize: false
-        display.results_block.display_options.row.options.view_modes.entity:node.event: search_result
-        display.results_block.display_options.row.options.view_modes.entity:node.news: search_result
-        display.results_block.display_options.row.options.view_modes.entity:node.page: search_result
-        display.results_block.display_options.row.options.view_modes.entity:node.program: search_result
+        # The Canvas pages of the site are found too.
+        display.default.display_options.filters.search_api_datasource.value.entity:canvas_page: 'entity:canvas_page'
+        display.results_block.display_options.row.type: fields
         # Keyword bar: the date choice rides along hidden; the rail shows it.
         display.results_block.display_options.defaults.exposed_form: false
         display.results_block.display_options.exposed_form:
@@ -967,7 +971,7 @@ config:
             expose_sort_order: false
             sort_asc_label: Asc
             sort_desc_label: Desc
-            text_input_required: '<p>Enter a keyword to search programs, news and events.</p>'
+            text_input_required: '<p>Enter a keyword to search programs, news, events and pages.</p>'
             text_input_required_format: content_format
             bef:
               general:
@@ -1668,12 +1672,12 @@ config:
             slot: content
             uuid: ea11f0a1-4444-4a44-9444-e0e1e2e3f408
             component_id: sdc.vartheme_bs5_educare.date
-            component_version: 3eae6f5d223f6bda
+            component_version: bb1724b60d29aa74
             inputs:
-              date:
+              timestamp:
                 sourceType: entity-field
                 expression: ℹ︎␜entity:node:event␝field_when␞0␟value
-                adapter: unix_to_date
+              format: 'j F, g:i A'
               text_color: text-white
               size: fs-5
           ed1e974e-6099-544a-b7bb-284c89b84157:

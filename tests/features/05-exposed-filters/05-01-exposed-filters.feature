@@ -22,6 +22,23 @@ Feature: Exposed filters - Form-scoped listing filters
       | Events   | /events   |
       | Programs | /programs |
 
+  # Without a match a listing says so, and what to do next.
+  @check @local @development @staging @production
+  Scenario Outline: The <name> listing says when nothing matches
+    Given I am an anonymous user
+     When I go to "<path>"
+      And I wait until the page is loaded
+      And I fill in "Search by keyword" with "volcano"
+      And I click the "Apply Filter" button
+      And I wait until the page is loaded
+     Then I should see "<text> Change or reset the filters."
+
+    Examples:
+      | name     | path      | text                 |
+      | News     | /news     | No news posts match. |
+      | Events   | /events   | No events match.     |
+      | Programs | /programs | No programs match.   |
+
   # The exposed filter form is form-scoped: it must NOT appear on non-listing
   # pages such as the home page or a plain content page.
   @check @local @development @staging @production

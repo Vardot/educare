@@ -658,6 +658,22 @@ display:
     display_plugin: block
     position: 1
     display_options:
+      empty:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '<p>No programs match. Change or reset the filters.</p>'
+            format: full_html
+          tokenize: false
+      defaults:
+        empty: false
       display_description: 'Filterable listing of academic programs, embedded on the Explore programs landing page.'
       block_description: 'Programs listing'
       block_category: 'Lists (Views)'

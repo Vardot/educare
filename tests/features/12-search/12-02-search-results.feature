@@ -54,6 +54,23 @@ Feature: Search results - The /search results page
       And I remember the result total
      Then every search result row should have one heading and one link
 
+  # The main pages are Canvas pages, listed with the same card.
+  @check @local @development @staging @production
+  Scenario: The search finds a main page of the site
+    Given I am an anonymous user
+     When I go to "/search?keywords=contact"
+      And I wait until the page is loaded
+     Then ".view-search .views-row:first-child h2" should have text "Contact Us"
+      And ".view-search .views-row:first-child a.stretched-link[href='/contact-us']" should have a count of 1
+
+  # "vaccine" stands in the text of this news post, not in its title.
+  @check @local @development @staging @production
+  Scenario: The search finds a word from the text of a news post
+    Given I am an anonymous user
+     When I go to "/search?keywords=vaccine"
+      And I wait until the page is loaded
+     Then I should see "Global Health Symposium"
+
   # Many results share one relevance. Without a second order they would move
   # between the pages: some shown twice, others never.
   @check @local @development

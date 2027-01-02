@@ -38,7 +38,7 @@ Feature: Search content types and combined filters - Every indexed type renders 
      Then "#content-type-page:checked" should have a count of 1 within 10 seconds
       And "#content-type-news:checked" should have a count of 1
       And current url should have the "keywords" parameter with the "the" value
-      And the "search rows" should have a count of 3
+      And ".view-search .views-row:not(:has(a:is([href^='/news/'], [href='/privacy-policy'], [href='/terms-and-conditions'])))" should have a count of 0
       And ".view-search .views-row a.stretched-link[href^='/news/']" should be attached
       And ".view-search .views-row a.stretched-link[href='/privacy-policy']" should be attached
       And ".view-search .views-row a.stretched-link[href='/terms-and-conditions']" should be attached
@@ -87,6 +87,8 @@ Feature: Search content types and combined filters - Every indexed type renders 
      Then "main h1" should have a count of 1
       And the "search field" should have the value ""
       And the "search rows" should have a count of 0
+      And "main h2:visible:text-is('Category')" should have a count of 0
+      And "main h2:visible:text-is('Content Type')" should have a count of 0
       And I should not see "Page not found"
 
   @check @local @development @staging @production

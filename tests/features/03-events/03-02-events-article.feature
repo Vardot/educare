@@ -17,6 +17,14 @@ Feature: Events - Event page
       And I should see "Location:"
       And I should see "Events you may also like"
 
+  # The box shows the day and the time, in the time zone of the site.
+  @check @local @development @staging @production
+  Scenario: An event page shows the day and the time
+    Given I am an anonymous user
+     When I go to "/events/global-education-forum"
+      And I wait until the page is loaded
+     Then I should see text matching "August,\s*\d{1,2}:\d\d [AP]M"
+
   @check @local @development @staging @production
   Scenario: An event page links back to the Events section
     Given I am an anonymous user
