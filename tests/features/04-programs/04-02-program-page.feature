@@ -18,6 +18,14 @@ Feature: Programs - Program page
       And I should see "What You'll Learn"
       And I should see "Ready To Take The Next Step?"
 
+  # Search engines read a program as a course.
+  @check @seo @local @development @staging @production
+  Scenario: A program page has structured data
+    Given I am an anonymous user
+     When I go to "/programs/biology"
+      And I wait until the page is loaded
+     Then "script[type='application/ld+json']" should contain text "Course"
+
   @check @local @development @staging @production
   Scenario: A program page links back to the Programs section
     Given I am an anonymous user

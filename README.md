@@ -103,8 +103,8 @@ Educare with the config actions from
 
 ## Brand kit
 
-Change the site's colours in Drupal Canvas, under **Brand kit**. Content editors and content
-admins can edit it.
+Change the site's colours in Drupal Canvas, under **Brand kit**. Content editors, content
+admins and site admins can edit it.
 
 The Brand kit colours are the Bootstrap 5.3 colour variables themselves, with Bootstrap's names
 (`--bs-primary`, `--bs-body-bg`, `--bs-link-color`...), set to the colours the theme renders:

@@ -1,0 +1,12 @@
+langcode: en
+status: true
+dependencies: {  }
+id: node__program
+label: 'Content: Program'
+tags:
+  schema_course_description: '[node:field_description]'
+  schema_course_educational_credential_awarded: '[node:field_degrees]'
+  schema_course_id: '[node:url:absolute]#course'
+  schema_course_name: '[node:title]'
+  schema_course_provider: 'a:2:{s:5:"@type";s:12:"Organization";s:3:"@id";s:29:"[site:base-url]/#organization";}'
+  schema_course_type: Course
