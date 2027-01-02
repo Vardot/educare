@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.21] - 2027-01-02
+### Added
+- Add structured data for programs. A Site Admin may edit the brand kit
+  ([#3639454](https://git.drupalcode.org/project/educare/-/work_items/3639454)).
+
+### Fixed
+- Three related stories below every article and two related events below every event
+  ([#3639450](https://git.drupalcode.org/project/educare/-/work_items/3639450)).
+- Add descriptions and pictures for sharing to the main pages, and fix the banners of seven news posts and
+  the text of a demo page
+  ([#3639451](https://git.drupalcode.org/project/educare/-/work_items/3639451)).
+- Add the time to events, and the main pages and the texts of news posts to the search
+  ([#3639452](https://git.drupalcode.org/project/educare/-/work_items/3639452)).
+- Demo events stay public now that events follow the editorial workflow
+  ([#3639453](https://git.drupalcode.org/project/educare/-/work_items/3639453)).
+- Fix the preview link of a draft program. For new sites. On an existing site, give Anonymous and
+  Authenticated the permission "Access unpublished" for this content
+  ([#3639456](https://git.drupalcode.org/project/educare/-/work_items/3639456)).
+
+### Changed
+- Require the newest releases of the Varbase recipes and the theme.
+
 ## [1.0.20] - 2027-01-01
 ### Fixed
 - Follow the approved design on all pages, in the header, the footer and the brand kit. Existing sites keep
@@ -365,7 +387,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Educare site template recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.20...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/educare/-/compare/1.0.21...1.0.x
+[1.0.21]: https://git.drupalcode.org/project/educare/-/compare/1.0.20...1.0.21
 [1.0.20]: https://git.drupalcode.org/project/educare/-/compare/1.0.19...1.0.20
 [1.0.19]: https://git.drupalcode.org/project/educare/-/compare/1.0.18...1.0.19
 [1.0.18]: https://git.drupalcode.org/project/educare/-/compare/1.0.17...1.0.18
