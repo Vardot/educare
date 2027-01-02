@@ -156,6 +156,7 @@ config:
         settings.confirmation_message: 'Thank you for contacting us. We will get back to you soon.'
     user.role.anonymous:
       grantPermissions:
+        - 'access_unpublished node program'
         - 'view terms in news_categories'
         - 'view term names in news_categories'
         - 'view terms in degrees'
@@ -166,6 +167,7 @@ config:
         - 'view term names in program_type'
     user.role.authenticated:
       grantPermissions:
+        - 'access_unpublished node program'
         - 'view terms in news_categories'
         - 'view term names in news_categories'
         - 'view terms in degrees'
