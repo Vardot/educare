@@ -22,6 +22,12 @@ default:
   title:
     -
       value: 'Contact Us'
+  description:
+    -
+      value: 'Ask Educare University about programs, admission or a visit. Send us the form, or call us.'
+  image:
+    -
+      entity: 960f66fb-613d-41bb-b2ec-201e888fd0b7
   components:
     -
       uuid: b2cdb137-3390-482f-b25e-e46c355cd3c6
@@ -162,7 +168,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Phone Number: +1 (555) 010 0199<br>Address: Educare University, 1 University Avenue, Eduzin</p>'
+          value: '<p>Phone Number: +1 489 239 2389<br>Address: Educare University, 1 University Avenue, Eduzin</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -202,4 +208,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

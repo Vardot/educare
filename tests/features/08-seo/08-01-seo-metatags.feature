@@ -63,6 +63,32 @@ Feature: SEO - Metatags and sharing previews
       | Event page   | /events/global-education-forum |
       | Program page | /programs/biology              |
 
+  # Search engines and shared links show the description, the picture and the
+  # full address of a main page.
+  @check @seo @local @development
+  Scenario Outline: The <name> page has a description, a picture and its full address
+    Given I am an anonymous user
+     When I go to "<path>"
+      And I wait until the page is loaded
+     Then the "description" meta tag should contain "<text>"
+      And the "og:description" meta tag should contain "<text>"
+      And the "og:image" meta tag should contain "/sites/default/files/"
+      And the "og:title" meta tag should contain "<title>"
+      And "link[rel='canonical'][href*='://']" should have a count of 1
+
+    Examples:
+      | name             | path                                   | title                        | text                             |
+      | Home             | /                                      | Educare                      | Undergraduate, graduate and      |
+      | About            | /about                                 | About                        | Who we are                       |
+      | Explore programs | /programs                              | Explore programs             | Find your degree                 |
+      | Admissions       | /admissions                            | Admissions                   | Admission to Educare University  |
+      | Research         | /research                              | Research                     | Research at Educare University   |
+      | Student Life     | /student-life                          | Student Life                 | Life at Educare University       |
+      | News             | /news                                  | News                         | News from Educare University     |
+      | Events           | /events                                | Events                       | Open days, workshops             |
+      | Contact Us       | /contact-us                            | Contact Us                   | Ask Educare University           |
+      | Studies          | /african-and-african-american-studies  | African and American Studies | Study the history                |
+
   # Each page must put its own name in the browser and search-result title, not
   # just the site name.
   @check @seo @local @development @staging @production

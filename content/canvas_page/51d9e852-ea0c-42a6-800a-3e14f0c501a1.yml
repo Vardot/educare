@@ -17,6 +17,10 @@ default:
   - target_id: 1
   title:
   - value: Events
+  description:
+  - value: 'Open days, workshops, conferences and information sessions at Educare University. Filter them by keyword and type.'
+  image:
+  - entity: ab4da061-71b8-4888-8905-7cf8a065efa4
   components:
   - uuid: 2d4873cd-e74f-43ff-8270-aa97f8b53778
     component_id: sdc.vartheme_bs5_educare.section
@@ -141,4 +145,4 @@ default:
   revision_translation_affected:
   - value: true
   metatags:
-  - value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+  - value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

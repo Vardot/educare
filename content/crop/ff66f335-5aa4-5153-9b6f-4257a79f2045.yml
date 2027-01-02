@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: crop
+  uuid: ff66f335-5aa4-5153-9b6f-4257a79f2045
+  bundle: focal_point
+  default_langcode: en
+  depends:
+    cc4df35e-bc14-47c3-b4e9-cf91fbc5906c: file
+default:
+  entity_id:
+    -
+      uuid: cc4df35e-bc14-47c3-b4e9-cf91fbc5906c
+  entity_type:
+    -
+      value: file
+  uri:
+    -
+      value: 'public://2026-07/faculty-member-in-his-office.png'
+  x:
+    -
+      value: 293
+  'y':
+    -
+      value: 90
+  revision_uid:
+    -
+      target_id: 1
+  revision_translation_affected:
+    -
+      value: true

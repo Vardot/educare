@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: crop
+  uuid: ff987e47-e1a2-5230-8c5d-7e17830947b5
+  bundle: focal_point
+  default_langcode: en
+  depends:
+    42e322d6-b979-4117-a6ab-c42417a3cc64: file
+default:
+  entity_id:
+    -
+      uuid: 42e322d6-b979-4117-a6ab-c42417a3cc64
+  entity_type:
+    -
+      value: file
+  uri:
+    -
+      value: 'public://2026-06/two-students-holding-books-in-the-library.jpg'
+  x:
+    -
+      value: 714
+  'y':
+    -
+      value: 372
+  revision_uid:
+    -
+      target_id: 1
+  revision_translation_affected:
+    -
+      value: true

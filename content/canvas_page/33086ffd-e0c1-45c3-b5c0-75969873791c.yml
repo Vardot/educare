@@ -22,6 +22,12 @@ default:
   title:
     -
       value: News
+  description:
+    -
+      value: 'News from Educare University about research, students, the community and our partners abroad. Filter the posts by keyword, type and industry.'
+  image:
+    -
+      entity: 960f66fb-613d-41bb-b2ec-201e888fd0b7
   components:
     -
       uuid: ad35e58c-ebc4-4f82-853c-c687958cb577
@@ -140,4 +146,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

@@ -10,6 +10,8 @@ default:
   - target_id: 1
   title:
   - value: Search
+  description:
+  - value: 'Search the programs, news, events and pages of Educare University.'
   components:
   - uuid: abf1478b-59ee-5b37-a317-7436598afaa1
     component_id: sdc.vartheme_bs5_educare.section
@@ -147,4 +149,4 @@ default:
   path:
   - alias: /search
   metatags:
-  - value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","title":"[canvas_page:title] | [site:name]"}'
+  - value: '{"description":"[canvas_page:description]","title":"[canvas_page:title] | [site:name]"}'

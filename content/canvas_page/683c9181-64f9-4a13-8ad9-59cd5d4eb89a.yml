@@ -3,6 +3,9 @@ _meta:
   entity_type: canvas_page
   uuid: 683c9181-64f9-4a13-8ad9-59cd5d4eb89a
   default_langcode: en
+  depends:
+    42e322d6-b979-4117-a6ab-c42417a3cc64: file
+    6c0a72fc-6f52-4454-8ae5-9f9617e556c7: media
 default:
   revision_user:
     -
@@ -19,6 +22,12 @@ default:
   title:
     -
       value: 'African and American Studies'
+  description:
+    -
+      value: 'Study the history, literature, politics, music and art that link Africa and the Americas, at Educare University.'
+  image:
+    -
+      entity: 6c0a72fc-6f52-4454-8ae5-9f9617e556c7
   components:
     -
       uuid: 391f6dcd-a218-471f-94ee-37b62584460e
@@ -66,7 +75,7 @@ default:
       uuid: a4de21d9-3fc3-40c8-ac11-7185ffcd266c
       component_id: sdc.vartheme_bs5_educare.heading
       inputs:
-        heading_text: 'University Launches New Artificial Intelligence Research Center'
+        heading_text: 'African and American Studies'
         level: 1
         target: _self
     -
@@ -123,7 +132,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Educare University has opened a new Artificial Intelligence Research Center, bringing together faculty and students from computer science, engineering, health, law and the humanities.</p>'
+          value: '<p>African and American Studies brings together history, literature, politics, music and art to follow the people, ideas and cultures that link Africa and the Americas.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -134,7 +143,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>The center will support research on how AI systems are designed, tested and used, with a focus on work that is open, explainable and useful to the communities around the university.</p>'
+          value: '<p>Students work with archives, oral histories, novels, film and maps, and learn to ask who tells a story and who is left out of it.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -145,7 +154,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>“We want students to understand how these tools work, not only how to use them,” said the center’s founding director. “That means building them, questioning them and testing them together.”</p>'
+          value: '<p>“Our students read history from more than one shore,” said the head of the department. “They leave with better questions, and with the skills to answer them.”</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -156,7 +165,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>In its first year, the center will fund twelve research projects, chosen through an open call across all faculties.</p>'
+          value: '<p>Courses cover African kingdoms and cities, the Atlantic world, the civil rights movement, migration, and the languages and music of the diaspora.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -167,7 +176,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Projects already under way include tools that help clinicians read medical images, software that makes course materials accessible to students with disabilities, and studies of how AI changes the way people learn and work.</p>'
+          value: '<p>Research projects include a digital archive of family letters, a study of jazz and gospel, and teaching materials written with local schools.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -178,7 +187,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Undergraduate and graduate students can join the center as research assistants, and a new minor in Responsible AI opens for applications next term.</p>'
+          value: '<p>The subject combines well with history, anthropology, literature, law or education, and students can join a research group from their first year.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -189,7 +198,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>“Some of the most important questions about AI are not technical ones,” said a member of the center’s advisory board. “Philosophers, lawyers and historians belong in this room as much as engineers do.”</p>'
+          value: '<p>“I came for the music and stayed for the history,” said a recent graduate. “Now I bring both into the school where I teach.”</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -200,7 +209,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>The center’s labs, seminar rooms and shared computing facilities are in the Engineering Building on South Campus and are open to all members of the university.</p>'
+          value: '<p>Seminars meet in small groups on Central Campus, next to the main library and its collection of African and American newspapers.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -211,7 +220,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>A public lecture series starts this autumn, with talks on AI in education, health and the creative arts.</p>'
+          value: '<p>The academic year opens on 5 September with a public lecture in the University Hall. Everyone is welcome.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -222,7 +231,7 @@ default:
       component_id: sdc.vartheme_bs5_educare.text
       inputs:
         text:
-          value: '<p>Faculty and students who would like to join a project, and partners who would like to work with the center, can contact the Office of Research for details.</p>'
+          value: '<p>Students who would like to apply or visit a class, and schools that would like to work with the department, can contact the admissions team.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -380,4 +389,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

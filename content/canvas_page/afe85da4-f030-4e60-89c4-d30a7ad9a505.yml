@@ -28,6 +28,12 @@ default:
   title:
     -
       value: 'Student Life'
+  description:
+    -
+      value: 'Life at Educare University: student stories, upcoming events, the latest news and how to apply.'
+  image:
+    -
+      entity: 960f66fb-613d-41bb-b2ec-201e888fd0b7
   components:
     -
       uuid: c83c4f92-f549-4b46-82a5-1e4f8a996fcc
@@ -511,4 +517,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

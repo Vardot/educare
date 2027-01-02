@@ -3,6 +3,9 @@ _meta:
   entity_type: canvas_page
   uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000100
   default_langcode: en
+  depends:
+    6348a550-a830-4c67-9262-cb29df062872: file
+    960f66fb-613d-41bb-b2ec-201e888fd0b7: media
 default:
   revision_user:
   - target_id: 1
@@ -14,6 +17,10 @@ default:
   - target_id: 1
   title:
   - value: Newsletter
+  description:
+  - value: 'Subscribe to the newsletter of Educare University: campus news, research highlights, open days and lectures.'
+  image:
+  - entity: 960f66fb-613d-41bb-b2ec-201e888fd0b7
   components:
   - uuid: 9a2b3c4d-5e6f-4a7b-8c9d-e00000000101
     component_id: sdc.vartheme_bs5_educare.section
@@ -237,4 +244,4 @@ default:
   revision_translation_affected:
   - value: true
   metatags:
-  - value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","title":"[canvas_page:title] | [site:name]"}'
+  - value: '{"description":"[canvas_page:description]","title":"[canvas_page:title] | [site:name]"}'

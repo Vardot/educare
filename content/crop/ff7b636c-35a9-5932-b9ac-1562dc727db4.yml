@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: crop
+  uuid: ff7b636c-35a9-5932-b9ac-1562dc727db4
+  bundle: focal_point
+  default_langcode: en
+  depends:
+    4b0a3f62-d4d7-4794-91c9-6181ee1c546b: file
+default:
+  entity_id:
+    -
+      uuid: 4b0a3f62-d4d7-4794-91c9-6181ee1c546b
+  entity_type:
+    -
+      value: file
+  uri:
+    -
+      value: 'public://2026-07/two-students-studying-in-the-library.png'
+  x:
+    -
+      value: 293
+  'y':
+    -
+      value: 110
+  revision_uid:
+    -
+      target_id: 1
+  revision_translation_affected:
+    -
+      value: true

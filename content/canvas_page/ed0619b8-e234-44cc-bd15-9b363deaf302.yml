@@ -26,6 +26,12 @@ default:
   title:
     -
       value: 'Tech & AI Innovation Conference'
+  description:
+    -
+      value: 'The Tech & AI Innovation Conference at Educare University, with student stories, more events and the latest news.'
+  image:
+    -
+      entity: 960f66fb-613d-41bb-b2ec-201e888fd0b7
   components:
     -
       uuid: f7f76352-b727-45d2-bc0a-3ed06ca98084
@@ -428,4 +434,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

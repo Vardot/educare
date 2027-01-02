@@ -26,6 +26,12 @@ default:
   title:
     -
       value: Admissions
+  description:
+    -
+      value: 'Admission to Educare University: requirements, scholarships, international students, and answers to common questions.'
+  image:
+    -
+      entity: 960f66fb-613d-41bb-b2ec-201e888fd0b7
   components:
     -
       uuid: 1a933d25-bb9b-410e-8a30-5ddf651b95f4
@@ -747,4 +753,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

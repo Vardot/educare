@@ -34,6 +34,12 @@ default:
   title:
     -
       value: Home
+  description:
+    -
+      value: 'Undergraduate, graduate and doctoral programs at Educare University. See featured programs, student stories, events and news.'
+  image:
+    -
+      entity: 6c0a72fc-6f52-4454-8ae5-9f9617e556c7
   components:
     -
       uuid: 3f0b9ecf-aa90-43fb-ad82-4d90704e64c7
@@ -208,7 +214,9 @@ default:
       slot: col_1
       inputs:
         media:
-          target_id: '17'
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: b9b98417-8aff-4476-a392-b5271633a980
+            target_type: media
         target: self
         ratio: ratio-auto
         fit: object-fit-cover
@@ -234,7 +242,9 @@ default:
       slot: content
       inputs:
         media:
-          target_id: '6'
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 5c4d6984-487f-4d0f-9cd0-fcbdd09d07f4
+            target_type: media
         target: self
         ratio: ratio-auto
         fit: object-fit-cover
@@ -259,7 +269,9 @@ default:
         description: 'The scholarship program made it possible for me to pursue my dream of earning a world-class education.'
         author_name: 'John Doe, Master’s in Economics'
         icon_image:
-          target_id: '8'
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 476c2835-79f8-4064-9de9-d946e0178a3b
+            target_type: media
     -
       uuid: b1bde110-d1f6-4943-8511-6632d9c36c99
       component_id: sdc.vartheme_bs5_educare.section
@@ -431,7 +443,9 @@ default:
       slot: col_1
       inputs:
         media:
-          target_id: '9'
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 6c0a72fc-6f52-4454-8ae5-9f9617e556c7
+            target_type: media
         target: self
         ratio: ratio-auto
         fit: object-fit-cover
@@ -734,7 +748,9 @@ default:
       slot: col_3
       inputs:
         media:
-          target_id: '10'
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 3130ffd5-8609-494d-a071-9ca3442b46db
+            target_type: media
         target: self
         ratio: ratio-auto
         fit: object-fit-cover
@@ -1549,4 +1565,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

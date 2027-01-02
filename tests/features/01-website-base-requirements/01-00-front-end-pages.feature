@@ -54,6 +54,17 @@ Feature: Website Base Requirements - Front-end pages
       | Privacy  | /privacy-policy       | Privacy policy           |
       | Terms    | /terms-and-conditions | Terms and Conditions     |
 
+  # The demo content keeps its pictures, in whatever order they are imported.
+  @check @local @development @staging @production
+  Scenario: The Home page shows its own pictures
+    Given I am an anonymous user
+     When I go to "/"
+      And I wait until the page is loaded
+     Then "main img[alt='Three students sitting and talking together on campus steps under blossoming trees']" should be visible
+      And "main img[alt='Two students walking through campus while reading their notes']" should be visible
+      And "main img[alt='Two students standing in front of library shelves holding a stack of textbooks']" should be visible
+      And "main img[alt='Two students smiling and chatting as they walk across campus']" should be visible
+
   # Reads the recipe's own files, because the patterns are on no page of a new
   # site: only an editor who inserts one would meet a dead link.
   @check @local @development @staging @production

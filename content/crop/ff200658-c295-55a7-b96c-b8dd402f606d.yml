@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: crop
+  uuid: ff200658-c295-55a7-b96c-b8dd402f606d
+  bundle: focal_point
+  default_langcode: en
+  depends:
+    62218912-8dfb-44f4-91bd-7b43feffc4c6: file
+default:
+  entity_id:
+    -
+      uuid: 62218912-8dfb-44f4-91bd-7b43feffc4c6
+  entity_type:
+    -
+      value: file
+  uri:
+    -
+      value: 'public://2026-07/student-reading-in-the-library.png'
+  x:
+    -
+      value: 233
+  'y':
+    -
+      value: 121
+  revision_uid:
+    -
+      target_id: 1
+  revision_translation_affected:
+    -
+      value: true

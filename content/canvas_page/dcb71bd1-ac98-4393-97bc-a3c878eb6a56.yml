@@ -28,6 +28,12 @@ default:
   title:
     -
       value: Research
+  description:
+    -
+      value: 'Research at Educare University: our achievements, student stories, upcoming events and answers to common questions.'
+  image:
+    -
+      entity: 960f66fb-613d-41bb-b2ec-201e888fd0b7
   components:
     -
       uuid: 061e08f5-6e25-4c5c-b3ee-1b07cabbe4a9
@@ -830,4 +836,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

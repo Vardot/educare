@@ -6,6 +6,7 @@ _meta:
   default_langcode: en
   depends:
     4e8f687c-e959-4b42-96e7-3fe46ecb0b5f: file
+    ffe46792-a490-5a23-94cf-7b7845cc1b06: crop
 default:
   revision_user:
   - target_id: 1
