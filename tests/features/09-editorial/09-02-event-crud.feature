@@ -5,9 +5,9 @@ Feature: Editorial - Event create, read, update and delete
       So that the Event content type and its date range are usable end to end.
 
   # The Event round trip. Event is the only Educare bundle with a date range
-  # (smartdate "When"), a Location, and no moderation workflow - it saves
-  # published. The date is what the Events listing filters on, so a broken date
-  # widget means an event nobody can find.
+  # (smartdate "When") and a Location. It follows the Editorial workflow, like
+  # News and Programs. The date is what the Events listing filters on, so a
+  # broken date widget means an event nobody can find.
   #
   # Every event this feature creates is scheduled far in the future, so it lands
   # on the upcoming listing whenever the suite runs, and it is deleted again at
@@ -25,6 +25,7 @@ Feature: Editorial - Event create, read, update and delete
       And I fill in "Location" with "Test Hall, Ground Floor"
       And I schedule the event from "2030-05-14" "09:00" to "2030-05-14" "17:00"
       And I fill in the WYSIWYG field "Body" with the "<p>The body of the round-trip Event.</p>"
+      And I select "Published" from "#edit-moderation-state-0-state"
       And I submit by id "edit-submit"
       And I wait until the page is loaded
      Then I should see "Event Functional testing suite - event round trip has been created."
@@ -113,6 +114,7 @@ Feature: Editorial - Event create, read, update and delete
       And I fill in "Description" with "This event has already finished."
       And I fill in "Location" with "Archive Room"
       And I schedule the event from "2019-03-01" "09:00" to "2019-03-01" "17:00"
+      And I select "Published" from "#edit-moderation-state-0-state"
       And I submit by id "edit-submit"
       And I wait until the page is loaded
      Then I should see "has been created"
@@ -133,6 +135,35 @@ Feature: Editorial - Event create, read, update and delete
       And I wait until the page is loaded
      Then I should see "has been deleted"
 
+  # A new Event waits as a Draft until an editor publishes it.
+  @check @crud @security @local @development
+  Scenario: An Event saved as a draft is not on the public listing
+    Given I am a logged in user with the "webmaster" user
+     When I go to "/node/add/event"
+      And I wait until the page is loaded
+      And I fill in "Title" with "Functional testing suite - draft event"
+      And I fill in "Description" with "This event is still a draft."
+      And I fill in "Location" with "Test Hall, Ground Floor"
+      And I schedule the event from "2030-07-14" "09:00" to "2030-07-14" "17:00"
+      And I select "Draft" from "#edit-moderation-state-0-state"
+      And I submit by id "edit-submit"
+      And I wait until the page is loaded
+     Then I should see "has been created"
+    Given I am an anonymous user
+     When I go to "/events?search=draft+event"
+      And I wait until the page is loaded
+     Then I should not see "Functional testing suite - draft event"
+
+    # Clean up the draft the scenario created.
+    Given I am a logged in user with the "webmaster" user
+     When I go to "/admin/content?title=Functional+testing+suite+-+draft+event"
+      And I wait until the page is loaded
+      And I open the "Delete" link in the "Functional testing suite - draft event" row
+      And I wait until the page is loaded
+      And I click the "Delete" button
+      And I wait until the page is loaded
+     Then I should see "has been deleted"
+
   @check @crud @local @development
   Scenario: An Event keeps its Body rich text
     Given I am a logged in user with the "webmaster" user
@@ -143,6 +174,7 @@ Feature: Editorial - Event create, read, update and delete
       And I fill in "Location" with "Test Hall, Ground Floor"
       And I schedule the event from "2030-06-14" "09:00" to "2030-06-14" "17:00"
       And I fill in the WYSIWYG field "Body" with the "<p>The body of the round-trip Event.</p>"
+      And I select "Published" from "#edit-moderation-state-0-state"
       And I submit by id "edit-submit"
       And I wait until the page is loaded
      Then I should see "The body of the round-trip Event."
